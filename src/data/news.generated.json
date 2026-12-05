@@ -1,88 +1,9 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-05T15:04:31.949Z",
+  "asOf": "2026-12-05T23:44:40.193Z",
   "timeZone": "UTC",
   "isDemo": false,
   "items": [
-    {
-      "importance": 53,
-      "longTermImportance": 54,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：可获得的算力、内存带宽和能耗共同约束模型训练与部署，需区分规格与实测收益。",
-      "longTermImpact": "规则情景（3–10 年）：计算与能源供给可能持续约束 AI 的成本与规模。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "独立新闻报道（仍需核对原文）",
-            "points": 4
-          },
-          {
-            "reason": "近一天的来源时间",
-            "points": 6
-          }
-        ],
-        "themes": [
-          {
-            "id": "compute-supply",
-            "label": "算力与内存约束",
-            "evidence": "excerpt"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "news",
-          "publisher": "Vox Media",
-          "score": 83,
-          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "36e724c1e0046a5ffbb9e27e",
-            "relationship": "shared-topic",
-            "themes": [
-              "compute-supply"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "70701ddc3cf33f411e7d6cf0",
-            "relationship": "shared-topic",
-            "themes": [
-              "compute-supply"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "f6e744ab21c05cebfa08d379",
-            "relationship": "shared-topic",
-            "themes": [
-              "compute-supply"
-            ],
-            "differentSource": true
-          }
-        ]
-      },
-      "category": "chips",
-      "id": "17eb56105b51698a464e1659",
-      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-      "publishedAt": "2026-12-04T22:57:28.000Z",
-      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at t",
-      "tags": [
-        "算力基础设施",
-        "新闻来源"
-      ]
-    },
     {
       "importance": 53,
       "longTermImportance": 54,
@@ -107,6 +28,271 @@
           {
             "reason": "近一天的来源时间",
             "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "agent-execution",
+            "label": "可验证的智能体执行",
+            "evidence": "headline"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "news",
+          "publisher": "TechCrunch",
+          "score": 83,
+          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "00d52199bef25f9eda98fa79",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "1259b534687dd8b3171199ff",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "3f26aeedf307d65bc673b271",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "7486f92aee53bd2c1baf9a09",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "agents",
+      "id": "79579d81efeecfa5767d719b",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "publishedAt": "2026-12-05T16:15:00.000Z",
+      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "tags": [
+        "智能体",
+        "新闻来源"
+      ]
+    },
+    {
+      "importance": 53,
+      "longTermImportance": 54,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：物理任务的泛化、安全和可靠性需要在真实环境评估，演示不能直接代表部署能力。",
+      "longTermImpact": "规则情景（3–10 年）：安全可靠的物理任务自动化可能改变生产与服务流程。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "独立新闻报道（仍需核对原文）",
+            "points": 4
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "physical-automation",
+            "label": "具身智能与物理自动化",
+            "evidence": "headline"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "news",
+          "publisher": "Vox Media",
+          "score": 83,
+          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "149ffec52895f1ca9ef0fe59",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "1d65168ad59cf661a7070994",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "1fa1935d31dccbd04f3fad30",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "c0c7287ee59eac7c7b5bdd8b",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "robotics",
+      "id": "9f4c5b3a363371b36cb78aff",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "publishedAt": "2026-12-05T15:00:00.000Z",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+      "tags": [
+        "具身智能",
+        "新闻来源"
+      ]
+    },
+    {
+      "importance": 69,
+      "longTermImportance": 77,
+      "horizonYears": 7,
+      "whyItMatters": "规则分析：协议变更可能影响兼容性、安全和迁移成本；公告本身不能证明已广泛采用。",
+      "longTermImpact": "规则情景（3–10 年）：可信、可互操作的协议可能塑造长期基础设施。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "架构、开放生态或协议影响",
+            "points": 12
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "protocol-trust",
+            "label": "可信与互操作协议",
+            "evidence": "excerpt"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "official",
+          "publisher": "OpenAI",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "146751a79fdc907c316ca4d6",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "84a60a67913e75e62ed09c69",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "ac1fc824626c0422a7d7b67e",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "cf3bb855820f2c8c6a4e3422",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "ai",
+      "id": "4f74d0be62886077cb1d8596",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "tags": [
+        "AI 模型",
+        "官方来源"
+      ]
+    },
+    {
+      "importance": 50,
+      "longTermImportance": 54,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
+      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "独立新闻报道（仍需核对原文）",
+            "points": 4
+          },
+          {
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -171,98 +357,7 @@
       ]
     },
     {
-      "importance": 65,
-      "longTermImportance": 77,
-      "horizonYears": 7,
-      "whyItMatters": "规则分析：协议变更可能影响兼容性、安全和迁移成本；公告本身不能证明已广泛采用。",
-      "longTermImpact": "规则情景（3–10 年）：可信、可互操作的协议可能塑造长期基础设施。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "架构、开放生态或协议影响",
-            "points": 12
-          },
-          {
-            "reason": "独立新闻报道（仍需核对原文）",
-            "points": 4
-          },
-          {
-            "reason": "近一天的来源时间",
-            "points": 6
-          }
-        ],
-        "themes": [
-          {
-            "id": "protocol-trust",
-            "label": "可信与互操作协议",
-            "evidence": "excerpt"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "news",
-          "publisher": "Vox Media",
-          "score": 83,
-          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "146751a79fdc907c316ca4d6",
-            "relationship": "shared-topic",
-            "themes": [
-              "protocol-trust"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "5bd1befd09e03063d77ca0e1",
-            "relationship": "shared-topic",
-            "themes": [
-              "protocol-trust"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "84a60a67913e75e62ed09c69",
-            "relationship": "shared-topic",
-            "themes": [
-              "protocol-trust"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "ac1fc824626c0422a7d7b67e",
-            "relationship": "shared-topic",
-            "themes": [
-              "protocol-trust"
-            ],
-            "differentSource": true
-          }
-        ]
-      },
-      "category": "ai",
-      "id": "1e6d83a77e7e51459d45d689",
-      "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
-      "publishedAt": "2026-12-04T17:53:03.000Z",
-      "summary": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 […]",
-      "tags": [
-        "AI 模型",
-        "新闻来源"
-      ]
-    },
-    {
-      "importance": 53,
+      "importance": 50,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：物理任务的泛化、安全和可靠性需要在真实环境评估，演示不能直接代表部署能力。",
@@ -283,8 +378,8 @@
             "points": 4
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -319,7 +414,7 @@
             "differentSource": true
           },
           {
-            "id": "c0c7287ee59eac7c7b5bdd8b",
+            "id": "9f4c5b3a363371b36cb78aff",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -327,7 +422,7 @@
             "differentSource": true
           },
           {
-            "id": "c7ef57665e5e9d64429f1e62",
+            "id": "c0c7287ee59eac7c7b5bdd8b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -349,7 +444,7 @@
       ]
     },
     {
-      "importance": 65,
+      "importance": 62,
       "longTermImportance": 63,
       "horizonYears": 7,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -374,8 +469,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [],
@@ -401,7 +496,7 @@
       ]
     },
     {
-      "importance": 57,
+      "importance": 54,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -422,8 +517,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -488,7 +583,7 @@
       ]
     },
     {
-      "importance": 49,
+      "importance": 46,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -505,8 +600,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [],
@@ -765,14 +860,6 @@
             "differentSource": true
           },
           {
-            "id": "17eb56105b51698a464e1659",
-            "relationship": "shared-topic",
-            "themes": [
-              "compute-supply"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "36e724c1e0046a5ffbb9e27e",
             "relationship": "shared-topic",
             "themes": [
@@ -782,6 +869,14 @@
           },
           {
             "id": "b91e0d0a1a224c11a62d1e0f",
+            "relationship": "shared-topic",
+            "themes": [
+              "compute-supply"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "f6e744ab21c05cebfa08d379",
             "relationship": "shared-topic",
             "themes": [
               "compute-supply"
@@ -896,14 +991,6 @@
             "differentSource": true
           },
           {
-            "id": "17eb56105b51698a464e1659",
-            "relationship": "shared-topic",
-            "themes": [
-              "compute-supply"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "70701ddc3cf33f411e7d6cf0",
             "relationship": "shared-topic",
             "themes": [
@@ -913,6 +1000,14 @@
           },
           {
             "id": "b91e0d0a1a224c11a62d1e0f",
+            "relationship": "shared-topic",
+            "themes": [
+              "compute-supply"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "f6e744ab21c05cebfa08d379",
             "relationship": "shared-topic",
             "themes": [
               "compute-supply"
@@ -931,93 +1026,6 @@
       "tags": [
         "算力基础设施",
         "官方来源"
-      ]
-    },
-    {
-      "importance": 50,
-      "longTermImportance": 54,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：推理成本、延迟与质量之间的取舍可能决定应用能否规模化，需用真实负载验证。",
-      "longTermImpact": "规则情景（3–10 年）：低成本、可用的推理服务可能成为 AI 应用基础设施。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "独立新闻报道（仍需核对原文）",
-            "points": 4
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
-          }
-        ],
-        "themes": [
-          {
-            "id": "inference-economics",
-            "label": "推理成本与效率",
-            "evidence": "headline"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "news",
-          "publisher": "TechCrunch",
-          "score": 83,
-          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "055dc3e935f53a9e4088e3d6",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "06863d94c187626f5c0040cd",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "bbca157462792c029129aedb",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "d5bec1fa3b07f6176fa03190",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": true
-          }
-        ]
-      },
-      "category": "ai",
-      "id": "59ee3950ad242807086977e3",
-      "title": "Inference startup Baseten raises $3B at $30B valuation",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-      "publishedAt": "2026-12-03T23:49:46.000Z",
-      "summary": "This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation.",
-      "tags": [
-        "AI 模型",
-        "新闻来源"
       ]
     },
     {
@@ -1899,7 +1907,7 @@
             "differentSource": true
           },
           {
-            "id": "1e6d83a77e7e51459d45d689",
+            "id": "84a60a67913e75e62ed09c69",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -1907,7 +1915,7 @@
             "differentSource": true
           },
           {
-            "id": "84a60a67913e75e62ed09c69",
+            "id": "ac1fc824626c0422a7d7b67e",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -1922,7 +1930,7 @@
       "source": "OpenAI",
       "sourceUrl": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "publishedAt": "2026-12-02T08:00:00.000Z",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "tags": [
         "AI 模型",
         "官方来源"
@@ -1986,7 +1994,7 @@
             "differentSource": true
           },
           {
-            "id": "f4d5cc76792a20c67ba410f5",
+            "id": "9f4c5b3a363371b36cb78aff",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -1994,12 +2002,12 @@
             "differentSource": true
           },
           {
-            "id": "149ffec52895f1ca9ef0fe59",
+            "id": "f4d5cc76792a20c67ba410f5",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
             ],
-            "differentSource": false
+            "differentSource": true
           }
         ]
       },
@@ -2181,7 +2189,7 @@
             "differentSource": true
           },
           {
-            "id": "1e6d83a77e7e51459d45d689",
+            "id": "4f74d0be62886077cb1d8596",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -2252,14 +2260,6 @@
             "differentSource": true
           },
           {
-            "id": "59ee3950ad242807086977e3",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "735d1f9416d3ebe29eda2dc6",
             "relationship": "shared-topic",
             "themes": [
@@ -2269,6 +2269,14 @@
           },
           {
             "id": "bbca157462792c029129aedb",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "d5bec1fa3b07f6176fa03190",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -2705,7 +2713,7 @@
             "differentSource": true
           },
           {
-            "id": "c0c7287ee59eac7c7b5bdd8b",
+            "id": "9f4c5b3a363371b36cb78aff",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -2713,7 +2721,7 @@
             "differentSource": true
           },
           {
-            "id": "c7ef57665e5e9d64429f1e62",
+            "id": "c0c7287ee59eac7c7b5bdd8b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -3336,7 +3344,7 @@
             "differentSource": true
           },
           {
-            "id": "f4d5cc76792a20c67ba410f5",
+            "id": "9f4c5b3a363371b36cb78aff",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -3344,12 +3352,12 @@
             "differentSource": true
           },
           {
-            "id": "149ffec52895f1ca9ef0fe59",
+            "id": "f4d5cc76792a20c67ba410f5",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
             ],
-            "differentSource": false
+            "differentSource": true
           }
         ]
       },
@@ -3427,7 +3435,7 @@
             "differentSource": true
           },
           {
-            "id": "f4d5cc76792a20c67ba410f5",
+            "id": "9f4c5b3a363371b36cb78aff",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -3435,12 +3443,12 @@
             "differentSource": true
           },
           {
-            "id": "c0c7287ee59eac7c7b5bdd8b",
+            "id": "f4d5cc76792a20c67ba410f5",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
             ],
-            "differentSource": false
+            "differentSource": true
           }
         ]
       },
@@ -3606,7 +3614,7 @@
             "differentSource": true
           },
           {
-            "id": "59ee3950ad242807086977e3",
+            "id": "735d1f9416d3ebe29eda2dc6",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -3614,7 +3622,7 @@
             "differentSource": true
           },
           {
-            "id": "735d1f9416d3ebe29eda2dc6",
+            "id": "d5bec1fa3b07f6176fa03190",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -3693,7 +3701,7 @@
             "differentSource": true
           },
           {
-            "id": "1e6d83a77e7e51459d45d689",
+            "id": "4f74d0be62886077cb1d8596",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -4023,7 +4031,7 @@
             "differentSource": true
           },
           {
-            "id": "1e6d83a77e7e51459d45d689",
+            "id": "4f74d0be62886077cb1d8596",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -4464,7 +4472,7 @@
             "differentSource": true
           },
           {
-            "id": "1e6d83a77e7e51459d45d689",
+            "id": "84a60a67913e75e62ed09c69",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -4472,7 +4480,7 @@
             "differentSource": true
           },
           {
-            "id": "84a60a67913e75e62ed09c69",
+            "id": "ac1fc824626c0422a7d7b67e",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -4890,7 +4898,7 @@
             "differentSource": true
           },
           {
-            "id": "59ee3950ad242807086977e3",
+            "id": "735d1f9416d3ebe29eda2dc6",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -4898,7 +4906,7 @@
             "differentSource": true
           },
           {
-            "id": "735d1f9416d3ebe29eda2dc6",
+            "id": "bbca157462792c029129aedb",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -4973,7 +4981,7 @@
             "differentSource": true
           },
           {
-            "id": "1e6d83a77e7e51459d45d689",
+            "id": "2e8f421d2ee2a3dfd36bfcc5",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -4981,7 +4989,7 @@
             "differentSource": true
           },
           {
-            "id": "2e8f421d2ee2a3dfd36bfcc5",
+            "id": "4f74d0be62886077cb1d8596",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -5216,7 +5224,7 @@
             "differentSource": true
           },
           {
-            "id": "1e6d83a77e7e51459d45d689",
+            "id": "2e8f421d2ee2a3dfd36bfcc5",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -5224,7 +5232,7 @@
             "differentSource": true
           },
           {
-            "id": "2e8f421d2ee2a3dfd36bfcc5",
+            "id": "4f74d0be62886077cb1d8596",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -5931,7 +5939,7 @@
             "differentSource": true
           },
           {
-            "id": "1e6d83a77e7e51459d45d689",
+            "id": "2e8f421d2ee2a3dfd36bfcc5",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -5939,7 +5947,7 @@
             "differentSource": true
           },
           {
-            "id": "2e8f421d2ee2a3dfd36bfcc5",
+            "id": "4f74d0be62886077cb1d8596",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -6278,14 +6286,6 @@
             "differentSource": true
           },
           {
-            "id": "59ee3950ad242807086977e3",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "bbca157462792c029129aedb",
             "relationship": "shared-topic",
             "themes": [
@@ -6295,6 +6295,14 @@
           },
           {
             "id": "df3be113c8aed13fbadf7f5f",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "ebd0cfe65adb5a4c41385e2e",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -6373,7 +6381,7 @@
             "differentSource": true
           },
           {
-            "id": "1e6d83a77e7e51459d45d689",
+            "id": "2e8f421d2ee2a3dfd36bfcc5",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -6381,7 +6389,7 @@
             "differentSource": true
           },
           {
-            "id": "2e8f421d2ee2a3dfd36bfcc5",
+            "id": "5bd1befd09e03063d77ca0e1",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -13674,46 +13682,6 @@
       "sourceUrl": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
       "publishedAt": "2026-11-02T18:00:00.000Z",
       "summary": "OpenAI is preparing its next internal security sprint with Cathedral Systems to test and strengthen its defenses using AI.",
-      "tags": [
-        "AI 模型",
-        "官方来源"
-      ]
-    },
-    {
-      "importance": 43,
-      "longTermImportance": 40,
-      "horizonYears": 1,
-      "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
-      "longTermImpact": "规则情景（3–10 年）：是否形成长期影响取决于可复现效果与持续采用。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "直接公开的一手来源",
-            "points": 8
-          }
-        ],
-        "themes": [],
-        "sourceQuality": {
-          "kind": "official",
-          "publisher": "OpenAI",
-          "score": 90,
-          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": []
-      },
-      "category": "ai",
-      "id": "bca108e4c77bd86b238b884f",
-      "title": "Rewarding defenders with bigger bug bounties",
-      "source": "OpenAI",
-      "sourceUrl": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-      "publishedAt": "2026-11-02T18:00:00.000Z",
-      "summary": "OpenAI is raising Security Bug Bounty rewards and introducing report quality, loyalty, and priority campaign bonuses for independent security researchers.",
       "tags": [
         "AI 模型",
         "官方来源"
