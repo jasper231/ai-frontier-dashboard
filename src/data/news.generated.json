@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-05T05:44:08.564Z",
+  "asOf": "2026-12-05T15:04:31.949Z",
   "timeZone": "UTC",
   "isDemo": false,
   "items": [
@@ -141,7 +141,7 @@
             "differentSource": true
           },
           {
-            "id": "071be3fe6fc067cc3c00e339",
+            "id": "1259b534687dd8b3171199ff",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -149,7 +149,7 @@
             "differentSource": true
           },
           {
-            "id": "1259b534687dd8b3171199ff",
+            "id": "3f26aeedf307d65bc673b271",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -458,7 +458,7 @@
             "differentSource": true
           },
           {
-            "id": "071be3fe6fc067cc3c00e339",
+            "id": "1259b534687dd8b3171199ff",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -466,7 +466,7 @@
             "differentSource": true
           },
           {
-            "id": "1259b534687dd8b3171199ff",
+            "id": "7486f92aee53bd2c1baf9a09",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -532,7 +532,7 @@
       ]
     },
     {
-      "importance": 66,
+      "importance": 63,
       "longTermImportance": 40,
       "horizonYears": 5,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -553,8 +553,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [],
@@ -581,7 +581,7 @@
       ]
     },
     {
-      "importance": 53,
+      "importance": 50,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -602,8 +602,8 @@
             "points": 4
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -630,14 +630,6 @@
             "differentSource": true
           },
           {
-            "id": "071be3fe6fc067cc3c00e339",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "1259b534687dd8b3171199ff",
             "relationship": "shared-topic",
             "themes": [
@@ -647,6 +639,14 @@
           },
           {
             "id": "3f26aeedf307d65bc673b271",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "4867bfdeb843196c6aa57b0d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -1065,93 +1065,6 @@
       ]
     },
     {
-      "importance": 50,
-      "longTermImportance": 54,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：物理任务的泛化、安全和可靠性需要在真实环境评估，演示不能直接代表部署能力。",
-      "longTermImpact": "规则情景（3–10 年）：安全可靠的物理任务自动化可能改变生产与服务流程。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "独立新闻报道（仍需核对原文）",
-            "points": 4
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
-          }
-        ],
-        "themes": [
-          {
-            "id": "physical-automation",
-            "label": "具身智能与物理自动化",
-            "evidence": "headline"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "news",
-          "publisher": "Condé Nast",
-          "score": 83,
-          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "149ffec52895f1ca9ef0fe59",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "1fa1935d31dccbd04f3fad30",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "c0c7287ee59eac7c7b5bdd8b",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "c7ef57665e5e9d64429f1e62",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          }
-        ]
-      },
-      "category": "robotics",
-      "id": "975ea570db17371eec234167",
-      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
-      "publishedAt": "2026-12-03T19:50:34.000Z",
-      "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
-      "tags": [
-        "具身智能",
-        "新闻来源"
-      ]
-    },
-    {
       "importance": 63,
       "longTermImportance": 40,
       "horizonYears": 5,
@@ -1349,7 +1262,7 @@
             "differentSource": true
           },
           {
-            "id": "071be3fe6fc067cc3c00e339",
+            "id": "1259b534687dd8b3171199ff",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -1357,7 +1270,7 @@
             "differentSource": true
           },
           {
-            "id": "1259b534687dd8b3171199ff",
+            "id": "1d80e465e65b9589fb749478",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -1744,93 +1657,6 @@
       ]
     },
     {
-      "importance": 50,
-      "longTermImportance": 54,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
-      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "独立新闻报道（仍需核对原文）",
-            "points": 4
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
-          }
-        ],
-        "themes": [
-          {
-            "id": "agent-execution",
-            "label": "可验证的智能体执行",
-            "evidence": "excerpt"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "news",
-          "publisher": "Condé Nast",
-          "score": 83,
-          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "00d52199bef25f9eda98fa79",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "01048bd8d003bebf80b543a3",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "1259b534687dd8b3171199ff",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "1d80e465e65b9589fb749478",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          }
-        ]
-      },
-      "category": "agents",
-      "id": "071be3fe6fc067cc3c00e339",
-      "title": "The US Government Waged a ‘Campaign of Terror’ in Minnesota",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/the-us-government-waged-a-campaign-of-terror-in-minnesota/",
-      "publishedAt": "2026-12-02T21:48:35.000Z",
-      "summary": "Federal agents targeted residents by race, tear-gassed children, built face-recognition dossiers on protesters, and violated nearly 100 court orders in a month, Minnesota’s Truth Council found.",
-      "tags": [
-        "智能体",
-        "新闻来源"
-      ]
-    },
-    {
       "importance": 46,
       "longTermImportance": 40,
       "horizonYears": 1,
@@ -2160,7 +1986,7 @@
             "differentSource": true
           },
           {
-            "id": "975ea570db17371eec234167",
+            "id": "f4d5cc76792a20c67ba410f5",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -2168,12 +1994,12 @@
             "differentSource": true
           },
           {
-            "id": "f4d5cc76792a20c67ba410f5",
+            "id": "149ffec52895f1ca9ef0fe59",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
             ],
-            "differentSource": true
+            "differentSource": false
           }
         ]
       },
@@ -2521,7 +2347,7 @@
             "differentSource": true
           },
           {
-            "id": "071be3fe6fc067cc3c00e339",
+            "id": "1d80e465e65b9589fb749478",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -2529,7 +2355,7 @@
             "differentSource": true
           },
           {
-            "id": "1d80e465e65b9589fb749478",
+            "id": "39ef67dcebcbe731d115c0c7",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -2744,7 +2570,7 @@
             "differentSource": true
           },
           {
-            "id": "071be3fe6fc067cc3c00e339",
+            "id": "1259b534687dd8b3171199ff",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -2752,7 +2578,7 @@
             "differentSource": true
           },
           {
-            "id": "1259b534687dd8b3171199ff",
+            "id": "1d80e465e65b9589fb749478",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -2879,7 +2705,7 @@
             "differentSource": true
           },
           {
-            "id": "975ea570db17371eec234167",
+            "id": "c0c7287ee59eac7c7b5bdd8b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -2887,7 +2713,7 @@
             "differentSource": true
           },
           {
-            "id": "c0c7287ee59eac7c7b5bdd8b",
+            "id": "c7ef57665e5e9d64429f1e62",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -3379,7 +3205,7 @@
             "differentSource": true
           },
           {
-            "id": "071be3fe6fc067cc3c00e339",
+            "id": "1259b534687dd8b3171199ff",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -3387,7 +3213,7 @@
             "differentSource": true
           },
           {
-            "id": "1259b534687dd8b3171199ff",
+            "id": "1d80e465e65b9589fb749478",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -3510,7 +3336,7 @@
             "differentSource": true
           },
           {
-            "id": "975ea570db17371eec234167",
+            "id": "f4d5cc76792a20c67ba410f5",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -3518,12 +3344,12 @@
             "differentSource": true
           },
           {
-            "id": "f4d5cc76792a20c67ba410f5",
+            "id": "149ffec52895f1ca9ef0fe59",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
             ],
-            "differentSource": true
+            "differentSource": false
           }
         ]
       },
@@ -3601,7 +3427,7 @@
             "differentSource": true
           },
           {
-            "id": "975ea570db17371eec234167",
+            "id": "f4d5cc76792a20c67ba410f5",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -3609,12 +3435,12 @@
             "differentSource": true
           },
           {
-            "id": "f4d5cc76792a20c67ba410f5",
+            "id": "c0c7287ee59eac7c7b5bdd8b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
             ],
-            "differentSource": true
+            "differentSource": false
           }
         ]
       },
@@ -4276,7 +4102,7 @@
             "differentSource": true
           },
           {
-            "id": "071be3fe6fc067cc3c00e339",
+            "id": "1259b534687dd8b3171199ff",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -4284,7 +4110,7 @@
             "differentSource": true
           },
           {
-            "id": "1259b534687dd8b3171199ff",
+            "id": "1d80e465e65b9589fb749478",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -4547,7 +4373,7 @@
             "differentSource": true
           },
           {
-            "id": "071be3fe6fc067cc3c00e339",
+            "id": "1d80e465e65b9589fb749478",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -4555,7 +4381,7 @@
             "differentSource": true
           },
           {
-            "id": "1d80e465e65b9589fb749478",
+            "id": "39ef67dcebcbe731d115c0c7",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -4757,14 +4583,6 @@
             "differentSource": true
           },
           {
-            "id": "071be3fe6fc067cc3c00e339",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "1259b534687dd8b3171199ff",
             "relationship": "shared-topic",
             "themes": [
@@ -4774,6 +4592,14 @@
           },
           {
             "id": "1d80e465e65b9589fb749478",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "21b4758ab52123ac78ffa3db",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -4973,14 +4799,6 @@
             "differentSource": true
           },
           {
-            "id": "071be3fe6fc067cc3c00e339",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "1259b534687dd8b3171199ff",
             "relationship": "shared-topic",
             "themes": [
@@ -4990,6 +4808,14 @@
           },
           {
             "id": "1d80e465e65b9589fb749478",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "21b4758ab52123ac78ffa3db",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -5473,7 +5299,7 @@
             "differentSource": true
           },
           {
-            "id": "071be3fe6fc067cc3c00e339",
+            "id": "0e9fb0eb84f13acffdc59012",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -5481,7 +5307,7 @@
             "differentSource": true
           },
           {
-            "id": "0e9fb0eb84f13acffdc59012",
+            "id": "19b4fcb1faac9c9bdbccd358",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -5767,7 +5593,7 @@
             "differentSource": true
           },
           {
-            "id": "071be3fe6fc067cc3c00e339",
+            "id": "1259b534687dd8b3171199ff",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -5775,7 +5601,7 @@
             "differentSource": true
           },
           {
-            "id": "1259b534687dd8b3171199ff",
+            "id": "19b4fcb1faac9c9bdbccd358",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -5899,7 +5725,7 @@
             "differentSource": true
           },
           {
-            "id": "071be3fe6fc067cc3c00e339",
+            "id": "0e9fb0eb84f13acffdc59012",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -5907,7 +5733,7 @@
             "differentSource": true
           },
           {
-            "id": "0e9fb0eb84f13acffdc59012",
+            "id": "19b4fcb1faac9c9bdbccd358",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -6022,7 +5848,7 @@
             "differentSource": true
           },
           {
-            "id": "071be3fe6fc067cc3c00e339",
+            "id": "0e9fb0eb84f13acffdc59012",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -6030,7 +5856,7 @@
             "differentSource": true
           },
           {
-            "id": "0e9fb0eb84f13acffdc59012",
+            "id": "1259b534687dd8b3171199ff",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -6281,7 +6107,7 @@
             "differentSource": true
           },
           {
-            "id": "071be3fe6fc067cc3c00e339",
+            "id": "0e9fb0eb84f13acffdc59012",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -7168,7 +6994,7 @@
             "differentSource": true
           },
           {
-            "id": "071be3fe6fc067cc3c00e339",
+            "id": "0e9fb0eb84f13acffdc59012",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -7176,7 +7002,7 @@
             "differentSource": true
           },
           {
-            "id": "0e9fb0eb84f13acffdc59012",
+            "id": "1259b534687dd8b3171199ff",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -7251,7 +7077,7 @@
             "differentSource": true
           },
           {
-            "id": "071be3fe6fc067cc3c00e339",
+            "id": "0e9fb0eb84f13acffdc59012",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -7259,7 +7085,7 @@
             "differentSource": true
           },
           {
-            "id": "0e9fb0eb84f13acffdc59012",
+            "id": "1259b534687dd8b3171199ff",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
