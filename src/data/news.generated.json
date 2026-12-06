@@ -1,9 +1,96 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-06T15:04:53.714Z",
+  "asOf": "2026-12-06T23:50:24.636Z",
   "timeZone": "UTC",
   "isDemo": false,
   "items": [
+    {
+      "importance": 53,
+      "longTermImportance": 54,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
+      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "独立新闻报道（仍需核对原文）",
+            "points": 4
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "agent-execution",
+            "label": "可验证的智能体执行",
+            "evidence": "headline"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "news",
+          "publisher": "Vox Media",
+          "score": 83,
+          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "00d52199bef25f9eda98fa79",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "1259b534687dd8b3171199ff",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "3f26aeedf307d65bc673b271",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "7486f92aee53bd2c1baf9a09",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "agents",
+      "id": "2d5f451276cd678ec71e54f8",
+      "title": "Apple could build an App Store for AI agents",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "publishedAt": "2026-12-06T19:11:59.000Z",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, ess",
+      "tags": [
+        "智能体",
+        "新闻来源"
+      ]
+    },
     {
       "importance": 80,
       "longTermImportance": 62,
@@ -100,7 +187,7 @@
       ]
     },
     {
-      "importance": 53,
+      "importance": 50,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -121,8 +208,8 @@
             "points": 4
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -157,7 +244,7 @@
             "differentSource": true
           },
           {
-            "id": "3f26aeedf307d65bc673b271",
+            "id": "2d5f451276cd678ec71e54f8",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -165,7 +252,7 @@
             "differentSource": true
           },
           {
-            "id": "7486f92aee53bd2c1baf9a09",
+            "id": "3f26aeedf307d65bc673b271",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -183,93 +270,6 @@
       "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
       "tags": [
         "智能体",
-        "新闻来源"
-      ]
-    },
-    {
-      "importance": 50,
-      "longTermImportance": 54,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：物理任务的泛化、安全和可靠性需要在真实环境评估，演示不能直接代表部署能力。",
-      "longTermImpact": "规则情景（3–10 年）：安全可靠的物理任务自动化可能改变生产与服务流程。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "独立新闻报道（仍需核对原文）",
-            "points": 4
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
-          }
-        ],
-        "themes": [
-          {
-            "id": "physical-automation",
-            "label": "具身智能与物理自动化",
-            "evidence": "headline"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "news",
-          "publisher": "Vox Media",
-          "score": 83,
-          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "149ffec52895f1ca9ef0fe59",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "1d65168ad59cf661a7070994",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "1fa1935d31dccbd04f3fad30",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "c0c7287ee59eac7c7b5bdd8b",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          }
-        ]
-      },
-      "category": "robotics",
-      "id": "9f4c5b3a363371b36cb78aff",
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "publishedAt": "2026-12-05T15:00:00.000Z",
-      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
-      "tags": [
-        "具身智能",
         "新闻来源"
       ]
     },
@@ -414,7 +414,7 @@
             "differentSource": true
           },
           {
-            "id": "01048bd8d003bebf80b543a3",
+            "id": "1259b534687dd8b3171199ff",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -422,7 +422,7 @@
             "differentSource": true
           },
           {
-            "id": "1259b534687dd8b3171199ff",
+            "id": "2d5f451276cd678ec71e54f8",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -509,7 +509,7 @@
             "differentSource": true
           },
           {
-            "id": "9f4c5b3a363371b36cb78aff",
+            "id": "c0c7287ee59eac7c7b5bdd8b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -517,7 +517,7 @@
             "differentSource": true
           },
           {
-            "id": "c0c7287ee59eac7c7b5bdd8b",
+            "id": "c7ef57665e5e9d64429f1e62",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -640,7 +640,7 @@
             "differentSource": true
           },
           {
-            "id": "01048bd8d003bebf80b543a3",
+            "id": "1259b534687dd8b3171199ff",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -648,7 +648,7 @@
             "differentSource": true
           },
           {
-            "id": "1259b534687dd8b3171199ff",
+            "id": "2d5f451276cd678ec71e54f8",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -768,93 +768,6 @@
         "算力基础设施",
         "官方来源",
         "来源更新时间"
-      ]
-    },
-    {
-      "importance": 50,
-      "longTermImportance": 54,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
-      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "独立新闻报道（仍需核对原文）",
-            "points": 4
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
-          }
-        ],
-        "themes": [
-          {
-            "id": "agent-execution",
-            "label": "可验证的智能体执行",
-            "evidence": "excerpt"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "news",
-          "publisher": "TechCrunch",
-          "score": 83,
-          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "00d52199bef25f9eda98fa79",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "1259b534687dd8b3171199ff",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "3f26aeedf307d65bc673b271",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "4867bfdeb843196c6aa57b0d",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          }
-        ]
-      },
-      "category": "ai",
-      "id": "01048bd8d003bebf80b543a3",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "publishedAt": "2026-12-04T13:00:00.000Z",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "tags": [
-        "AI 模型",
-        "新闻来源"
       ]
     },
     {
@@ -1357,14 +1270,6 @@
             "differentSource": true
           },
           {
-            "id": "01048bd8d003bebf80b543a3",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "1259b534687dd8b3171199ff",
             "relationship": "shared-topic",
             "themes": [
@@ -1374,6 +1279,14 @@
           },
           {
             "id": "1d80e465e65b9589fb749478",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "2d5f451276cd678ec71e54f8",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -2089,7 +2002,7 @@
             "differentSource": true
           },
           {
-            "id": "9f4c5b3a363371b36cb78aff",
+            "id": "f4d5cc76792a20c67ba410f5",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -2097,12 +2010,12 @@
             "differentSource": true
           },
           {
-            "id": "f4d5cc76792a20c67ba410f5",
+            "id": "149ffec52895f1ca9ef0fe59",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
             ],
-            "differentSource": true
+            "differentSource": false
           }
         ]
       },
@@ -2442,7 +2355,7 @@
             "differentSource": true
           },
           {
-            "id": "01048bd8d003bebf80b543a3",
+            "id": "1d80e465e65b9589fb749478",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -2450,7 +2363,7 @@
             "differentSource": true
           },
           {
-            "id": "1d80e465e65b9589fb749478",
+            "id": "2d5f451276cd678ec71e54f8",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -2665,14 +2578,6 @@
             "differentSource": true
           },
           {
-            "id": "01048bd8d003bebf80b543a3",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "1259b534687dd8b3171199ff",
             "relationship": "shared-topic",
             "themes": [
@@ -2682,6 +2587,14 @@
           },
           {
             "id": "1d80e465e65b9589fb749478",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "2d5f451276cd678ec71e54f8",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -2808,7 +2721,7 @@
             "differentSource": true
           },
           {
-            "id": "9f4c5b3a363371b36cb78aff",
+            "id": "c0c7287ee59eac7c7b5bdd8b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -2816,7 +2729,7 @@
             "differentSource": true
           },
           {
-            "id": "c0c7287ee59eac7c7b5bdd8b",
+            "id": "c7ef57665e5e9d64429f1e62",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -2905,15 +2818,15 @@
             "differentSource": true
           },
           {
-            "id": "01048bd8d003bebf80b543a3",
+            "id": "055dc3e935f53a9e4088e3d6",
             "relationship": "shared-topic",
             "themes": [
-              "agent-execution"
+              "inference-economics"
             ],
             "differentSource": true
           },
           {
-            "id": "055dc3e935f53a9e4088e3d6",
+            "id": "06863d94c187626f5c0040cd",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -3300,14 +3213,6 @@
             "differentSource": true
           },
           {
-            "id": "01048bd8d003bebf80b543a3",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "1259b534687dd8b3171199ff",
             "relationship": "shared-topic",
             "themes": [
@@ -3317,6 +3222,14 @@
           },
           {
             "id": "1d80e465e65b9589fb749478",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "2d5f451276cd678ec71e54f8",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -3439,7 +3352,7 @@
             "differentSource": true
           },
           {
-            "id": "9f4c5b3a363371b36cb78aff",
+            "id": "f4d5cc76792a20c67ba410f5",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -3447,12 +3360,12 @@
             "differentSource": true
           },
           {
-            "id": "f4d5cc76792a20c67ba410f5",
+            "id": "149ffec52895f1ca9ef0fe59",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
             ],
-            "differentSource": true
+            "differentSource": false
           }
         ]
       },
@@ -3530,7 +3443,7 @@
             "differentSource": true
           },
           {
-            "id": "9f4c5b3a363371b36cb78aff",
+            "id": "f4d5cc76792a20c67ba410f5",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -3538,12 +3451,12 @@
             "differentSource": true
           },
           {
-            "id": "f4d5cc76792a20c67ba410f5",
+            "id": "c0c7287ee59eac7c7b5bdd8b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
             ],
-            "differentSource": true
+            "differentSource": false
           }
         ]
       },
@@ -4197,14 +4110,6 @@
             "differentSource": true
           },
           {
-            "id": "01048bd8d003bebf80b543a3",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "1259b534687dd8b3171199ff",
             "relationship": "shared-topic",
             "themes": [
@@ -4214,6 +4119,14 @@
           },
           {
             "id": "1d80e465e65b9589fb749478",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "2d5f451276cd678ec71e54f8",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -4468,7 +4381,7 @@
             "differentSource": true
           },
           {
-            "id": "01048bd8d003bebf80b543a3",
+            "id": "1d80e465e65b9589fb749478",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -4476,7 +4389,7 @@
             "differentSource": true
           },
           {
-            "id": "1d80e465e65b9589fb749478",
+            "id": "2d5f451276cd678ec71e54f8",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -4678,14 +4591,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "01048bd8d003bebf80b543a3",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "1259b534687dd8b3171199ff",
             "relationship": "shared-topic",
             "themes": [
@@ -4703,6 +4608,14 @@
           },
           {
             "id": "21b4758ab52123ac78ffa3db",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "21e886491b30cfff0403f0b9",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -4894,14 +4807,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "01048bd8d003bebf80b543a3",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "1259b534687dd8b3171199ff",
             "relationship": "shared-topic",
             "themes": [
@@ -4919,6 +4824,14 @@
           },
           {
             "id": "21b4758ab52123ac78ffa3db",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "21e886491b30cfff0403f0b9",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -5394,14 +5307,6 @@
             "differentSource": true
           },
           {
-            "id": "01048bd8d003bebf80b543a3",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "0e9fb0eb84f13acffdc59012",
             "relationship": "shared-topic",
             "themes": [
@@ -5411,6 +5316,14 @@
           },
           {
             "id": "19b4fcb1faac9c9bdbccd358",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "1d80e465e65b9589fb749478",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -5688,14 +5601,6 @@
             "differentSource": true
           },
           {
-            "id": "01048bd8d003bebf80b543a3",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "1259b534687dd8b3171199ff",
             "relationship": "shared-topic",
             "themes": [
@@ -5705,6 +5610,14 @@
           },
           {
             "id": "19b4fcb1faac9c9bdbccd358",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "1d80e465e65b9589fb749478",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -5820,14 +5733,6 @@
             "differentSource": true
           },
           {
-            "id": "01048bd8d003bebf80b543a3",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "0e9fb0eb84f13acffdc59012",
             "relationship": "shared-topic",
             "themes": [
@@ -5837,6 +5742,14 @@
           },
           {
             "id": "19b4fcb1faac9c9bdbccd358",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "1d80e465e65b9589fb749478",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -5935,14 +5848,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "01048bd8d003bebf80b543a3",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "02e9abf47eaf3fa01f98fe0d",
             "relationship": "shared-topic",
             "themes": [
@@ -5960,6 +5865,14 @@
           },
           {
             "id": "1259b534687dd8b3171199ff",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "1d80e465e65b9589fb749478",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -6194,14 +6107,6 @@
             "differentSource": true
           },
           {
-            "id": "01048bd8d003bebf80b543a3",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "02e9abf47eaf3fa01f98fe0d",
             "relationship": "shared-topic",
             "themes": [
@@ -6211,6 +6116,14 @@
           },
           {
             "id": "0e9fb0eb84f13acffdc59012",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "1259b534687dd8b3171199ff",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
