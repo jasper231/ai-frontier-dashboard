@@ -1,9 +1,227 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-18T11:53:42.989Z",
+  "asOf": "2026-12-18T17:17:06.272Z",
   "timeZone": "UTC",
   "isDemo": false,
   "items": [
+    {
+      "importance": 57,
+      "longTermImportance": 54,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
+      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "存在可核验的量化主张（未验证）",
+            "points": 4
+          },
+          {
+            "reason": "独立新闻报道（仍需核对原文）",
+            "points": 4
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "agent-execution",
+            "label": "可验证的智能体执行",
+            "evidence": "excerpt"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "news",
+          "publisher": "Vox Media",
+          "score": 83,
+          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "01b21ec69764aec6c836f926",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "021aa544424639e12d6e3378",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "07658956d3a447949aaa42a8",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0c990036e4da0f262e581d3c",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "agents",
+      "id": "7d4d9ecdf3e686847ec4d8d3",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "publishedAt": "2026-12-18T13:00:03.000Z",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the A",
+      "tags": [
+        "智能体",
+        "新闻来源"
+      ]
+    },
+    {
+      "importance": 53,
+      "longTermImportance": 54,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：结算效率和覆盖范围可能变化，但合规、储备、兑付和对手方风险仍需评估。",
+      "longTermImpact": "规则情景（3–10 年）：可互操作的数字结算可能改变跨境资金与商业流程。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "独立新闻报道（仍需核对原文）",
+            "points": 4
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "digital-settlement",
+            "label": "数字结算基础设施",
+            "evidence": "excerpt"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "news",
+          "publisher": "Vox Media",
+          "score": 83,
+          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "1d45237c06839eeedac54aae",
+            "relationship": "shared-topic",
+            "themes": [
+              "digital-settlement"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "3426130cdb5b65fbf971ee39",
+            "relationship": "shared-topic",
+            "themes": [
+              "digital-settlement"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "cc6bf46c2349ec4a1b653191",
+            "relationship": "shared-topic",
+            "themes": [
+              "digital-settlement"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "ai",
+      "id": "5d71f4713a843de6f37e830d",
+      "title": "In 2026, we asked what TVs were really doing with our data",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "summary": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared to set clear boundaries around the collection of our data. But since then, it seems […]",
+      "tags": [
+        "AI 模型",
+        "新闻来源"
+      ]
+    },
+    {
+      "importance": 66,
+      "longTermImportance": 40,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
+      "longTermImpact": "规则情景（3–10 年）：是否形成长期影响取决于可复现效果与持续采用。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "具体发布或部署事件",
+            "points": 17
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [],
+        "sourceQuality": {
+          "kind": "official",
+          "publisher": "OpenAI",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": []
+      },
+      "category": "ai",
+      "id": "59a3bc9939b05d6be576fd5b",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "tags": [
+        "AI 模型",
+        "官方来源"
+      ]
+    },
     {
       "importance": 49,
       "longTermImportance": 40,
@@ -821,14 +1039,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -846,6 +1056,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -1015,14 +1233,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -1040,6 +1250,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -1426,14 +1644,6 @@
             "differentSource": true
           },
           {
-            "id": "2879cf6a3d3a5d6f6b92d74b",
-            "relationship": "shared-topic",
-            "themes": [
-              "compute-supply"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "41662e5aecd5b067d63cb06e",
             "relationship": "shared-topic",
             "themes": [
@@ -1443,6 +1653,14 @@
           },
           {
             "id": "5c8eda3f0ea97798a8086c36",
+            "relationship": "shared-topic",
+            "themes": [
+              "compute-supply"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "7c15b92f8f920c912c0e7a5c",
             "relationship": "shared-topic",
             "themes": [
               "compute-supply"
@@ -2555,14 +2773,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -2580,6 +2790,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -3297,14 +3515,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -3322,6 +3532,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -3600,14 +3818,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -3625,6 +3835,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -3695,14 +3913,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -3720,6 +3930,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -3885,14 +4103,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -3910,6 +4120,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -4032,14 +4250,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -4057,6 +4267,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -4127,14 +4345,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -4152,6 +4362,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -4421,14 +4639,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -4446,6 +4656,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -4516,14 +4734,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -4541,6 +4751,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -5638,7 +5856,7 @@
             "differentSource": true
           },
           {
-            "id": "12dee5560a34cf2c0e9e8872",
+            "id": "13b91d32d5067fdda7e14a44",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -5646,7 +5864,7 @@
             "differentSource": true
           },
           {
-            "id": "13b91d32d5067fdda7e14a44",
+            "id": "14635eea0cca4864882630a1",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -6566,14 +6784,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -6591,6 +6801,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -6873,7 +7091,7 @@
             "differentSource": true
           },
           {
-            "id": "12dee5560a34cf2c0e9e8872",
+            "id": "13b91d32d5067fdda7e14a44",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -6881,7 +7099,7 @@
             "differentSource": true
           },
           {
-            "id": "13b91d32d5067fdda7e14a44",
+            "id": "14635eea0cca4864882630a1",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -7130,14 +7348,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -7155,6 +7365,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -7885,14 +8103,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -7910,6 +8120,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -8296,14 +8514,6 @@
             "differentSource": true
           },
           {
-            "id": "2879cf6a3d3a5d6f6b92d74b",
-            "relationship": "shared-topic",
-            "themes": [
-              "compute-supply"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "3d07713bc7c6ee10b98650b2",
             "relationship": "shared-topic",
             "themes": [
@@ -8313,6 +8523,14 @@
           },
           {
             "id": "41662e5aecd5b067d63cb06e",
+            "relationship": "shared-topic",
+            "themes": [
+              "compute-supply"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "5c8eda3f0ea97798a8086c36",
             "relationship": "shared-topic",
             "themes": [
               "compute-supply"
@@ -8427,14 +8645,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -8452,6 +8662,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -8757,14 +8975,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -8782,6 +8992,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -9403,14 +9621,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -9428,6 +9638,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -9494,14 +9712,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -9519,6 +9729,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -9689,14 +9907,6 @@
             "differentSource": true
           },
           {
-            "id": "2879cf6a3d3a5d6f6b92d74b",
-            "relationship": "shared-topic",
-            "themes": [
-              "compute-supply"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "41662e5aecd5b067d63cb06e",
             "relationship": "shared-topic",
             "themes": [
@@ -9706,6 +9916,14 @@
           },
           {
             "id": "5c8eda3f0ea97798a8086c36",
+            "relationship": "shared-topic",
+            "themes": [
+              "compute-supply"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "7c15b92f8f920c912c0e7a5c",
             "relationship": "shared-topic",
             "themes": [
               "compute-supply"
@@ -10111,14 +10329,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -10136,6 +10346,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -10384,14 +10602,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -10409,6 +10619,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -11214,14 +11432,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -11239,6 +11449,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -11687,14 +11905,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -11712,6 +11922,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -11874,14 +12092,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -11899,6 +12109,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -12371,14 +12589,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -12396,6 +12606,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -12668,14 +12886,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -12693,6 +12903,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -13059,14 +13277,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -13084,6 +13294,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -13150,14 +13368,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -13175,6 +13385,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -13241,14 +13459,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -13266,6 +13476,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -13772,14 +13990,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -13797,6 +14007,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -13875,7 +14093,7 @@
             "differentSource": true
           },
           {
-            "id": "12dee5560a34cf2c0e9e8872",
+            "id": "13b91d32d5067fdda7e14a44",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -13883,7 +14101,7 @@
             "differentSource": true
           },
           {
-            "id": "13b91d32d5067fdda7e14a44",
+            "id": "14635eea0cca4864882630a1",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -13946,14 +14164,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -13971,6 +14181,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -14312,14 +14530,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -14337,6 +14547,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -14495,14 +14713,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -14520,6 +14730,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -14582,14 +14800,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -14607,6 +14817,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -14669,14 +14887,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -14694,6 +14904,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -15122,14 +15340,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -15147,6 +15357,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -16217,14 +16435,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -16242,6 +16452,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -16582,14 +16800,6 @@
             "differentSource": true
           },
           {
-            "id": "2879cf6a3d3a5d6f6b92d74b",
-            "relationship": "shared-topic",
-            "themes": [
-              "compute-supply"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "3d07713bc7c6ee10b98650b2",
             "relationship": "shared-topic",
             "themes": [
@@ -16599,6 +16809,14 @@
           },
           {
             "id": "41662e5aecd5b067d63cb06e",
+            "relationship": "shared-topic",
+            "themes": [
+              "compute-supply"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "5c8eda3f0ea97798a8086c36",
             "relationship": "shared-topic",
             "themes": [
               "compute-supply"
@@ -16949,14 +17167,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -16974,6 +17184,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -17219,14 +17437,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -17244,6 +17454,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -17306,14 +17524,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -17331,6 +17541,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -17401,6 +17619,14 @@
             "differentSource": true
           },
           {
+            "id": "5d71f4713a843de6f37e830d",
+            "relationship": "shared-topic",
+            "themes": [
+              "digital-settlement"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "3426130cdb5b65fbf971ee39",
             "relationship": "shared-topic",
             "themes": [
@@ -17464,14 +17690,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -17489,6 +17707,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -17821,14 +18047,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -17846,6 +18064,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -17908,14 +18134,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -17933,6 +18151,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -17995,14 +18221,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -18020,6 +18238,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -18465,14 +18691,6 @@
             "differentSource": true
           },
           {
-            "id": "2879cf6a3d3a5d6f6b92d74b",
-            "relationship": "shared-topic",
-            "themes": [
-              "compute-supply"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "41662e5aecd5b067d63cb06e",
             "relationship": "shared-topic",
             "themes": [
@@ -18482,6 +18700,14 @@
           },
           {
             "id": "5c8eda3f0ea97798a8086c36",
+            "relationship": "shared-topic",
+            "themes": [
+              "compute-supply"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "7c15b92f8f920c912c0e7a5c",
             "relationship": "shared-topic",
             "themes": [
               "compute-supply"
@@ -18544,14 +18770,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "12dee5560a34cf2c0e9e8872",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "275017b56f83ea77697b386b",
             "relationship": "shared-topic",
             "themes": [
@@ -18569,6 +18787,14 @@
           },
           {
             "id": "361e2de483d07cc468862547",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "53cfca28b6e9faf65d876d84",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -22871,11 +23097,11 @@
       ]
     },
     {
-      "importance": 53,
-      "longTermImportance": 54,
+      "importance": 68,
+      "longTermImportance": 62,
       "horizonYears": 5,
-      "whyItMatters": "规则分析：物理任务的泛化、安全和可靠性需要在真实环境评估，演示不能直接代表部署能力。",
-      "longTermImpact": "规则情景（3–10 年）：安全可靠的物理任务自动化可能改变生产与服务流程。",
+      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
+      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
       "ruleAnalysis": {
         "version": "public-quality-v1",
         "scoring": [
@@ -22888,8 +23114,12 @@
             "points": 8
           },
           {
-            "reason": "独立新闻报道（仍需核对原文）",
-            "points": 4
+            "reason": "能力、安全或效率变化",
+            "points": 11
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
           },
           {
             "reason": "近一天的来源时间",
@@ -22898,63 +23128,63 @@
         ],
         "themes": [
           {
-            "id": "physical-automation",
-            "label": "具身智能与物理自动化",
-            "evidence": "excerpt"
+            "id": "agent-execution",
+            "label": "可验证的智能体执行",
+            "evidence": "headline"
           }
         ],
         "sourceQuality": {
-          "kind": "news",
-          "publisher": "Vox Media",
-          "score": 83,
-          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
+          "kind": "official",
+          "publisher": "Hugging Face",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
         },
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "04f3dd43035171a1ca0d2fdc",
+            "id": "01b21ec69764aec6c836f926",
             "relationship": "shared-topic",
             "themes": [
-              "physical-automation"
+              "agent-execution"
             ],
             "differentSource": true
           },
           {
-            "id": "0f02afb893c1a2e639916ce1",
+            "id": "021aa544424639e12d6e3378",
             "relationship": "shared-topic",
             "themes": [
-              "physical-automation"
+              "agent-execution"
             ],
             "differentSource": true
           },
           {
-            "id": "13b91d32d5067fdda7e14a44",
+            "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
-              "physical-automation"
+              "agent-execution"
             ],
             "differentSource": true
           },
           {
-            "id": "14635eea0cca4864882630a1",
+            "id": "0c990036e4da0f262e581d3c",
             "relationship": "shared-topic",
             "themes": [
-              "physical-automation"
+              "agent-execution"
             ],
             "differentSource": true
           }
         ]
       },
-      "category": "robotics",
-      "id": "12dee5560a34cf2c0e9e8872",
-      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-      "publishedAt": "2026-12-17T23:05:35.000Z",
-      "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendan",
+      "category": "agents",
+      "id": "69748ed582278ac19b50f77d",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "tags": [
-        "具身智能",
-        "新闻来源"
+        "智能体",
+        "官方来源"
       ]
     },
     {
@@ -23015,7 +23245,7 @@
             "differentSource": true
           },
           {
-            "id": "2879cf6a3d3a5d6f6b92d74b",
+            "id": "36e724c1e0046a5ffbb9e27e",
             "relationship": "shared-topic",
             "themes": [
               "compute-supply"
@@ -23023,7 +23253,7 @@
             "differentSource": true
           },
           {
-            "id": "36e724c1e0046a5ffbb9e27e",
+            "id": "3d07713bc7c6ee10b98650b2",
             "relationship": "shared-topic",
             "themes": [
               "compute-supply"
@@ -23954,7 +24184,7 @@
       ]
     },
     {
-      "importance": 57,
+      "importance": 54,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -23975,8 +24205,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -24041,7 +24271,7 @@
       ]
     },
     {
-      "importance": 74,
+      "importance": 71,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -24070,8 +24300,8 @@
             "points": 4
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -24136,7 +24366,7 @@
       ]
     },
     {
-      "importance": 66,
+      "importance": 63,
       "longTermImportance": 40,
       "horizonYears": 5,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -24157,8 +24387,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [],
@@ -24184,7 +24414,7 @@
       ]
     },
     {
-      "importance": 49,
+      "importance": 46,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -24201,8 +24431,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [],
@@ -24228,7 +24458,7 @@
       ]
     },
     {
-      "importance": 49,
+      "importance": 46,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -24245,8 +24475,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [],
@@ -24272,7 +24502,7 @@
       ]
     },
     {
-      "importance": 68,
+      "importance": 65,
       "longTermImportance": 70,
       "horizonYears": 7,
       "whyItMatters": "规则分析：推理成本、延迟与质量之间的取舍可能决定应用能否规模化，需用真实负载验证。",
@@ -24297,8 +24527,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -24372,7 +24602,7 @@
       ]
     },
     {
-      "importance": 57,
+      "importance": 54,
       "longTermImportance": 62,
       "horizonYears": 7,
       "whyItMatters": "规则分析：推理成本、延迟与质量之间的取舍可能决定应用能否规模化，需用真实负载验证。",
@@ -24393,8 +24623,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -24468,7 +24698,7 @@
       ]
     },
     {
-      "importance": 57,
+      "importance": 54,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -24489,8 +24719,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -24555,7 +24785,7 @@
       ]
     },
     {
-      "importance": 49,
+      "importance": 46,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -24572,8 +24802,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [],
@@ -24599,7 +24829,7 @@
       ]
     },
     {
-      "importance": 65,
+      "importance": 62,
       "longTermImportance": 77,
       "horizonYears": 7,
       "whyItMatters": "规则分析：开放接口和可迁移性可能降低接入成本，但许可、维护和兼容性仍需评估。",
@@ -24624,8 +24854,8 @@
             "points": 4
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -24747,7 +24977,7 @@
             "differentSource": true
           },
           {
-            "id": "12dee5560a34cf2c0e9e8872",
+            "id": "13b91d32d5067fdda7e14a44",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -24755,7 +24985,7 @@
             "differentSource": true
           },
           {
-            "id": "13b91d32d5067fdda7e14a44",
+            "id": "14635eea0cca4864882630a1",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -24834,7 +25064,7 @@
             "differentSource": true
           },
           {
-            "id": "12dee5560a34cf2c0e9e8872",
+            "id": "13b91d32d5067fdda7e14a44",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -24842,7 +25072,7 @@
             "differentSource": true
           },
           {
-            "id": "13b91d32d5067fdda7e14a44",
+            "id": "14635eea0cca4864882630a1",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -25433,93 +25663,6 @@
       "tags": [
         "AI 模型",
         "官方来源"
-      ]
-    },
-    {
-      "importance": 50,
-      "longTermImportance": 54,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：可获得的算力、内存带宽和能耗共同约束模型训练与部署，需区分规格与实测收益。",
-      "longTermImpact": "规则情景（3–10 年）：计算与能源供给可能持续约束 AI 的成本与规模。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "独立新闻报道（仍需核对原文）",
-            "points": 4
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
-          }
-        ],
-        "themes": [
-          {
-            "id": "compute-supply",
-            "label": "算力与内存约束",
-            "evidence": "excerpt"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "news",
-          "publisher": "Condé Nast",
-          "score": 83,
-          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "0109712c6525a2d374d2b405",
-            "relationship": "shared-topic",
-            "themes": [
-              "compute-supply"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "1b4a1720aa1d0600c8e74e83",
-            "relationship": "shared-topic",
-            "themes": [
-              "compute-supply"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "36e724c1e0046a5ffbb9e27e",
-            "relationship": "shared-topic",
-            "themes": [
-              "compute-supply"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "3d07713bc7c6ee10b98650b2",
-            "relationship": "shared-topic",
-            "themes": [
-              "compute-supply"
-            ],
-            "differentSource": true
-          }
-        ]
-      },
-      "category": "chips",
-      "id": "2879cf6a3d3a5d6f6b92d74b",
-      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-      "publishedAt": "2026-12-16T15:14:56.000Z",
-      "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
-      "tags": [
-        "算力基础设施",
-        "新闻来源"
       ]
     },
     {
@@ -26602,7 +26745,7 @@
             "differentSource": true
           },
           {
-            "id": "12dee5560a34cf2c0e9e8872",
+            "id": "13b91d32d5067fdda7e14a44",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -26610,7 +26753,7 @@
             "differentSource": true
           },
           {
-            "id": "13b91d32d5067fdda7e14a44",
+            "id": "14635eea0cca4864882630a1",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -27539,7 +27682,7 @@
             "differentSource": true
           },
           {
-            "id": "12dee5560a34cf2c0e9e8872",
+            "id": "13b91d32d5067fdda7e14a44",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -27547,7 +27690,7 @@
             "differentSource": true
           },
           {
-            "id": "13b91d32d5067fdda7e14a44",
+            "id": "14635eea0cca4864882630a1",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -27797,7 +27940,7 @@
       ]
     },
     {
-      "importance": 71,
+      "importance": 68,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -27820,10 +27963,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [
@@ -27888,7 +28027,7 @@
       ]
     },
     {
-      "importance": 46,
+      "importance": 43,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -27903,10 +28042,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -28524,7 +28659,7 @@
             "differentSource": true
           },
           {
-            "id": "2879cf6a3d3a5d6f6b92d74b",
+            "id": "36e724c1e0046a5ffbb9e27e",
             "relationship": "shared-topic",
             "themes": [
               "compute-supply"
@@ -28532,7 +28667,7 @@
             "differentSource": true
           },
           {
-            "id": "36e724c1e0046a5ffbb9e27e",
+            "id": "3d07713bc7c6ee10b98650b2",
             "relationship": "shared-topic",
             "themes": [
               "compute-supply"
@@ -28727,7 +28862,7 @@
             "differentSource": true
           },
           {
-            "id": "2879cf6a3d3a5d6f6b92d74b",
+            "id": "36e724c1e0046a5ffbb9e27e",
             "relationship": "shared-topic",
             "themes": [
               "compute-supply"
@@ -28735,7 +28870,7 @@
             "differentSource": true
           },
           {
-            "id": "36e724c1e0046a5ffbb9e27e",
+            "id": "3d07713bc7c6ee10b98650b2",
             "relationship": "shared-topic",
             "themes": [
               "compute-supply"
@@ -28854,7 +28989,7 @@
             "differentSource": true
           },
           {
-            "id": "12dee5560a34cf2c0e9e8872",
+            "id": "13b91d32d5067fdda7e14a44",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -28862,7 +28997,7 @@
             "differentSource": true
           },
           {
-            "id": "13b91d32d5067fdda7e14a44",
+            "id": "14635eea0cca4864882630a1",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -28937,7 +29072,7 @@
             "differentSource": true
           },
           {
-            "id": "12dee5560a34cf2c0e9e8872",
+            "id": "13b91d32d5067fdda7e14a44",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -28945,7 +29080,7 @@
             "differentSource": true
           },
           {
-            "id": "13b91d32d5067fdda7e14a44",
+            "id": "14635eea0cca4864882630a1",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -29020,7 +29155,7 @@
             "differentSource": true
           },
           {
-            "id": "12dee5560a34cf2c0e9e8872",
+            "id": "13b91d32d5067fdda7e14a44",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -29028,7 +29163,7 @@
             "differentSource": true
           },
           {
-            "id": "13b91d32d5067fdda7e14a44",
+            "id": "14635eea0cca4864882630a1",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -29944,6 +30079,50 @@
       ]
     },
     {
+      "importance": 60,
+      "longTermImportance": 40,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
+      "longTermImpact": "规则情景（3–10 年）：是否形成长期影响取决于可复现效果与持续采用。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "具体发布或部署事件",
+            "points": 17
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          }
+        ],
+        "themes": [],
+        "sourceQuality": {
+          "kind": "official",
+          "publisher": "Google",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": []
+      },
+      "category": "ai",
+      "id": "225b3409f5f46e705488867f",
+      "title": "Introducing Gemini Helium",
+      "source": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "publishedAt": "2026-12-08T14:20:38.000Z",
+      "summary": "Introducing Gemini Helium",
+      "tags": [
+        "AI 模型",
+        "官方来源"
+      ]
+    },
+    {
       "importance": 43,
       "longTermImportance": 40,
       "horizonYears": 1,
@@ -30240,7 +30419,7 @@
             "differentSource": true
           },
           {
-            "id": "12dee5560a34cf2c0e9e8872",
+            "id": "13b91d32d5067fdda7e14a44",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -30248,7 +30427,7 @@
             "differentSource": true
           },
           {
-            "id": "13b91d32d5067fdda7e14a44",
+            "id": "14635eea0cca4864882630a1",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -30827,14 +31006,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "2879cf6a3d3a5d6f6b92d74b",
-            "relationship": "shared-topic",
-            "themes": [
-              "compute-supply"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "41662e5aecd5b067d63cb06e",
             "relationship": "shared-topic",
             "themes": [
@@ -30852,6 +31023,14 @@
           },
           {
             "id": "7c15b92f8f920c912c0e7a5c",
+            "relationship": "shared-topic",
+            "themes": [
+              "compute-supply"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "83f53d7fcbd43b0dff8ade29",
             "relationship": "shared-topic",
             "themes": [
               "compute-supply"
@@ -35040,73 +35219,6 @@
       ]
     },
     {
-      "importance": 51,
-      "longTermImportance": 54,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：物理任务的泛化、安全和可靠性需要在真实环境评估，演示不能直接代表部署能力。",
-      "longTermImpact": "规则情景（3–10 年）：安全可靠的物理任务自动化可能改变生产与服务流程。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "直接公开的一手来源",
-            "points": 8
-          }
-        ],
-        "themes": [
-          {
-            "id": "physical-automation",
-            "label": "具身智能与物理自动化",
-            "evidence": "headline"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "research",
-          "publisher": "MIT Robotics",
-          "score": 85,
-          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "6b6709b612e5913e3ffca54a",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "c0c7287ee59eac7c7b5bdd8b",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          }
-        ]
-      },
-      "category": "robotics",
-      "id": "f4d5cc76792a20c67ba410f5",
-      "title": "This featherweight, flying robot carries its own sensors and computers",
-      "source": "MIT Robotics",
-      "sourceUrl": "https://news.mit.edu/2026/featherweight-flying-robot-carries-its-own-sensors-and-computers-1118",
-      "publishedAt": "2026-11-18T19:00:00.000Z",
-      "summary": "The speedy microrobot flies without an attached motion-capture system, moving it closer to applications like agriculture or industrial surveillance.",
-      "tags": [
-        "具身智能",
-        "研究来源"
-      ]
-    },
-    {
       "importance": 43,
       "longTermImportance": 40,
       "horizonYears": 1,
@@ -38073,46 +38185,6 @@
         "themes": [],
         "sourceQuality": {
           "kind": "official",
-          "publisher": "OpenAI",
-          "score": 90,
-          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": []
-      },
-      "category": "ai",
-      "id": "f3fc54cd1d78c100d666a9c2",
-      "title": "Work at the Frontier: AI’s effect on freelance work",
-      "source": "OpenAI",
-      "sourceUrl": "https://openai.com/index/ai-effect-on-freelance-work",
-      "publishedAt": "2026-11-10T07:00:00.000Z",
-      "summary": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects.",
-      "tags": [
-        "AI 模型",
-        "官方来源"
-      ]
-    },
-    {
-      "importance": 43,
-      "longTermImportance": 40,
-      "horizonYears": 1,
-      "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
-      "longTermImpact": "规则情景（3–10 年）：是否形成长期影响取决于可复现效果与持续采用。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "直接公开的一手来源",
-            "points": 8
-          }
-        ],
-        "themes": [],
-        "sourceQuality": {
-          "kind": "official",
           "publisher": "Hugging Face",
           "score": 90,
           "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
@@ -38208,16 +38280,7 @@
           "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
         },
         "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "f4d5cc76792a20c67ba410f5",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          }
-        ]
+        "relatedNews": []
       },
       "category": "robotics",
       "id": "6b6709b612e5913e3ffca54a",
@@ -43229,14 +43292,6 @@
               "inference-economics"
             ],
             "differentSource": false
-          },
-          {
-            "id": "eab5285cfdebeb65a8ef35d4",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": false
           }
         ]
       },
@@ -43458,14 +43513,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "eab5285cfdebeb65a8ef35d4",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": false
-          },
-          {
             "id": "f1c76f23a788b6884a2877cd",
             "relationship": "shared-topic",
             "themes": [
@@ -43482,77 +43529,6 @@
       "sourceUrl": "https://huggingface.co/blog/pwc-search",
       "publishedAt": "2026-08-21T00:00:00.000Z",
       "summary": "How Hugging Face Inference Endpoints, Jobs, and Buckets Power Search on Papers with Code",
-      "tags": [
-        "AI 模型",
-        "官方来源"
-      ]
-    },
-    {
-      "importance": 55,
-      "longTermImportance": 54,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：推理成本、延迟与质量之间的取舍可能决定应用能否规模化，需用真实负载验证。",
-      "longTermImpact": "规则情景（3–10 年）：低成本、可用的推理服务可能成为 AI 应用基础设施。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "存在可核验的量化主张（未验证）",
-            "points": 4
-          },
-          {
-            "reason": "直接公开的一手来源",
-            "points": 8
-          }
-        ],
-        "themes": [
-          {
-            "id": "inference-economics",
-            "label": "推理成本与效率",
-            "evidence": "headline"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "official",
-          "publisher": "Hugging Face",
-          "score": 90,
-          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "966123ef613d7e9a038f2daf",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": false
-          },
-          {
-            "id": "f1c76f23a788b6884a2877cd",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": false
-          }
-        ]
-      },
-      "category": "ai",
-      "id": "eab5285cfdebeb65a8ef35d4",
-      "title": "Up to 3.2x Faster Inference with LFM2.5-DSpark",
-      "source": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm25-dspark",
-      "publishedAt": "2026-08-20T16:52:57.000Z",
-      "summary": "Up to 3.2x Faster Inference with LFM2.5-DSpark",
       "tags": [
         "AI 模型",
         "官方来源"
@@ -47384,46 +47360,6 @@
       "summary": "*The North Star of the Platform team is for Ethereum to scale as a cohesive system and enable confident adoption by all users. This post is intended to share our perspective on the L1 \\ L2 relationship, the roles of each layer, and how we (as an ecosystem) are leveraging...",
       "tags": [
         "稳定币与可信基础设施",
-        "官方来源"
-      ]
-    },
-    {
-      "importance": 43,
-      "longTermImportance": 40,
-      "horizonYears": 1,
-      "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
-      "longTermImpact": "规则情景（3–10 年）：是否形成长期影响取决于可复现效果与持续采用。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "直接公开的一手来源",
-            "points": 8
-          }
-        ],
-        "themes": [],
-        "sourceQuality": {
-          "kind": "official",
-          "publisher": "Google",
-          "score": 90,
-          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": []
-      },
-      "category": "ai",
-      "id": "91585a9d09e0a2d1d777b821",
-      "title": "Measuring progress toward AGI: A cognitive framework",
-      "source": "Google DeepMind",
-      "sourceUrl": "https://deepmind.google/blog/measuring-progress-toward-agi-a-cognitive-framework/",
-      "publishedAt": "2026-03-17T16:03:47.000Z",
-      "summary": "We’re introducing a framework to measure progress toward AGI, and launching a Kaggle hackathon to build the relevant evaluations.",
-      "tags": [
-        "AI 模型",
         "官方来源"
       ]
     },
