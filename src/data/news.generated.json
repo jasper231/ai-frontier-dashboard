@@ -1,9 +1,1213 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-21T09:59:35.457Z",
+  "asOf": "2026-12-21T20:42:56.558Z",
   "timeZone": "UTC",
   "isDemo": false,
   "items": [
+    {
+      "importance": 53,
+      "longTermImportance": 54,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：物理任务的泛化、安全和可靠性需要在真实环境评估，演示不能直接代表部署能力。",
+      "longTermImpact": "规则情景（3–10 年）：安全可靠的物理任务自动化可能改变生产与服务流程。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "独立新闻报道（仍需核对原文）",
+            "points": 4
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "physical-automation",
+            "label": "具身智能与物理自动化",
+            "evidence": "headline"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "news",
+          "publisher": "Condé Nast",
+          "score": 83,
+          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "00b18fd1a9ccf62e102791f0",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0243b01be9c34380ababa93f",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "051479c4d35e02cec4d4f1e1",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "08d83454befe3ad2398023b8",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "robotics",
+      "id": "400b2fc5afa9f723ea37fbbd",
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "publishedAt": "2026-12-21T20:29:59.000Z",
+      "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+      "tags": [
+        "具身智能",
+        "新闻来源"
+      ]
+    },
+    {
+      "importance": 73,
+      "longTermImportance": 77,
+      "horizonYears": 7,
+      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
+      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "架构、开放生态或协议影响",
+            "points": 12
+          },
+          {
+            "reason": "存在可核验的量化主张（未验证）",
+            "points": 4
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "agent-execution",
+            "label": "可验证的智能体执行",
+            "evidence": "excerpt"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "official",
+          "publisher": "Amazon",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "027cf70cca5fdfdc7abb92c5",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "03010275b84bf7d8be86f087",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "051479c4d35e02cec4d4f1e1",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "agents",
+      "id": "0cad844ca666f567bbbd069d",
+      "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+      "source": "AWS Machine Learning",
+      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-21T19:48:44.000Z",
+      "summary": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production without building its",
+      "tags": [
+        "智能体",
+        "官方来源"
+      ]
+    },
+    {
+      "importance": 78,
+      "longTermImportance": 54,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：推理成本、延迟与质量之间的取舍可能决定应用能否规模化，需用真实负载验证。",
+      "longTermImpact": "规则情景（3–10 年）：低成本、可用的推理服务可能成为 AI 应用基础设施。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "具体发布或部署事件",
+            "points": 17
+          },
+          {
+            "reason": "存在可核验的量化主张（未验证）",
+            "points": 4
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "inference-economics",
+            "label": "推理成本与效率",
+            "evidence": "excerpt"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "official",
+          "publisher": "Amazon",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "03cb091e182380aefd93c78d",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "03ce758beca0f5a81ce7312b",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b9f0bf0fcf9a07dbf96db5b",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0f032f4b464d384dc2bbbb5f",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "ai",
+      "id": "b99044d568ce43858f3dab34",
+      "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+      "source": "AWS Machine Learning",
+      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+      "publishedAt": "2026-12-21T19:01:49.000Z",
+      "summary": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the prin",
+      "tags": [
+        "AI 模型",
+        "官方来源"
+      ]
+    },
+    {
+      "importance": 80,
+      "longTermImportance": 62,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：推理成本、延迟与质量之间的取舍可能决定应用能否规模化，需用真实负载验证。",
+      "longTermImpact": "规则情景（3–10 年）：低成本、可用的推理服务可能成为 AI 应用基础设施。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "能力、安全或效率变化",
+            "points": 11
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          },
+          {
+            "reason": "安全或关键漏洞变化",
+            "points": 12
+          }
+        ],
+        "themes": [
+          {
+            "id": "inference-economics",
+            "label": "推理成本与效率",
+            "evidence": "headline"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "official",
+          "publisher": "Amazon",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "03cb091e182380aefd93c78d",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "03ce758beca0f5a81ce7312b",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b9f0bf0fcf9a07dbf96db5b",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0f032f4b464d384dc2bbbb5f",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "ai",
+      "id": "a5f3fd9c45c2d89f94bf68a0",
+      "title": "Cyber security LLM training and long-context inference at TrendAI",
+      "source": "AWS Machine Learning",
+      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+      "publishedAt": "2026-12-21T18:57:41.000Z",
+      "summary": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task.",
+      "tags": [
+        "AI 模型",
+        "官方来源"
+      ]
+    },
+    {
+      "importance": 69,
+      "longTermImportance": 85,
+      "horizonYears": 7,
+      "whyItMatters": "规则分析：推理成本、延迟与质量之间的取舍可能决定应用能否规模化，需用真实负载验证。",
+      "longTermImpact": "规则情景（3–10 年）：低成本、可用的推理服务可能成为 AI 应用基础设施。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "架构、开放生态或协议影响",
+            "points": 12
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "inference-economics",
+            "label": "推理成本与效率",
+            "evidence": "excerpt"
+          },
+          {
+            "id": "open-ecosystems",
+            "label": "开放模型与软件生态",
+            "evidence": "headline"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "official",
+          "publisher": "Amazon",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "00b18fd1a9ccf62e102791f0",
+            "relationship": "shared-topic",
+            "themes": [
+              "open-ecosystems"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "open-ecosystems"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "03cb091e182380aefd93c78d",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "03ce758beca0f5a81ce7312b",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "ai",
+      "id": "5d9ac9548a57a0decb41b9fc",
+      "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+      "source": "AWS Machine Learning",
+      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+      "publishedAt": "2026-12-21T18:55:13.000Z",
+      "summary": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences ov",
+      "tags": [
+        "AI 模型",
+        "官方来源"
+      ]
+    },
+    {
+      "importance": 53,
+      "longTermImportance": 40,
+      "horizonYears": 1,
+      "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
+      "longTermImpact": "规则情景（3–10 年）：是否形成长期影响取决于可复现效果与持续采用。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "存在可核验的量化主张（未验证）",
+            "points": 4
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [],
+        "sourceQuality": {
+          "kind": "official",
+          "publisher": "Hugging Face",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": []
+      },
+      "category": "ai",
+      "id": "67626c11204e8ab4f9dea6b1",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "publishedAt": "2026-12-21T18:12:39.000Z",
+      "summary": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "tags": [
+        "AI 模型",
+        "官方来源"
+      ]
+    },
+    {
+      "importance": 57,
+      "longTermImportance": 54,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
+      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "agent-execution",
+            "label": "可验证的智能体执行",
+            "evidence": "headline"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "official",
+          "publisher": "Hugging Face",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "027cf70cca5fdfdc7abb92c5",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "03010275b84bf7d8be86f087",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "051479c4d35e02cec4d4f1e1",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "agents",
+      "id": "52890464b930b8e67fe19c59",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "publishedAt": "2026-12-21T17:08:49.000Z",
+      "summary": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "tags": [
+        "智能体",
+        "官方来源"
+      ]
+    },
+    {
+      "importance": 69,
+      "longTermImportance": 85,
+      "horizonYears": 7,
+      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
+      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "架构、开放生态或协议影响",
+            "points": 12
+          },
+          {
+            "reason": "存在可核验的量化主张（未验证）",
+            "points": 4
+          },
+          {
+            "reason": "独立新闻报道（仍需核对原文）",
+            "points": 4
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "agent-execution",
+            "label": "可验证的智能体执行",
+            "evidence": "headline"
+          },
+          {
+            "id": "open-ecosystems",
+            "label": "开放模型与软件生态",
+            "evidence": "headline"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "news",
+          "publisher": "TechCrunch",
+          "score": 83,
+          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "2f1958ee7bc3911f1191b1b7",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution",
+              "open-ecosystems"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "7dc04d7c901488434c9595f0",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution",
+              "open-ecosystems"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "b485a42513ccf15eb19e366f",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution",
+              "open-ecosystems"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "d4d06a75309239016d2cbf52",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution",
+              "open-ecosystems"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "agents",
+      "id": "03c0ca85acbc4827aca7e03e",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "tags": [
+        "智能体",
+        "新闻来源"
+      ]
+    },
+    {
+      "importance": 53,
+      "longTermImportance": 54,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
+      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "独立新闻报道（仍需核对原文）",
+            "points": 4
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "agent-execution",
+            "label": "可验证的智能体执行",
+            "evidence": "headline"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "news",
+          "publisher": "TechCrunch",
+          "score": 83,
+          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "027cf70cca5fdfdc7abb92c5",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "03010275b84bf7d8be86f087",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "051479c4d35e02cec4d4f1e1",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "07658956d3a447949aaa42a8",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "agents",
+      "id": "817078e406db368bb91e7eea",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "publishedAt": "2026-12-21T16:42:11.000Z",
+      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "tags": [
+        "智能体",
+        "新闻来源"
+      ]
+    },
+    {
+      "importance": 53,
+      "longTermImportance": 54,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
+      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "独立新闻报道（仍需核对原文）",
+            "points": 4
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "agent-execution",
+            "label": "可验证的智能体执行",
+            "evidence": "headline"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "news",
+          "publisher": "TechCrunch",
+          "score": 83,
+          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "027cf70cca5fdfdc7abb92c5",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "03010275b84bf7d8be86f087",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "051479c4d35e02cec4d4f1e1",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "07658956d3a447949aaa42a8",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "agents",
+      "id": "d0d62d9c79f15de0d28b14ee",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "publishedAt": "2026-12-21T14:52:36.000Z",
+      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+      "tags": [
+        "智能体",
+        "新闻来源"
+      ]
+    },
+    {
+      "importance": 66,
+      "longTermImportance": 40,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
+      "longTermImpact": "规则情景（3–10 年）：是否形成长期影响取决于可复现效果与持续采用。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "具体发布或部署事件",
+            "points": 17
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [],
+        "sourceQuality": {
+          "kind": "release",
+          "publisher": "AMD",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "updated",
+        "relatedNews": []
+      },
+      "category": "chips",
+      "id": "694207c2ab171b463853f980",
+      "title": "hip-version_10.4.63550",
+      "source": "AMD ROCm Systems",
+      "sourceUrl": "https://github.com/ROCm/rocm-systems/releases/tag/hip-version_10.4.63550",
+      "publishedAt": "2026-12-21T14:47:44.000Z",
+      "summary": "Tag for build hip-version_10.4.63550",
+      "tags": [
+        "算力基础设施",
+        "官方来源",
+        "来源更新时间"
+      ]
+    },
+    {
+      "importance": 66,
+      "longTermImportance": 40,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
+      "longTermImpact": "规则情景（3–10 年）：是否形成长期影响取决于可复现效果与持续采用。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "具体发布或部署事件",
+            "points": 17
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [],
+        "sourceQuality": {
+          "kind": "official",
+          "publisher": "OpenAI",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": []
+      },
+      "category": "ai",
+      "id": "9935b53850acd7226995d226",
+      "title": "Introducing OpenAI Voyager",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/voyager",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "tags": [
+        "AI 模型",
+        "官方来源"
+      ]
+    },
+    {
+      "importance": 65,
+      "longTermImportance": 77,
+      "horizonYears": 7,
+      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
+      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "架构、开放生态或协议影响",
+            "points": 12
+          },
+          {
+            "reason": "独立新闻报道（仍需核对原文）",
+            "points": 4
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "agent-execution",
+            "label": "可验证的智能体执行",
+            "evidence": "headline"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "news",
+          "publisher": "Vox Media",
+          "score": 83,
+          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "027cf70cca5fdfdc7abb92c5",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "03010275b84bf7d8be86f087",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "051479c4d35e02cec4d4f1e1",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "agents",
+      "id": "330def6cec5a330b5f472c23",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta'",
+      "tags": [
+        "智能体",
+        "新闻来源"
+      ]
+    },
+    {
+      "importance": 69,
+      "longTermImportance": 77,
+      "horizonYears": 7,
+      "whyItMatters": "规则分析：协议变更可能影响兼容性、安全和迁移成本；公告本身不能证明已广泛采用。",
+      "longTermImpact": "规则情景（3–10 年）：可信、可互操作的协议可能塑造长期基础设施。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "架构、开放生态或协议影响",
+            "points": 12
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "protocol-trust",
+            "label": "可信与互操作协议",
+            "evidence": "excerpt"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "official",
+          "publisher": "OpenAI",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "0243b01be9c34380ababa93f",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "03010275b84bf7d8be86f087",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "08d83454befe3ad2398023b8",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0bd514cbef95a47a51b5c433",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "ai",
+      "id": "446ffdd3202a17c57ae8693b",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/gpt-ada-physics",
+      "publishedAt": "2026-12-21T06:00:00.000Z",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "tags": [
+        "AI 模型",
+        "官方来源"
+      ]
+    },
+    {
+      "importance": 49,
+      "longTermImportance": 40,
+      "horizonYears": 1,
+      "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
+      "longTermImpact": "规则情景（3–10 年）：是否形成长期影响取决于可复现效果与持续采用。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [],
+        "sourceQuality": {
+          "kind": "official",
+          "publisher": "OpenAI",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": []
+      },
+      "category": "ai",
+      "id": "7686e777aa8296aa1571d7e9",
+      "title": "The next generation of game development",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/next-generation-game-development",
+      "publishedAt": "2026-12-21T05:44:00.000Z",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "tags": [
+        "AI 模型",
+        "官方来源"
+      ]
+    },
     {
       "importance": 66,
       "longTermImportance": 70,
@@ -386,6 +1590,15 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution",
+              "open-ecosystems"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
@@ -405,15 +1618,6 @@
           },
           {
             "id": "4f3661a5955767928c8c801b",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution",
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "673680edb9ab53e5ee7d5743",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution",
@@ -800,6 +2004,15 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution",
+              "open-ecosystems"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "2f1958ee7bc3911f1191b1b7",
             "relationship": "shared-topic",
             "themes": [
@@ -819,15 +2032,6 @@
           },
           {
             "id": "d4d06a75309239016d2cbf52",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution",
-              "open-ecosystems"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "e6b31fe8b000c0a827db420a",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution",
@@ -1464,7 +2668,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -1472,7 +2676,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -1846,6 +3050,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -1862,15 +3074,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -2156,7 +3360,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -2164,7 +3368,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -2346,6 +3550,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -2362,15 +3574,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -2441,6 +3645,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -2457,15 +3669,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -2552,7 +3756,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -2560,7 +3764,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -2835,6 +4039,15 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution",
+              "open-ecosystems"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "b485a42513ccf15eb19e366f",
             "relationship": "shared-topic",
             "themes": [
@@ -2854,15 +4067,6 @@
           },
           {
             "id": "2f1958ee7bc3911f1191b1b7",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution",
-              "open-ecosystems"
-            ],
-            "differentSource": false
-          },
-          {
-            "id": "7dc04d7c901488434c9595f0",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution",
@@ -3248,6 +4452,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -3264,15 +4476,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -3567,7 +4771,7 @@
             "differentSource": true
           },
           {
-            "id": "051479c4d35e02cec4d4f1e1",
+            "id": "03c0ca85acbc4827aca7e03e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -3575,7 +4779,7 @@
             "differentSource": true
           },
           {
-            "id": "07658956d3a447949aaa42a8",
+            "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -3766,7 +4970,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -3774,7 +4978,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -4155,7 +5359,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -4163,7 +5367,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -4296,6 +5500,14 @@
             "differentSource": false
           },
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "open-ecosystems"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
@@ -4308,14 +5520,6 @@
             "relationship": "shared-topic",
             "themes": [
               "open-ecosystems"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "361e2de483d07cc468862547",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
             ],
             "differentSource": true
           }
@@ -4680,6 +5884,15 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution",
+              "open-ecosystems"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "4018ce8458a9044e84c36749",
             "relationship": "shared-topic",
             "themes": [
@@ -4699,15 +5912,6 @@
           },
           {
             "id": "84b40c382e90d6a96f64e743",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution",
-              "protocol-trust"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "a7a211c32bfcf5b1c404cb36",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution",
@@ -5368,6 +6572,15 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution",
+              "open-ecosystems"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "b485a42513ccf15eb19e366f",
             "relationship": "shared-topic",
             "themes": [
@@ -5387,15 +6600,6 @@
           },
           {
             "id": "2f1958ee7bc3911f1191b1b7",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution",
-              "open-ecosystems"
-            ],
-            "differentSource": false
-          },
-          {
-            "id": "e6b31fe8b000c0a827db420a",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution",
@@ -6530,6 +7734,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -6546,15 +7758,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -6712,6 +7916,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -6728,15 +7940,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -7185,6 +8389,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -7201,15 +8413,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -7292,7 +8496,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -7300,7 +8504,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -7367,6 +8571,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -7383,15 +8595,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -7458,6 +8662,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -7474,15 +8686,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -8016,6 +9220,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -8032,15 +9244,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -8305,7 +9509,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -8313,7 +9517,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -8396,7 +9600,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -8404,7 +9608,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -8687,7 +9891,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -8695,7 +9899,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -8878,7 +10082,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -8886,7 +10090,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -9108,7 +10312,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -9116,7 +10320,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -9290,7 +10494,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -9298,7 +10502,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -9381,7 +10585,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -9389,7 +10593,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -9572,7 +10776,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -9580,7 +10784,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -9663,7 +10867,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -9671,7 +10875,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -9838,6 +11042,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -9854,15 +11066,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -9945,7 +11149,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -9953,7 +11157,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -10020,6 +11224,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -10036,15 +11248,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -10211,6 +11415,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -10227,15 +11439,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -10318,7 +11522,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -10326,7 +11530,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -10923,6 +12127,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -10939,15 +12151,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -11417,7 +12621,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -11425,7 +12629,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -11508,7 +12712,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -11516,7 +12720,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -11583,6 +12787,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -11599,15 +12811,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -11774,6 +12978,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -11790,15 +13002,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -11865,6 +13069,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -11881,15 +13093,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -11972,7 +13176,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -11980,7 +13184,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -12047,6 +13251,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -12063,15 +13275,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -12138,6 +13342,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -12154,15 +13366,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -12329,6 +13533,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -12345,15 +13557,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -12527,7 +13731,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -12535,7 +13739,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -12618,7 +13822,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -12626,7 +13830,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -13167,7 +14371,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -13175,7 +14379,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -13238,6 +14442,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -13254,15 +14466,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -13428,7 +14632,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -13436,7 +14640,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -13499,6 +14703,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -13515,15 +14727,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -13602,7 +14806,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -13610,7 +14814,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -13863,7 +15067,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -13871,7 +15075,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -13934,6 +15138,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -13950,15 +15162,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -14037,7 +15241,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -14045,7 +15249,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -14124,7 +15328,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -14132,7 +15336,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -14211,7 +15415,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -14219,7 +15423,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -14751,7 +15955,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -14759,7 +15963,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -15012,7 +16216,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -15020,7 +16224,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -15083,6 +16287,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -15099,15 +16311,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -15646,7 +16850,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -15654,7 +16858,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -15813,6 +17017,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -15829,15 +17041,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -15916,7 +17120,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -15924,7 +17128,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -16186,7 +17390,7 @@
             "differentSource": true
           },
           {
-            "id": "051479c4d35e02cec4d4f1e1",
+            "id": "03c0ca85acbc4827aca7e03e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -16194,7 +17398,7 @@
             "differentSource": true
           },
           {
-            "id": "07658956d3a447949aaa42a8",
+            "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -16273,7 +17477,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -16281,7 +17485,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -16344,6 +17548,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -16360,15 +17572,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -16431,6 +17635,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -16447,15 +17659,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -16630,7 +17834,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -16638,7 +17842,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -16797,6 +18001,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -16813,15 +18025,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -16900,7 +18104,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -16908,7 +18112,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -17090,7 +18294,7 @@
             "differentSource": true
           },
           {
-            "id": "051479c4d35e02cec4d4f1e1",
+            "id": "03c0ca85acbc4827aca7e03e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -17098,7 +18302,7 @@
             "differentSource": true
           },
           {
-            "id": "07658956d3a447949aaa42a8",
+            "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -17161,6 +18365,14 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
+            "id": "03c0ca85acbc4827aca7e03e",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -17177,15 +18389,7 @@
             "differentSource": true
           },
           {
-            "id": "1b047a3bd87171573cc34f42",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -17552,7 +18756,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -17560,7 +18764,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -17822,7 +19026,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -17830,7 +19034,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -17909,7 +19113,7 @@
             "differentSource": true
           },
           {
-            "id": "4f3661a5955767928c8c801b",
+            "id": "400b2fc5afa9f723ea37fbbd",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -17917,7 +19121,7 @@
             "differentSource": true
           },
           {
-            "id": "673680edb9ab53e5ee7d5743",
+            "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -18001,7 +19205,7 @@
             "differentSource": true
           },
           {
-            "id": "051479c4d35e02cec4d4f1e1",
+            "id": "03c0ca85acbc4827aca7e03e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -18009,7 +19213,7 @@
             "differentSource": true
           },
           {
-            "id": "07658956d3a447949aaa42a8",
+            "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -22291,7 +23495,7 @@
       ]
     },
     {
-      "importance": 53,
+      "importance": 57,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -22308,8 +23512,8 @@
             "points": 8
           },
           {
-            "reason": "独立新闻报道（仍需核对原文）",
-            "points": 4
+            "reason": "直接公开的一手来源",
+            "points": 8
           },
           {
             "reason": "近一天的来源时间",
@@ -22320,14 +23524,14 @@
           {
             "id": "agent-execution",
             "label": "可验证的智能体执行",
-            "evidence": "excerpt"
+            "evidence": "headline"
           }
         ],
         "sourceQuality": {
-          "kind": "news",
-          "publisher": "Condé Nast",
-          "score": 83,
-          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
+          "kind": "research",
+          "publisher": "Springer Nature",
+          "score": 85,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
         },
         "publishedAtBasis": "published",
         "relatedNews": [
@@ -22348,7 +23552,7 @@
             "differentSource": true
           },
           {
-            "id": "051479c4d35e02cec4d4f1e1",
+            "id": "03c0ca85acbc4827aca7e03e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -22356,7 +23560,7 @@
             "differentSource": true
           },
           {
-            "id": "07658956d3a447949aaa42a8",
+            "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -22366,15 +23570,15 @@
         ]
       },
       "category": "agents",
-      "id": "9133c3409d48cb6e1076c456",
-      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-      "publishedAt": "2026-12-20T10:30:00.000Z",
-      "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+      "id": "22d72f926263f97db1b1c7bb",
+      "title": "Author Correction: Towards autonomous medical artificial intelligence agents",
+      "source": "Nature",
+      "sourceUrl": "https://www.nature.com/articles/s41586-026-11551-y",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11551-y Author Correction: Towards autonomous medical artificial intelligence agents",
       "tags": [
         "智能体",
-        "新闻来源"
+        "研究来源"
       ]
     },
     {
@@ -22412,7 +23616,7 @@
         ],
         "sourceQuality": {
           "kind": "news",
-          "publisher": "Vox Media",
+          "publisher": "Condé Nast",
           "score": 83,
           "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
         },
@@ -22435,7 +23639,7 @@
             "differentSource": true
           },
           {
-            "id": "051479c4d35e02cec4d4f1e1",
+            "id": "03c0ca85acbc4827aca7e03e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -22443,7 +23647,7 @@
             "differentSource": true
           },
           {
-            "id": "07658956d3a447949aaa42a8",
+            "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -22452,15 +23656,15 @@
           }
         ]
       },
-      "category": "ai",
-      "id": "a077186f78fc98deaefc17c8",
-      "title": "The year AI got better, and the backlash got worse",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "publishedAt": "2026-12-19T15:00:00.000Z",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+      "category": "agents",
+      "id": "9133c3409d48cb6e1076c456",
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "publishedAt": "2026-12-20T10:30:00.000Z",
+      "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
       "tags": [
-        "AI 模型",
+        "智能体",
         "新闻来源"
       ]
     },
@@ -22609,7 +23813,7 @@
             "differentSource": true
           },
           {
-            "id": "051479c4d35e02cec4d4f1e1",
+            "id": "03c0ca85acbc4827aca7e03e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -22617,7 +23821,7 @@
             "differentSource": true
           },
           {
-            "id": "07658956d3a447949aaa42a8",
+            "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -22636,60 +23840,6 @@
       "tags": [
         "智能体",
         "官方来源"
-      ]
-    },
-    {
-      "importance": 50,
-      "longTermImportance": 54,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：结算效率和覆盖范围可能变化，但合规、储备、兑付和对手方风险仍需评估。",
-      "longTermImpact": "规则情景（3–10 年）：可互操作的数字结算可能改变跨境资金与商业流程。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "独立新闻报道（仍需核对原文）",
-            "points": 4
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
-          }
-        ],
-        "themes": [
-          {
-            "id": "digital-settlement",
-            "label": "数字结算基础设施",
-            "evidence": "headline"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "news",
-          "publisher": "Condé Nast",
-          "score": 83,
-          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": []
-      },
-      "category": "ai",
-      "id": "076321db589fdd4c34ab4549",
-      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-      "publishedAt": "2026-12-18T17:23:52.000Z",
-      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-      "tags": [
-        "AI 模型",
-        "新闻来源"
       ]
     },
     {
@@ -22846,7 +23996,7 @@
             "differentSource": true
           },
           {
-            "id": "051479c4d35e02cec4d4f1e1",
+            "id": "03c0ca85acbc4827aca7e03e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -22854,7 +24004,7 @@
             "differentSource": true
           },
           {
-            "id": "0c990036e4da0f262e581d3c",
+            "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -22972,50 +24122,6 @@
       ]
     },
     {
-      "importance": 46,
-      "longTermImportance": 40,
-      "horizonYears": 1,
-      "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
-      "longTermImpact": "规则情景（3–10 年）：是否形成长期影响取决于可复现效果与持续采用。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "直接公开的一手来源",
-            "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
-          }
-        ],
-        "themes": [],
-        "sourceQuality": {
-          "kind": "official",
-          "publisher": "Hugging Face",
-          "score": 90,
-          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": []
-      },
-      "category": "ai",
-      "id": "bfb1dfb3f52ab1a91d7fdd08",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "source": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "publishedAt": "2026-12-18T05:00:13.000Z",
-      "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "tags": [
-        "AI 模型",
-        "官方来源"
-      ]
-    },
-    {
       "importance": 63,
       "longTermImportance": 40,
       "horizonYears": 5,
@@ -23126,7 +24232,7 @@
             "differentSource": true
           },
           {
-            "id": "051479c4d35e02cec4d4f1e1",
+            "id": "03c0ca85acbc4827aca7e03e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -23134,7 +24240,7 @@
             "differentSource": true
           },
           {
-            "id": "07658956d3a447949aaa42a8",
+            "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -23741,7 +24847,7 @@
             "differentSource": true
           },
           {
-            "id": "051479c4d35e02cec4d4f1e1",
+            "id": "03c0ca85acbc4827aca7e03e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -23749,7 +24855,7 @@
             "differentSource": true
           },
           {
-            "id": "07658956d3a447949aaa42a8",
+            "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -24070,93 +25176,6 @@
       ]
     },
     {
-      "importance": 50,
-      "longTermImportance": 54,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
-      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "独立新闻报道（仍需核对原文）",
-            "points": 4
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
-          }
-        ],
-        "themes": [
-          {
-            "id": "agent-execution",
-            "label": "可验证的智能体执行",
-            "evidence": "excerpt"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "news",
-          "publisher": "Condé Nast",
-          "score": 83,
-          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "027cf70cca5fdfdc7abb92c5",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "03010275b84bf7d8be86f087",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "051479c4d35e02cec4d4f1e1",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "07658956d3a447949aaa42a8",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          }
-        ]
-      },
-      "category": "ai",
-      "id": "ac23c925535a9147f06bc465",
-      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-      "publishedAt": "2026-12-17T18:16:09.000Z",
-      "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
-      "tags": [
-        "AI 模型",
-        "新闻来源"
-      ]
-    },
-    {
       "importance": 46,
       "longTermImportance": 40,
       "horizonYears": 1,
@@ -24258,7 +25277,7 @@
             "differentSource": true
           },
           {
-            "id": "051479c4d35e02cec4d4f1e1",
+            "id": "03c0ca85acbc4827aca7e03e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -24266,7 +25285,7 @@
             "differentSource": true
           },
           {
-            "id": "07658956d3a447949aaa42a8",
+            "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -24677,7 +25696,7 @@
             "differentSource": true
           },
           {
-            "id": "051479c4d35e02cec4d4f1e1",
+            "id": "03c0ca85acbc4827aca7e03e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -24685,7 +25704,7 @@
             "differentSource": true
           },
           {
-            "id": "07658956d3a447949aaa42a8",
+            "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -25057,93 +26076,6 @@
       ]
     },
     {
-      "importance": 50,
-      "longTermImportance": 54,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
-      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "独立新闻报道（仍需核对原文）",
-            "points": 4
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
-          }
-        ],
-        "themes": [
-          {
-            "id": "agent-execution",
-            "label": "可验证的智能体执行",
-            "evidence": "headline"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "news",
-          "publisher": "Condé Nast",
-          "score": 83,
-          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "027cf70cca5fdfdc7abb92c5",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "03010275b84bf7d8be86f087",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "051479c4d35e02cec4d4f1e1",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "07658956d3a447949aaa42a8",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          }
-        ]
-      },
-      "category": "agents",
-      "id": "cba2c481b62d1b12e1f627ac",
-      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
-      "publishedAt": "2026-12-16T20:45:00.000Z",
-      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
-      "tags": [
-        "智能体",
-        "新闻来源"
-      ]
-    },
-    {
       "importance": 54,
       "longTermImportance": 54,
       "horizonYears": 5,
@@ -25201,7 +26133,7 @@
             "differentSource": true
           },
           {
-            "id": "051479c4d35e02cec4d4f1e1",
+            "id": "03c0ca85acbc4827aca7e03e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -25209,7 +26141,7 @@
             "differentSource": true
           },
           {
-            "id": "07658956d3a447949aaa42a8",
+            "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -25336,7 +26268,7 @@
             "differentSource": true
           },
           {
-            "id": "051479c4d35e02cec4d4f1e1",
+            "id": "03c0ca85acbc4827aca7e03e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -25344,7 +26276,7 @@
             "differentSource": true
           },
           {
-            "id": "07658956d3a447949aaa42a8",
+            "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -25423,7 +26355,7 @@
             "differentSource": true
           },
           {
-            "id": "051479c4d35e02cec4d4f1e1",
+            "id": "03c0ca85acbc4827aca7e03e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -25431,7 +26363,7 @@
             "differentSource": true
           },
           {
-            "id": "07658956d3a447949aaa42a8",
+            "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -25729,93 +26661,6 @@
       ]
     },
     {
-      "importance": 54,
-      "longTermImportance": 54,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
-      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "直接公开的一手来源",
-            "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
-          }
-        ],
-        "themes": [
-          {
-            "id": "agent-execution",
-            "label": "可验证的智能体执行",
-            "evidence": "headline"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "research",
-          "publisher": "Springer Nature",
-          "score": 85,
-          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "027cf70cca5fdfdc7abb92c5",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "03010275b84bf7d8be86f087",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "051479c4d35e02cec4d4f1e1",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "07658956d3a447949aaa42a8",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          }
-        ]
-      },
-      "category": "agents",
-      "id": "ee79a200181e73ebba774708",
-      "title": "A selective antimycobacterial agent targeting a unique site on the ribosome",
-      "source": "Nature",
-      "sourceUrl": "https://www.nature.com/articles/s41586-026-11422-6",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "summary": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11422-6 Saskemycin is a mycobacteria-selective natural antibiotic that targets a previously unexploited ribosomal site, disrupts translation, exploits the absence of specific ribosomal RNA methyltransferases, and provides an adaptable scaffold for antib",
-      "tags": [
-        "智能体",
-        "研究来源"
-      ]
-    },
-    {
       "importance": 46,
       "longTermImportance": 40,
       "horizonYears": 1,
@@ -25961,7 +26806,7 @@
             "differentSource": true
           },
           {
-            "id": "051479c4d35e02cec4d4f1e1",
+            "id": "03c0ca85acbc4827aca7e03e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -25969,7 +26814,7 @@
             "differentSource": true
           },
           {
-            "id": "07658956d3a447949aaa42a8",
+            "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -26092,7 +26937,7 @@
             "differentSource": true
           },
           {
-            "id": "051479c4d35e02cec4d4f1e1",
+            "id": "03c0ca85acbc4827aca7e03e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -26100,7 +26945,7 @@
             "differentSource": true
           },
           {
-            "id": "07658956d3a447949aaa42a8",
+            "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -26250,271 +27095,6 @@
       "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
       "tags": [
         "AI 模型",
-        "官方来源"
-      ]
-    },
-    {
-      "importance": 54,
-      "longTermImportance": 54,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
-      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "直接公开的一手来源",
-            "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
-          }
-        ],
-        "themes": [
-          {
-            "id": "agent-execution",
-            "label": "可验证的智能体执行",
-            "evidence": "headline"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "official",
-          "publisher": "Amazon",
-          "score": 90,
-          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "027cf70cca5fdfdc7abb92c5",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "03010275b84bf7d8be86f087",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "051479c4d35e02cec4d4f1e1",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "07658956d3a447949aaa42a8",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          }
-        ]
-      },
-      "category": "agents",
-      "id": "440fecda3ab782e1f8408c13",
-      "title": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
-      "source": "AWS Machine Learning",
-      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
-      "publishedAt": "2026-12-15T16:39:10.000Z",
-      "summary": "Most teams start with a Q&A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at moving from knowledge-base Q&A to AWS Quick chat agents: what changes, what carries over, where the engineering effort goes, and how the economics shift.",
-      "tags": [
-        "智能体",
-        "官方来源"
-      ]
-    },
-    {
-      "importance": 54,
-      "longTermImportance": 54,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
-      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "直接公开的一手来源",
-            "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
-          }
-        ],
-        "themes": [
-          {
-            "id": "agent-execution",
-            "label": "可验证的智能体执行",
-            "evidence": "excerpt"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "official",
-          "publisher": "Amazon",
-          "score": 90,
-          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "027cf70cca5fdfdc7abb92c5",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "03010275b84bf7d8be86f087",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "051479c4d35e02cec4d4f1e1",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "07658956d3a447949aaa42a8",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          }
-        ]
-      },
-      "category": "agents",
-      "id": "9ec102d0819d0c761945e052",
-      "title": "Harness engineering in practice: moving Deep Insight from development to production",
-      "source": "AWS Machine Learning",
-      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
-      "publishedAt": "2026-12-15T16:34:45.000Z",
-      "summary": "Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components, and how to keep sensitive data off the internet. This post shares how Deep Insight answers them with code execution on AWS Fargate, Amazon S3 as a shared data hub, and ",
-      "tags": [
-        "智能体",
-        "官方来源"
-      ]
-    },
-    {
-      "importance": 66,
-      "longTermImportance": 77,
-      "horizonYears": 7,
-      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
-      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "架构、开放生态或协议影响",
-            "points": 12
-          },
-          {
-            "reason": "直接公开的一手来源",
-            "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
-          }
-        ],
-        "themes": [
-          {
-            "id": "agent-execution",
-            "label": "可验证的智能体执行",
-            "evidence": "headline"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "official",
-          "publisher": "Amazon",
-          "score": 90,
-          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "027cf70cca5fdfdc7abb92c5",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "03010275b84bf7d8be86f087",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "051479c4d35e02cec4d4f1e1",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "07658956d3a447949aaa42a8",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          }
-        ]
-      },
-      "category": "agents",
-      "id": "ffc12d7c8745da54f3be9eb3",
-      "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
-      "source": "AWS Machine Learning",
-      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
-      "publishedAt": "2026-12-15T16:32:34.000Z",
-      "summary": "Amazon Finance Technology built a human-in-the-loop, multi-agent workflow on Amazon Bedrock AgentCore to manage the lifecycle of Amazon's corporate bank accounts. This post covers the architecture, the event-driven reconciliation loop that coordinates five specialized agents, and the design decisions that keep Treasury",
-      "tags": [
-        "智能体",
         "官方来源"
       ]
     },
@@ -26887,7 +27467,7 @@
             "differentSource": true
           },
           {
-            "id": "051479c4d35e02cec4d4f1e1",
+            "id": "03c0ca85acbc4827aca7e03e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -26895,7 +27475,7 @@
             "differentSource": true
           },
           {
-            "id": "0c990036e4da0f262e581d3c",
+            "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -27009,7 +27589,7 @@
       ]
     },
     {
-      "importance": 46,
+      "importance": 43,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -27024,10 +27604,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -27053,7 +27629,7 @@
       ]
     },
     {
-      "importance": 54,
+      "importance": 51,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -27072,97 +27648,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
-          }
-        ],
-        "themes": [
-          {
-            "id": "agent-execution",
-            "label": "可验证的智能体执行",
-            "evidence": "headline"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "official",
-          "publisher": "Amazon",
-          "score": 90,
-          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "027cf70cca5fdfdc7abb92c5",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "03010275b84bf7d8be86f087",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "051479c4d35e02cec4d4f1e1",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "07658956d3a447949aaa42a8",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          }
-        ]
-      },
-      "category": "agents",
-      "id": "2d7364aee2f870a58f751984",
-      "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
-      "source": "AWS Machine Learning",
-      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
-      "publishedAt": "2026-12-14T18:44:07.000Z",
-      "summary": "At re:Invent 2026, agents were at the center of the conversation. Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents help you control AI costs, govern agent fleets, let agents act in your business systems, and choose where to build and run agents.",
-      "tags": [
-        "智能体",
-        "官方来源"
-      ]
-    },
-    {
-      "importance": 54,
-      "longTermImportance": 54,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
-      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "直接公开的一手来源",
-            "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [
@@ -27197,7 +27682,7 @@
             "differentSource": true
           },
           {
-            "id": "051479c4d35e02cec4d4f1e1",
+            "id": "03c0ca85acbc4827aca7e03e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -27205,7 +27690,7 @@
             "differentSource": true
           },
           {
-            "id": "0c990036e4da0f262e581d3c",
+            "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -27227,7 +27712,7 @@
       ]
     },
     {
-      "importance": 46,
+      "importance": 43,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -27242,10 +27727,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -27271,7 +27752,7 @@
       ]
     },
     {
-      "importance": 57,
+      "importance": 54,
       "longTermImportance": 48,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -27290,10 +27771,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -27319,7 +27796,7 @@
       ]
     },
     {
-      "importance": 46,
+      "importance": 43,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -27334,10 +27811,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -27363,7 +27836,7 @@
       ]
     },
     {
-      "importance": 46,
+      "importance": 43,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -27378,10 +27851,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -27588,7 +28057,7 @@
             "differentSource": true
           },
           {
-            "id": "051479c4d35e02cec4d4f1e1",
+            "id": "03c0ca85acbc4827aca7e03e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -27596,7 +28065,7 @@
             "differentSource": true
           },
           {
-            "id": "0c990036e4da0f262e581d3c",
+            "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -28863,7 +29332,7 @@
             "differentSource": true
           },
           {
-            "id": "051479c4d35e02cec4d4f1e1",
+            "id": "03c0ca85acbc4827aca7e03e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -28871,7 +29340,7 @@
             "differentSource": true
           },
           {
-            "id": "07658956d3a447949aaa42a8",
+            "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -29070,7 +29539,7 @@
             "differentSource": true
           },
           {
-            "id": "051479c4d35e02cec4d4f1e1",
+            "id": "03c0ca85acbc4827aca7e03e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -29078,7 +29547,7 @@
             "differentSource": true
           },
           {
-            "id": "0c990036e4da0f262e581d3c",
+            "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -29294,7 +29763,7 @@
             "differentSource": true
           },
           {
-            "id": "051479c4d35e02cec4d4f1e1",
+            "id": "03c0ca85acbc4827aca7e03e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -29302,7 +29771,7 @@
             "differentSource": true
           },
           {
-            "id": "07658956d3a447949aaa42a8",
+            "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -29505,7 +29974,7 @@
             "differentSource": true
           },
           {
-            "id": "051479c4d35e02cec4d4f1e1",
+            "id": "03c0ca85acbc4827aca7e03e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -29513,7 +29982,7 @@
             "differentSource": true
           },
           {
-            "id": "07658956d3a447949aaa42a8",
+            "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -29592,7 +30061,7 @@
             "differentSource": true
           },
           {
-            "id": "051479c4d35e02cec4d4f1e1",
+            "id": "03c0ca85acbc4827aca7e03e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -29600,7 +30069,7 @@
             "differentSource": true
           },
           {
-            "id": "07658956d3a447949aaa42a8",
+            "id": "051479c4d35e02cec4d4f1e1",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -31532,7 +32001,7 @@
             "differentSource": true
           },
           {
-            "id": "2d7364aee2f870a58f751984",
+            "id": "39b148bd8d8c41677030d35e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -31540,7 +32009,7 @@
             "differentSource": true
           },
           {
-            "id": "39b148bd8d8c41677030d35e",
+            "id": "6cad49a270ff9675e820c6aa",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -32940,51 +33409,6 @@
       "tags": [
         "智能体",
         "官方来源"
-      ]
-    },
-    {
-      "importance": 60,
-      "longTermImportance": 40,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
-      "longTermImpact": "规则情景（3–10 年）：是否形成长期影响取决于可复现效果与持续采用。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "具体发布或部署事件",
-            "points": 17
-          },
-          {
-            "reason": "直接公开的一手来源",
-            "points": 8
-          }
-        ],
-        "themes": [],
-        "sourceQuality": {
-          "kind": "release",
-          "publisher": "AMD",
-          "score": 90,
-          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
-        },
-        "publishedAtBasis": "updated",
-        "relatedNews": []
-      },
-      "category": "chips",
-      "id": "2772935e7d51aab71462bf23",
-      "title": "hip-version_10.3.63310",
-      "source": "AMD ROCm Systems",
-      "sourceUrl": "https://github.com/ROCm/rocm-systems/releases/tag/hip-version_10.3.63310",
-      "publishedAt": "2026-11-27T16:13:22.000Z",
-      "summary": "Tag for build hip-version_10.3.63310",
-      "tags": [
-        "算力基础设施",
-        "官方来源",
-        "来源更新时间"
       ]
     },
     {
@@ -36833,130 +37257,6 @@
       "sourceUrl": "https://openai.com/business/customer-stories/holidays-extras-codex",
       "publishedAt": "2026-11-12T09:30:00.000Z",
       "summary": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth.",
-      "tags": [
-        "AI 模型",
-        "官方来源"
-      ]
-    },
-    {
-      "importance": 47,
-      "longTermImportance": 40,
-      "horizonYears": 1,
-      "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
-      "longTermImpact": "规则情景（3–10 年）：是否形成长期影响取决于可复现效果与持续采用。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "存在可核验的量化主张（未验证）",
-            "points": 4
-          },
-          {
-            "reason": "直接公开的一手来源",
-            "points": 8
-          }
-        ],
-        "themes": [],
-        "sourceQuality": {
-          "kind": "official",
-          "publisher": "OpenAI",
-          "score": 90,
-          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": []
-      },
-      "category": "ai",
-      "id": "d7c1da8cb7dc41da688b7a99",
-      "title": "Supporting research on AI and children’s safety",
-      "source": "OpenAI",
-      "sourceUrl": "https://openai.com/index/children-first-declaration",
-      "publishedAt": "2026-11-12T00:00:00.000Z",
-      "summary": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
-      "tags": [
-        "AI 模型",
-        "官方来源"
-      ]
-    },
-    {
-      "importance": 43,
-      "longTermImportance": 40,
-      "horizonYears": 1,
-      "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
-      "longTermImpact": "规则情景（3–10 年）：是否形成长期影响取决于可复现效果与持续采用。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "直接公开的一手来源",
-            "points": 8
-          }
-        ],
-        "themes": [],
-        "sourceQuality": {
-          "kind": "official",
-          "publisher": "OpenAI",
-          "score": 90,
-          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": []
-      },
-      "category": "ai",
-      "id": "35bcc4b3dafe10f2abb0524c",
-      "title": "ChatGPT Ads increases its market presence in 44 countries",
-      "source": "OpenAI",
-      "sourceUrl": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
-      "publishedAt": "2026-11-12T00:00:00.000Z",
-      "summary": "Aleph selected as ChatGPT Ads’ exclusive reseller in 44 countries to offer local invoicing, in-person support and local market expertise to brands and agencies",
-      "tags": [
-        "AI 模型",
-        "官方来源"
-      ]
-    },
-    {
-      "importance": 43,
-      "longTermImportance": 40,
-      "horizonYears": 1,
-      "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
-      "longTermImpact": "规则情景（3–10 年）：是否形成长期影响取决于可复现效果与持续采用。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "直接公开的一手来源",
-            "points": 8
-          }
-        ],
-        "themes": [],
-        "sourceQuality": {
-          "kind": "official",
-          "publisher": "OpenAI",
-          "score": 90,
-          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": []
-      },
-      "category": "ai",
-      "id": "65b96c238445cdedc96b3e82",
-      "title": "Gilbert + Tobin rethinks the business of law with AI",
-      "source": "OpenAI",
-      "sourceUrl": "https://openai.com/index/gilbert-tobin-sam-nickless",
-      "publishedAt": "2026-11-12T00:00:00.000Z",
-      "summary": "A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin.",
       "tags": [
         "AI 模型",
         "官方来源"
@@ -42685,50 +42985,6 @@
       "sourceUrl": "https://deepmind.google/blog/from-atari-to-eve-online-building-on-15-years-of-ai-research-in-games/",
       "publishedAt": "2026-08-21T11:59:48.000Z",
       "summary": "Google DeepMind partners with game studios to prototype breakthrough AI gameplay.",
-      "tags": [
-        "AI 模型",
-        "官方来源"
-      ]
-    },
-    {
-      "importance": 54,
-      "longTermImportance": 48,
-      "horizonYears": 1,
-      "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
-      "longTermImpact": "规则情景（3–10 年）：是否形成长期影响取决于可复现效果与持续采用。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "能力、安全或效率变化",
-            "points": 11
-          },
-          {
-            "reason": "直接公开的一手来源",
-            "points": 8
-          }
-        ],
-        "themes": [],
-        "sourceQuality": {
-          "kind": "official",
-          "publisher": "Hugging Face",
-          "score": 90,
-          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": []
-      },
-      "category": "ai",
-      "id": "e3ddd7a65cd3a566e91c6025",
-      "title": "Measuring benchmark optimization in speech recognition",
-      "source": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog/asr-benchmark-optimization",
-      "publishedAt": "2026-08-21T00:00:00.000Z",
-      "summary": "Measuring benchmark optimization in speech recognition",
       "tags": [
         "AI 模型",
         "官方来源"
