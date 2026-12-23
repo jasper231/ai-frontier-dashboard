@@ -1,9 +1,337 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-23T09:29:08.124Z",
+  "asOf": "2026-12-23T18:34:52.570Z",
   "timeZone": "UTC",
   "isDemo": false,
   "items": [
+    {
+      "importance": 57,
+      "longTermImportance": 54,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
+      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "agent-execution",
+            "label": "可验证的智能体执行",
+            "evidence": "headline"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "official",
+          "publisher": "Amazon",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "07658956d3a447949aaa42a8",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0e55653e7836fc42049585c2",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "agents",
+      "id": "70d83c168d3642932b57ea71",
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "source": "AWS Machine Learning",
+      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+      "publishedAt": "2026-12-23T16:21:50.000Z",
+      "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to fini",
+      "tags": [
+        "智能体",
+        "官方来源"
+      ]
+    },
+    {
+      "importance": 66,
+      "longTermImportance": 40,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
+      "longTermImpact": "规则情景（3–10 年）：是否形成长期影响取决于可复现效果与持续采用。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "具体发布或部署事件",
+            "points": 17
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [],
+        "sourceQuality": {
+          "kind": "release",
+          "publisher": "AMD",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "updated",
+        "relatedNews": []
+      },
+      "category": "chips",
+      "id": "85785ac5d366c1d029201d22",
+      "title": "hip-version_10.4.63570",
+      "source": "AMD ROCm Systems",
+      "sourceUrl": "https://github.com/ROCm/rocm-systems/releases/tag/hip-version_10.4.63570",
+      "publishedAt": "2026-12-23T14:07:41.000Z",
+      "summary": "Tag for build hip-version_10.4.63570",
+      "tags": [
+        "算力基础设施",
+        "官方来源",
+        "来源更新时间"
+      ]
+    },
+    {
+      "importance": 56,
+      "longTermImportance": 47,
+      "horizonYears": 7,
+      "whyItMatters": "规则分析：推理成本、延迟与质量之间的取舍可能决定应用能否规模化，需用真实负载验证。",
+      "longTermImpact": "规则情景（3–10 年）：低成本、可用的推理服务可能成为 AI 应用基础设施。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "具体发布或部署事件",
+            "points": 17
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          },
+          {
+            "reason": "普通补丁版本",
+            "points": -18
+          }
+        ],
+        "themes": [
+          {
+            "id": "inference-economics",
+            "label": "推理成本与效率",
+            "evidence": "excerpt"
+          },
+          {
+            "id": "protocol-trust",
+            "label": "可信与互操作协议",
+            "evidence": "excerpt"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "release",
+          "publisher": "Ethereum",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "updated",
+        "relatedNews": [
+          {
+            "id": "16c26b6c934511304aa3c6e7",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics",
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "7dcf217e966e7912b96c3a84",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics",
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "9f394c2186c6edc1b021455b",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics",
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "b2c3a4b25cfe1fcd8dfa0b21",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics",
+              "protocol-trust"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "crypto",
+      "id": "f5538499355683586be6732a",
+      "title": "Beacon Optics (v1.17.12)",
+      "source": "Ethereum Geth",
+      "sourceUrl": "https://github.com/ethereum/go-ethereum/releases/tag/v1.17.12",
+      "publishedAt": "2026-12-23T11:22:52.000Z",
+      "summary": "This release finally schedules the Amsterdam fork on Mainnet! The fork is scheduled on January 26, 2027, 02:40:23pm UTC , following the decision in ACD 251 . Upgrade in time to follow the fork. Apart from enabling the fork, the release brings some bug fixes and a long-requested feature: an implementation of the Parity-",
+      "tags": [
+        "稳定币与可信基础设施",
+        "官方来源",
+        "来源更新时间"
+      ]
+    },
+    {
+      "importance": 53,
+      "longTermImportance": 54,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
+      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "独立新闻报道（仍需核对原文）",
+            "points": 4
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "agent-execution",
+            "label": "可验证的智能体执行",
+            "evidence": "headline"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "news",
+          "publisher": "Condé Nast",
+          "score": 83,
+          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "05d43112a359f656bda6ca9d",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "07658956d3a447949aaa42a8",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "agents",
+      "id": "230f065a009f2d0666bcac3f",
+      "title": "I Put Both Meta’s and Google’s AI Agents on My Face",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "summary": "The latest smart glasses from the two tech giants can now host their competing AI agents. I wore both glasses in a head-to-head test. My results were mixed.",
+      "tags": [
+        "智能体",
+        "新闻来源"
+      ]
+    },
     {
       "importance": 66,
       "longTermImportance": 62,
@@ -776,14 +1104,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "11d65eb7ed23598b98ff29f7",
             "relationship": "shared-topic",
             "themes": [
@@ -801,6 +1121,14 @@
           },
           {
             "id": "16c26b6c934511304aa3c6e7",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "1773de98caa200727d6f3fd7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -1412,14 +1740,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "11d65eb7ed23598b98ff29f7",
             "relationship": "shared-topic",
             "themes": [
@@ -1437,6 +1757,14 @@
           },
           {
             "id": "16c26b6c934511304aa3c6e7",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "1773de98caa200727d6f3fd7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -1707,15 +2035,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution",
-              "open-ecosystems"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "48dbb0748fed5fc9e603fa3d",
             "relationship": "shared-topic",
             "themes": [
@@ -1739,6 +2058,15 @@
             "themes": [
               "agent-execution",
               "compute-supply"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "dbe92657652417aac7f55a8f",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution",
+              "open-ecosystems"
             ],
             "differentSource": true
           }
@@ -1915,15 +2243,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution",
-              "open-ecosystems"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "dbe92657652417aac7f55a8f",
             "relationship": "shared-topic",
             "themes": [
@@ -1943,6 +2262,14 @@
           },
           {
             "id": "05d43112a359f656bda6ca9d",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -3882,7 +4209,7 @@
             "differentSource": true
           },
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
+            "id": "12f4d5033e18c7ab70f8a8f4",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -3890,7 +4217,7 @@
             "differentSource": true
           },
           {
-            "id": "12f4d5033e18c7ab70f8a8f4",
+            "id": "16c26b6c934511304aa3c6e7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -4386,14 +4713,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -4411,6 +4730,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -4481,14 +4808,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -4506,6 +4825,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -4680,14 +5007,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -4705,6 +5024,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -5479,14 +5806,6 @@
             "differentSource": false
           },
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -5496,6 +5815,14 @@
           },
           {
             "id": "07658956d3a447949aaa42a8",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0aabdbf4db95feb97b1585de",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -5958,10 +6285,10 @@
             "differentSource": false
           },
           {
-            "id": "03c0ca85acbc4827aca7e03e",
+            "id": "19813aa18f7bb28becf0e748",
             "relationship": "shared-topic",
             "themes": [
-              "open-ecosystems"
+              "physical-automation"
             ],
             "differentSource": true
           }
@@ -6539,7 +6866,7 @@
             "differentSource": true
           },
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
+            "id": "12f4d5033e18c7ab70f8a8f4",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -6547,7 +6874,7 @@
             "differentSource": true
           },
           {
-            "id": "12f4d5033e18c7ab70f8a8f4",
+            "id": "16c26b6c934511304aa3c6e7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -7797,14 +8124,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -7822,6 +8141,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -8268,14 +8595,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -8293,6 +8612,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -8450,14 +8777,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -8475,6 +8794,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -9726,14 +10053,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "11d65eb7ed23598b98ff29f7",
             "relationship": "shared-topic",
             "themes": [
@@ -9751,6 +10070,14 @@
           },
           {
             "id": "16c26b6c934511304aa3c6e7",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "1773de98caa200727d6f3fd7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -10208,14 +10535,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -10233,6 +10552,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -10299,14 +10626,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "11d65eb7ed23598b98ff29f7",
             "relationship": "shared-topic",
             "themes": [
@@ -10324,6 +10643,14 @@
           },
           {
             "id": "16c26b6c934511304aa3c6e7",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "1773de98caa200727d6f3fd7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -10497,7 +10824,7 @@
             "differentSource": true
           },
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
+            "id": "12f4d5033e18c7ab70f8a8f4",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -10505,7 +10832,7 @@
             "differentSource": true
           },
           {
-            "id": "12f4d5033e18c7ab70f8a8f4",
+            "id": "16c26b6c934511304aa3c6e7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -10820,14 +11147,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "11d65eb7ed23598b98ff29f7",
             "relationship": "shared-topic",
             "themes": [
@@ -10845,6 +11164,14 @@
           },
           {
             "id": "16c26b6c934511304aa3c6e7",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "1773de98caa200727d6f3fd7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -10927,7 +11254,7 @@
             "differentSource": true
           },
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
+            "id": "11d65eb7ed23598b98ff29f7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -10935,7 +11262,7 @@
             "differentSource": true
           },
           {
-            "id": "11d65eb7ed23598b98ff29f7",
+            "id": "17837b5b74978b932650124b",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -11002,14 +11329,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -11027,6 +11346,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -11093,14 +11420,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -11118,6 +11437,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -11375,14 +11702,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -11400,6 +11719,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -11466,14 +11793,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -11491,6 +11810,14 @@
           },
           {
             "id": "0b837fe08f11d266acdc89be",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -11573,7 +11900,7 @@
             "differentSource": true
           },
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
+            "id": "12f4d5033e18c7ab70f8a8f4",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -11581,7 +11908,7 @@
             "differentSource": true
           },
           {
-            "id": "12f4d5033e18c7ab70f8a8f4",
+            "id": "16c26b6c934511304aa3c6e7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -11748,14 +12075,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "11d65eb7ed23598b98ff29f7",
             "relationship": "shared-topic",
             "themes": [
@@ -11773,6 +12092,14 @@
           },
           {
             "id": "16c26b6c934511304aa3c6e7",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "1773de98caa200727d6f3fd7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -11939,14 +12266,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -11964,6 +12283,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -12221,14 +12548,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "11d65eb7ed23598b98ff29f7",
             "relationship": "shared-topic",
             "themes": [
@@ -12246,6 +12565,14 @@
           },
           {
             "id": "16c26b6c934511304aa3c6e7",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "1773de98caa200727d6f3fd7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -12312,14 +12639,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -12337,6 +12656,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -12594,14 +12921,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -12619,6 +12938,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -12785,14 +13112,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -12810,6 +13129,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -13115,14 +13442,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -13140,6 +13459,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -13254,14 +13581,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -13279,6 +13598,14 @@
           },
           {
             "id": "0b837fe08f11d266acdc89be",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -13361,7 +13688,7 @@
             "differentSource": true
           },
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
+            "id": "12f4d5033e18c7ab70f8a8f4",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -13369,7 +13696,7 @@
             "differentSource": true
           },
           {
-            "id": "12f4d5033e18c7ab70f8a8f4",
+            "id": "16c26b6c934511304aa3c6e7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -13584,14 +13911,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "11d65eb7ed23598b98ff29f7",
             "relationship": "shared-topic",
             "themes": [
@@ -13609,6 +13928,14 @@
           },
           {
             "id": "16c26b6c934511304aa3c6e7",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "1773de98caa200727d6f3fd7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -14082,7 +14409,7 @@
             "differentSource": true
           },
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
+            "id": "12f4d5033e18c7ab70f8a8f4",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -14090,7 +14417,7 @@
             "differentSource": true
           },
           {
-            "id": "12f4d5033e18c7ab70f8a8f4",
+            "id": "16c26b6c934511304aa3c6e7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -14205,14 +14532,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "11d65eb7ed23598b98ff29f7",
             "relationship": "shared-topic",
             "themes": [
@@ -14230,6 +14549,14 @@
           },
           {
             "id": "16c26b6c934511304aa3c6e7",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "1773de98caa200727d6f3fd7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -14312,7 +14639,7 @@
             "differentSource": true
           },
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
+            "id": "11d65eb7ed23598b98ff29f7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -14320,7 +14647,7 @@
             "differentSource": true
           },
           {
-            "id": "11d65eb7ed23598b98ff29f7",
+            "id": "17837b5b74978b932650124b",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -14678,14 +15005,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -14703,6 +15022,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -14769,14 +15096,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "11d65eb7ed23598b98ff29f7",
             "relationship": "shared-topic",
             "themes": [
@@ -14794,6 +15113,14 @@
           },
           {
             "id": "16c26b6c934511304aa3c6e7",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "1773de98caa200727d6f3fd7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -15144,14 +15471,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "11d65eb7ed23598b98ff29f7",
             "relationship": "shared-topic",
             "themes": [
@@ -15169,6 +15488,14 @@
           },
           {
             "id": "16c26b6c934511304aa3c6e7",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "1773de98caa200727d6f3fd7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -15231,14 +15558,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "11d65eb7ed23598b98ff29f7",
             "relationship": "shared-topic",
             "themes": [
@@ -15256,6 +15575,14 @@
           },
           {
             "id": "16c26b6c934511304aa3c6e7",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "1773de98caa200727d6f3fd7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -15318,14 +15645,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -15343,6 +15662,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -15597,14 +15924,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -15622,6 +15941,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -15867,14 +16194,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -15892,6 +16211,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -17017,7 +17344,7 @@
             "differentSource": true
           },
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
+            "id": "12f4d5033e18c7ab70f8a8f4",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -17025,7 +17352,7 @@
             "differentSource": true
           },
           {
-            "id": "12f4d5033e18c7ab70f8a8f4",
+            "id": "16c26b6c934511304aa3c6e7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -17271,14 +17598,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "11d65eb7ed23598b98ff29f7",
             "relationship": "shared-topic",
             "themes": [
@@ -17296,6 +17615,14 @@
           },
           {
             "id": "16c26b6c934511304aa3c6e7",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "1773de98caa200727d6f3fd7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -17532,14 +17859,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -17557,6 +17876,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -17802,14 +18129,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -17827,6 +18146,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -17889,14 +18216,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -17914,6 +18233,14 @@
           },
           {
             "id": "0b837fe08f11d266acdc89be",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -18333,14 +18660,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -18358,6 +18677,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -18516,14 +18843,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -18541,6 +18860,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -18699,14 +19026,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -18724,6 +19043,14 @@
           },
           {
             "id": "0b837fe08f11d266acdc89be",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -18786,14 +19113,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -18811,6 +19130,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -18889,7 +19216,7 @@
             "differentSource": true
           },
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
+            "id": "12f4d5033e18c7ab70f8a8f4",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -18897,7 +19224,7 @@
             "differentSource": true
           },
           {
-            "id": "12f4d5033e18c7ab70f8a8f4",
+            "id": "16c26b6c934511304aa3c6e7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -19070,14 +19397,6 @@
             "differentSource": false
           },
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -19087,6 +19406,14 @@
           },
           {
             "id": "07658956d3a447949aaa42a8",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0aabdbf4db95feb97b1585de",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -19252,7 +19579,7 @@
             "differentSource": true
           },
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
+            "id": "12f4d5033e18c7ab70f8a8f4",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -19260,7 +19587,7 @@
             "differentSource": true
           },
           {
-            "id": "12f4d5033e18c7ab70f8a8f4",
+            "id": "16c26b6c934511304aa3c6e7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -19410,14 +19737,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "11d65eb7ed23598b98ff29f7",
             "relationship": "shared-topic",
             "themes": [
@@ -19435,6 +19754,14 @@
           },
           {
             "id": "16c26b6c934511304aa3c6e7",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "1773de98caa200727d6f3fd7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -19497,14 +19824,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -19522,6 +19841,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -19600,7 +19927,7 @@
             "differentSource": true
           },
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
+            "id": "12f4d5033e18c7ab70f8a8f4",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -19608,7 +19935,7 @@
             "differentSource": true
           },
           {
-            "id": "12f4d5033e18c7ab70f8a8f4",
+            "id": "16c26b6c934511304aa3c6e7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -19767,14 +20094,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -19792,6 +20111,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -23525,11 +23852,11 @@
       ]
     },
     {
-      "importance": 56,
-      "longTermImportance": 47,
+      "importance": 69,
+      "longTermImportance": 85,
       "horizonYears": 7,
-      "whyItMatters": "规则分析：推理成本、延迟与质量之间的取舍可能决定应用能否规模化，需用真实负载验证。",
-      "longTermImpact": "规则情景（3–10 年）：低成本、可用的推理服务可能成为 AI 应用基础设施。",
+      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
+      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
       "ruleAnalysis": {
         "version": "public-quality-v1",
         "scoring": [
@@ -23542,8 +23869,8 @@
             "points": 8
           },
           {
-            "reason": "具体发布或部署事件",
-            "points": 17
+            "reason": "架构、开放生态或协议影响",
+            "points": 12
           },
           {
             "reason": "直接公开的一手来源",
@@ -23552,64 +23879,60 @@
           {
             "reason": "近一天的来源时间",
             "points": 6
-          },
-          {
-            "reason": "普通补丁版本",
-            "points": -18
           }
         ],
         "themes": [
           {
-            "id": "inference-economics",
-            "label": "推理成本与效率",
+            "id": "agent-execution",
+            "label": "可验证的智能体执行",
             "evidence": "excerpt"
           },
           {
             "id": "protocol-trust",
             "label": "可信与互操作协议",
-            "evidence": "excerpt"
+            "evidence": "headline"
           }
         ],
         "sourceQuality": {
-          "kind": "release",
+          "kind": "official",
           "publisher": "Ethereum",
           "score": 90,
           "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
         },
-        "publishedAtBasis": "updated",
+        "publishedAtBasis": "published",
         "relatedNews": [
+          {
+            "id": "1073d912d3fd370f53eb1099",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution",
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "10d3d4cdee21a99c36ac20c8",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution",
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
           {
             "id": "16c26b6c934511304aa3c6e7",
             "relationship": "shared-topic",
             "themes": [
-              "inference-economics",
+              "agent-execution",
               "protocol-trust"
             ],
             "differentSource": true
           },
           {
-            "id": "7dcf217e966e7912b96c3a84",
+            "id": "2bc4f3e2f1a1136ed4ad4a32",
             "relationship": "shared-topic",
             "themes": [
-              "inference-economics",
-              "protocol-trust"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "9f394c2186c6edc1b021455b",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics",
-              "protocol-trust"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "b2c3a4b25cfe1fcd8dfa0b21",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics",
+              "agent-execution",
               "protocol-trust"
             ],
             "differentSource": true
@@ -23617,16 +23940,237 @@
         ]
       },
       "category": "crypto",
-      "id": "f5538499355683586be6732a",
-      "title": "Beacon Optics (v1.17.12)",
-      "source": "Ethereum Geth",
-      "sourceUrl": "https://github.com/ethereum/go-ethereum/releases/tag/v1.17.12",
-      "publishedAt": "2026-12-23T02:37:45.000Z",
-      "summary": "This release finally schedules the Amsterdam fork on Mainnet! The fork is scheduled on January 26, 2027, 02:40:23pm UTC , following the decision in ACD 251 . Upgrade in time to follow the fork. Apart from enabling the fork, the release brings some bug fixes and a long-requested feature: an implementation of the Parity-",
+      "id": "d9b555ac244e26634fd13d68",
+      "title": "EthBench: how well does AI understand Ethereum?",
+      "source": "Ethereum",
+      "sourceUrl": "https://blog.ethereum.org/en/2026/12/23/ethbench",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "Today, we are sharing the first release of EthBench, a research benchmark designed to measure how well AI systems understand Ethereum. The initial suite measures how well coding agents implement new Ethereum protocol specifications in clients. AI is here, and the ability to contribute to and build upon Ethereum...",
       "tags": [
         "稳定币与可信基础设施",
-        "官方来源",
-        "来源更新时间"
+        "官方来源"
+      ]
+    },
+    {
+      "importance": 68,
+      "longTermImportance": 62,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：物理任务的泛化、安全和可靠性需要在真实环境评估，演示不能直接代表部署能力。",
+      "longTermImpact": "规则情景（3–10 年）：安全可靠的物理任务自动化可能改变生产与服务流程。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "能力、安全或效率变化",
+            "points": 11
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "physical-automation",
+            "label": "具身智能与物理自动化",
+            "evidence": "excerpt"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "research",
+          "publisher": "Springer Nature",
+          "score": 85,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "041af0e55f32aa620cac94b2",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "06ff90c64132c0106836af09",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0e55653e7836fc42049585c2",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "chips",
+      "id": "41afe16e056ca557fd61f046",
+      "title": "On-chip training and planning with cognitive maps on a memristive chip",
+      "source": "Nature",
+      "sourceUrl": "https://www.nature.com/articles/s41586-026-11456-w",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11456-w A cognitive-map learning system on a memristive chip demonstrates fully on-chip training and planning, providing a hardware-efficient framework for use in edge devices such as wearables, drones and robots.",
+      "tags": [
+        "算力基础设施",
+        "研究来源"
+      ]
+    },
+    {
+      "importance": 57,
+      "longTermImportance": 54,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：物理任务的泛化、安全和可靠性需要在真实环境评估，演示不能直接代表部署能力。",
+      "longTermImpact": "规则情景（3–10 年）：安全可靠的物理任务自动化可能改变生产与服务流程。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "physical-automation",
+            "label": "具身智能与物理自动化",
+            "evidence": "headline"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "research",
+          "publisher": "Springer Nature",
+          "score": 85,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "041af0e55f32aa620cac94b2",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "06ff90c64132c0106836af09",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0e55653e7836fc42049585c2",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "robotics",
+      "id": "7411edf738dfc42fe6212914",
+      "title": "Robotic telesurgery brings surgical expertise across continents",
+      "source": "Nature",
+      "sourceUrl": "https://www.nature.com/articles/d41586-026-03946-8",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03946-8 In a prospective clinical trial overseen by the US Food and Drug Administration, ten prostate surgeries were done in Angola by robots controlled remotely from the United States, with no reported complications during or after the procedure. These",
+      "tags": [
+        "具身智能",
+        "研究来源"
+      ]
+    },
+    {
+      "importance": 49,
+      "longTermImportance": 40,
+      "horizonYears": 1,
+      "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
+      "longTermImpact": "规则情景（3–10 年）：是否形成长期影响取决于可复现效果与持续采用。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [],
+        "sourceQuality": {
+          "kind": "official",
+          "publisher": "OpenAI",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": []
+      },
+      "category": "ai",
+      "id": "7c825765ca7384c2b9af201f",
+      "title": "Animating worlds",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/animating-worlds",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "tags": [
+        "AI 模型",
+        "官方来源"
       ]
     },
     {
@@ -23675,14 +24219,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -23700,6 +24236,14 @@
           },
           {
             "id": "0b837fe08f11d266acdc89be",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0e55653e7836fc42049585c2",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -23762,14 +24306,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -23787,6 +24323,14 @@
           },
           {
             "id": "0b837fe08f11d266acdc89be",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0e55653e7836fc42049585c2",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -23849,14 +24393,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -23874,6 +24410,14 @@
           },
           {
             "id": "0b837fe08f11d266acdc89be",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0e55653e7836fc42049585c2",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -24110,14 +24654,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -24135,6 +24671,14 @@
           },
           {
             "id": "0b837fe08f11d266acdc89be",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0e55653e7836fc42049585c2",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -24200,7 +24744,7 @@
       ]
     },
     {
-      "importance": 65,
+      "importance": 62,
       "longTermImportance": 77,
       "horizonYears": 7,
       "whyItMatters": "规则分析：开放接口和可迁移性可能降低接入成本，但许可、维护和兼容性仍需评估。",
@@ -24225,8 +24769,8 @@
             "points": 4
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -24244,14 +24788,6 @@
         },
         "publishedAtBasis": "published",
         "relatedNews": [
-          {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "open-ecosystems"
-            ],
-            "differentSource": true
-          },
           {
             "id": "5d9ac9548a57a0decb41b9fc",
             "relationship": "shared-topic",
@@ -24275,6 +24811,14 @@
               "open-ecosystems"
             ],
             "differentSource": true
+          },
+          {
+            "id": "77873f04e929adb7794d46a9",
+            "relationship": "shared-topic",
+            "themes": [
+              "open-ecosystems"
+            ],
+            "differentSource": true
           }
         ]
       },
@@ -24291,7 +24835,7 @@
       ]
     },
     {
-      "importance": 74,
+      "importance": 71,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -24316,8 +24860,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -24335,14 +24879,6 @@
         },
         "publishedAtBasis": "published",
         "relatedNews": [
-          {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
           {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
@@ -24366,6 +24902,14 @@
               "agent-execution"
             ],
             "differentSource": true
+          },
+          {
+            "id": "0e55653e7836fc42049585c2",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
           }
         ]
       },
@@ -24382,7 +24926,7 @@
       ]
     },
     {
-      "importance": 53,
+      "importance": 50,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -24403,8 +24947,8 @@
             "points": 4
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -24469,7 +25013,7 @@
       ]
     },
     {
-      "importance": 53,
+      "importance": 50,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -24490,8 +25034,8 @@
             "points": 4
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -24556,7 +25100,7 @@
       ]
     },
     {
-      "importance": 57,
+      "importance": 54,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：物理任务的泛化、安全和可靠性需要在真实环境评估，演示不能直接代表部署能力。",
@@ -24577,8 +25121,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -24643,7 +25187,7 @@
       ]
     },
     {
-      "importance": 80,
+      "importance": 77,
       "longTermImportance": 62,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -24668,8 +25212,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           },
           {
             "reason": "安全或关键漏洞变化",
@@ -24691,14 +25235,6 @@
         },
         "publishedAtBasis": "published",
         "relatedNews": [
-          {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
           {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
@@ -24722,6 +25258,14 @@
               "agent-execution"
             ],
             "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
           }
         ]
       },
@@ -24738,7 +25282,7 @@
       ]
     },
     {
-      "importance": 49,
+      "importance": 46,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -24755,8 +25299,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [],
@@ -24782,7 +25326,7 @@
       ]
     },
     {
-      "importance": 65,
+      "importance": 62,
       "longTermImportance": 77,
       "horizonYears": 7,
       "whyItMatters": "规则分析：开放接口和可迁移性可能降低接入成本，但许可、维护和兼容性仍需评估。",
@@ -24807,8 +25351,8 @@
             "points": 4
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -24827,14 +25371,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "open-ecosystems"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "5d9ac9548a57a0decb41b9fc",
             "relationship": "shared-topic",
             "themes": [
@@ -24852,6 +25388,14 @@
           },
           {
             "id": "768acbbd1f3b9096b4263b19",
+            "relationship": "shared-topic",
+            "themes": [
+              "open-ecosystems"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "77873f04e929adb7794d46a9",
             "relationship": "shared-topic",
             "themes": [
               "open-ecosystems"
@@ -25017,93 +25561,6 @@
       ]
     },
     {
-      "importance": 50,
-      "longTermImportance": 54,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：物理任务的泛化、安全和可靠性需要在真实环境评估，演示不能直接代表部署能力。",
-      "longTermImpact": "规则情景（3–10 年）：安全可靠的物理任务自动化可能改变生产与服务流程。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "独立新闻报道（仍需核对原文）",
-            "points": 4
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
-          }
-        ],
-        "themes": [
-          {
-            "id": "physical-automation",
-            "label": "具身智能与物理自动化",
-            "evidence": "headline"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "news",
-          "publisher": "Condé Nast",
-          "score": 83,
-          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "041af0e55f32aa620cac94b2",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "06ff90c64132c0106836af09",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "0aabdbf4db95feb97b1585de",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "0e55653e7836fc42049585c2",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          }
-        ]
-      },
-      "category": "robotics",
-      "id": "400b2fc5afa9f723ea37fbbd",
-      "title": "Robots build solar farms as US solar power growth faces labor shortage",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-      "publishedAt": "2026-12-21T20:29:59.000Z",
-      "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
-      "tags": [
-        "具身智能",
-        "新闻来源"
-      ]
-    },
-    {
       "importance": 70,
       "longTermImportance": 77,
       "horizonYears": 7,
@@ -25153,14 +25610,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -25178,6 +25627,14 @@
           },
           {
             "id": "0b837fe08f11d266acdc89be",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0e55653e7836fc42049585c2",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -25264,7 +25721,7 @@
             "differentSource": true
           },
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
+            "id": "11d65eb7ed23598b98ff29f7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -25272,7 +25729,7 @@
             "differentSource": true
           },
           {
-            "id": "11d65eb7ed23598b98ff29f7",
+            "id": "12f4d5033e18c7ab70f8a8f4",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -25359,7 +25816,7 @@
             "differentSource": true
           },
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
+            "id": "11d65eb7ed23598b98ff29f7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -25367,7 +25824,7 @@
             "differentSource": true
           },
           {
-            "id": "11d65eb7ed23598b98ff29f7",
+            "id": "12f4d5033e18c7ab70f8a8f4",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -25466,10 +25923,10 @@
             "differentSource": true
           },
           {
-            "id": "03c0ca85acbc4827aca7e03e",
+            "id": "0718ee4dfcce35f7d22fa3e6",
             "relationship": "shared-topic",
             "themes": [
-              "open-ecosystems"
+              "inference-economics"
             ],
             "differentSource": true
           }
@@ -25577,14 +26034,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -25607,6 +26056,14 @@
               "agent-execution"
             ],
             "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
           }
         ]
       },
@@ -25620,109 +26077,6 @@
       "tags": [
         "智能体",
         "官方来源"
-      ]
-    },
-    {
-      "importance": 66,
-      "longTermImportance": 85,
-      "horizonYears": 7,
-      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
-      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "架构、开放生态或协议影响",
-            "points": 12
-          },
-          {
-            "reason": "存在可核验的量化主张（未验证）",
-            "points": 4
-          },
-          {
-            "reason": "独立新闻报道（仍需核对原文）",
-            "points": 4
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
-          }
-        ],
-        "themes": [
-          {
-            "id": "agent-execution",
-            "label": "可验证的智能体执行",
-            "evidence": "headline"
-          },
-          {
-            "id": "open-ecosystems",
-            "label": "开放模型与软件生态",
-            "evidence": "headline"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "news",
-          "publisher": "TechCrunch",
-          "score": 83,
-          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "62da1834bcfe1114c781c65c",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution",
-              "open-ecosystems"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "768acbbd1f3b9096b4263b19",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution",
-              "open-ecosystems"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "dbe92657652417aac7f55a8f",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution",
-              "open-ecosystems"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "05d43112a359f656bda6ca9d",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          }
-        ]
-      },
-      "category": "agents",
-      "id": "03c0ca85acbc4827aca7e03e",
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "publishedAt": "2026-12-21T17:00:00.000Z",
-      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-      "tags": [
-        "智能体",
-        "新闻来源"
       ]
     },
     {
@@ -26095,14 +26449,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -26120,6 +26466,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -26230,14 +26584,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -26255,6 +26601,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -26333,7 +26687,7 @@
             "differentSource": true
           },
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
+            "id": "11d65eb7ed23598b98ff29f7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -26341,7 +26695,7 @@
             "differentSource": true
           },
           {
-            "id": "11d65eb7ed23598b98ff29f7",
+            "id": "12f4d5033e18c7ab70f8a8f4",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -26404,14 +26758,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -26429,6 +26775,14 @@
           },
           {
             "id": "0b837fe08f11d266acdc89be",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0e55653e7836fc42049585c2",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -26587,14 +26941,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -26612,6 +26958,14 @@
           },
           {
             "id": "0b837fe08f11d266acdc89be",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -26823,14 +27177,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -26848,6 +27194,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -26930,7 +27284,7 @@
             "differentSource": true
           },
           {
-            "id": "0b9f0bf0fcf9a07dbf96db5b",
+            "id": "11d65eb7ed23598b98ff29f7",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -26938,7 +27292,7 @@
             "differentSource": true
           },
           {
-            "id": "11d65eb7ed23598b98ff29f7",
+            "id": "12f4d5033e18c7ab70f8a8f4",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics"
@@ -27438,14 +27792,6 @@
         "publishedAtBasis": "updated",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -27463,6 +27809,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -27868,14 +28222,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -27893,6 +28239,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -28091,93 +28445,6 @@
       "tags": [
         "AI 模型",
         "官方来源"
-      ]
-    },
-    {
-      "importance": 54,
-      "longTermImportance": 54,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：物理任务的泛化、安全和可靠性需要在真实环境评估，演示不能直接代表部署能力。",
-      "longTermImpact": "规则情景（3–10 年）：安全可靠的物理任务自动化可能改变生产与服务流程。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "直接公开的一手来源",
-            "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
-          }
-        ],
-        "themes": [
-          {
-            "id": "physical-automation",
-            "label": "具身智能与物理自动化",
-            "evidence": "excerpt"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "research",
-          "publisher": "MIT Robotics",
-          "score": 85,
-          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "041af0e55f32aa620cac94b2",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "06ff90c64132c0106836af09",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "0aabdbf4db95feb97b1585de",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "0e55653e7836fc42049585c2",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          }
-        ]
-      },
-      "category": "robotics",
-      "id": "7a76077e391f5d92cd584e4e",
-      "title": "From waste to walls: Growing buildings out of seaweed",
-      "source": "MIT Robotics",
-      "sourceUrl": "https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "summary": "MIT Media Lab researchers use robotic electrospinning to turn algae-derived nanofibers into ultralight building membranes.",
-      "tags": [
-        "具身智能",
-        "研究来源"
       ]
     },
     {
@@ -28444,7 +28711,7 @@
       ]
     },
     {
-      "importance": 46,
+      "importance": 43,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -28459,10 +28726,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -28488,7 +28751,7 @@
       ]
     },
     {
-      "importance": 63,
+      "importance": 60,
       "longTermImportance": 40,
       "horizonYears": 5,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -28507,10 +28770,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -28537,7 +28796,7 @@
       ]
     },
     {
-      "importance": 46,
+      "importance": 43,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -28552,10 +28811,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -28626,89 +28881,6 @@
       "tags": [
         "AI 模型",
         "官方来源"
-      ]
-    },
-    {
-      "importance": 51,
-      "longTermImportance": 54,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：推理成本、延迟与质量之间的取舍可能决定应用能否规模化，需用真实负载验证。",
-      "longTermImpact": "规则情景（3–10 年）：低成本、可用的推理服务可能成为 AI 应用基础设施。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "直接公开的一手来源",
-            "points": 8
-          }
-        ],
-        "themes": [
-          {
-            "id": "inference-economics",
-            "label": "推理成本与效率",
-            "evidence": "excerpt"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "research",
-          "publisher": "Springer Nature",
-          "score": 85,
-          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "0718ee4dfcce35f7d22fa3e6",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "0729482e5c5be18aa4a2e529",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "11d65eb7ed23598b98ff29f7",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "12f4d5033e18c7ab70f8a8f4",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": true
-          }
-        ]
-      },
-      "category": "ai",
-      "id": "0b9f0bf0fcf9a07dbf96db5b",
-      "title": "Spectral observations of Earth as a habitable exoplanet analogue",
-      "source": "Nature",
-      "sourceUrl": "https://www.nature.com/articles/s41586-026-11395-6",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "summary": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11395-6 Earth observations by NASA’s APEX spacecraft establish an analogue for interpreting disk-integrated spectra of exoplanets, with ocean glint serving as a detectable indicator of surface liquids and thus a potentially habitable planet.",
-      "tags": [
-        "AI 模型",
-        "研究来源"
       ]
     },
     {
@@ -28869,14 +29041,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -28894,6 +29058,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -29359,14 +29531,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -29384,6 +29548,14 @@
           },
           {
             "id": "0b837fe08f11d266acdc89be",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -29566,14 +29738,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -29591,6 +29755,14 @@
           },
           {
             "id": "0b837fe08f11d266acdc89be",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -29941,14 +30113,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -29966,6 +30130,14 @@
           },
           {
             "id": "0b837fe08f11d266acdc89be",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -31264,14 +31436,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -31289,6 +31453,14 @@
           },
           {
             "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -31471,14 +31643,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -31496,6 +31660,14 @@
           },
           {
             "id": "0b837fe08f11d266acdc89be",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0cad844ca666f567bbbd069d",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -31607,14 +31779,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "open-ecosystems"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "10d2162787d225ebcdd5949b",
             "relationship": "shared-topic",
             "themes": [
@@ -31632,6 +31796,14 @@
           },
           {
             "id": "4bec82c29a7bd808b9d772c5",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "4f74d0be62886077cb1d8596",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -31694,14 +31866,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "05d43112a359f656bda6ca9d",
             "relationship": "shared-topic",
             "themes": [
@@ -31719,6 +31883,14 @@
           },
           {
             "id": "0cad844ca666f567bbbd069d",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "1847ea4fb5a34b43f86e4949",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -31905,14 +32077,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -31930,6 +32094,14 @@
           },
           {
             "id": "1847ea4fb5a34b43f86e4949",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "22d72f926263f97db1b1c7bb",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -31992,14 +32164,6 @@
         "publishedAtBasis": "updated",
         "relatedNews": [
           {
-            "id": "03c0ca85acbc4827aca7e03e",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "07658956d3a447949aaa42a8",
             "relationship": "shared-topic",
             "themes": [
@@ -32017,6 +32181,14 @@
           },
           {
             "id": "22d72f926263f97db1b1c7bb",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "297804c941d40c1c012f72d7",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -32371,14 +32543,6 @@
             "differentSource": true
           },
           {
-            "id": "400b2fc5afa9f723ea37fbbd",
-            "relationship": "shared-topic",
-            "themes": [
-              "physical-automation"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "4f3661a5955767928c8c801b",
             "relationship": "shared-topic",
             "themes": [
@@ -32387,7 +32551,15 @@
             "differentSource": true
           },
           {
-            "id": "7a76077e391f5d92cd584e4e",
+            "id": "9435896f3a99165bb7c72212",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "b0322f4778df8572a9539599",
             "relationship": "shared-topic",
             "themes": [
               "physical-automation"
@@ -34715,51 +34887,6 @@
       ]
     },
     {
-      "importance": 60,
-      "longTermImportance": 40,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
-      "longTermImpact": "规则情景（3–10 年）：是否形成长期影响取决于可复现效果与持续采用。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "具体发布或部署事件",
-            "points": 17
-          },
-          {
-            "reason": "直接公开的一手来源",
-            "points": 8
-          }
-        ],
-        "themes": [],
-        "sourceQuality": {
-          "kind": "release",
-          "publisher": "AMD",
-          "score": 90,
-          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
-        },
-        "publishedAtBasis": "updated",
-        "relatedNews": []
-      },
-      "category": "chips",
-      "id": "ce6d57a4c2bcb357a12809a3",
-      "title": "hip-version_10.3.63340",
-      "source": "AMD ROCm Systems",
-      "sourceUrl": "https://github.com/ROCm/rocm-systems/releases/tag/hip-version_10.3.63340",
-      "publishedAt": "2026-11-30T23:27:00.000Z",
-      "summary": "Tag for build hip-version_10.3.63340",
-      "tags": [
-        "算力基础设施",
-        "官方来源",
-        "来源更新时间"
-      ]
-    },
-    {
       "importance": 63,
       "longTermImportance": 77,
       "horizonYears": 7,
@@ -35586,14 +35713,6 @@
             "differentSource": true
           },
           {
-            "id": "2e8f421d2ee2a3dfd36bfcc5",
-            "relationship": "shared-topic",
-            "themes": [
-              "protocol-trust"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "4f74d0be62886077cb1d8596",
             "relationship": "shared-topic",
             "themes": [
@@ -35603,6 +35722,14 @@
           },
           {
             "id": "5bd1befd09e03063d77ca0e1",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "d32bb701a09401ca70fe7a92",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -35789,14 +35916,6 @@
             "differentSource": true
           },
           {
-            "id": "2e8f421d2ee2a3dfd36bfcc5",
-            "relationship": "shared-topic",
-            "themes": [
-              "protocol-trust"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "4f74d0be62886077cb1d8596",
             "relationship": "shared-topic",
             "themes": [
@@ -35806,6 +35925,14 @@
           },
           {
             "id": "5bd1befd09e03063d77ca0e1",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "d32bb701a09401ca70fe7a92",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -36411,14 +36538,6 @@
             "differentSource": true
           },
           {
-            "id": "2e8f421d2ee2a3dfd36bfcc5",
-            "relationship": "shared-topic",
-            "themes": [
-              "protocol-trust"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "4f74d0be62886077cb1d8596",
             "relationship": "shared-topic",
             "themes": [
@@ -36428,6 +36547,14 @@
           },
           {
             "id": "5bd1befd09e03063d77ca0e1",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "d32bb701a09401ca70fe7a92",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -38523,93 +38650,6 @@
       ]
     },
     {
-      "importance": 63,
-      "longTermImportance": 77,
-      "horizonYears": 7,
-      "whyItMatters": "规则分析：协议变更可能影响兼容性、安全和迁移成本；公告本身不能证明已广泛采用。",
-      "longTermImpact": "规则情景（3–10 年）：可信、可互操作的协议可能塑造长期基础设施。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "架构、开放生态或协议影响",
-            "points": 12
-          },
-          {
-            "reason": "直接公开的一手来源",
-            "points": 8
-          }
-        ],
-        "themes": [
-          {
-            "id": "protocol-trust",
-            "label": "可信与互操作协议",
-            "evidence": "headline"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "official",
-          "publisher": "OpenAI",
-          "score": 90,
-          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "146751a79fdc907c316ca4d6",
-            "relationship": "shared-topic",
-            "themes": [
-              "protocol-trust"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "77011d077be502fd6ca18a27",
-            "relationship": "shared-topic",
-            "themes": [
-              "protocol-trust"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "84a60a67913e75e62ed09c69",
-            "relationship": "shared-topic",
-            "themes": [
-              "protocol-trust"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "fa1f31dceba8531a0b016aae",
-            "relationship": "shared-topic",
-            "themes": [
-              "protocol-trust"
-            ],
-            "differentSource": true
-          }
-        ]
-      },
-      "category": "ai",
-      "id": "2e8f421d2ee2a3dfd36bfcc5",
-      "title": "A step toward defining the Standard Model on a lattice",
-      "source": "OpenAI",
-      "sourceUrl": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "publishedAt": "2026-11-15T22:00:01.000Z",
-      "summary": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
-      "tags": [
-        "AI 模型",
-        "官方来源"
-      ]
-    },
-    {
       "importance": 51,
       "longTermImportance": 54,
       "horizonYears": 5,
@@ -39461,14 +39501,6 @@
             "differentSource": true
           },
           {
-            "id": "2e8f421d2ee2a3dfd36bfcc5",
-            "relationship": "shared-topic",
-            "themes": [
-              "protocol-trust"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "77011d077be502fd6ca18a27",
             "relationship": "shared-topic",
             "themes": [
@@ -39948,14 +39980,6 @@
         "relatedNews": [
           {
             "id": "251ddaf516fd70e904373f50",
-            "relationship": "shared-topic",
-            "themes": [
-              "protocol-trust"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "2e8f421d2ee2a3dfd36bfcc5",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -52842,7 +52866,7 @@
             "differentSource": false
           },
           {
-            "id": "b90cd8833cf547f8628d3a7f",
+            "id": "c50f0751e942b809f8bf0841",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -53008,7 +53032,7 @@
             "differentSource": false
           },
           {
-            "id": "b90cd8833cf547f8628d3a7f",
+            "id": "f3394837d3d9539c9a72a7c4",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -53083,7 +53107,7 @@
             "differentSource": false
           },
           {
-            "id": "b90cd8833cf547f8628d3a7f",
+            "id": "c50f0751e942b809f8bf0841",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -53091,7 +53115,7 @@
             "differentSource": false
           },
           {
-            "id": "c50f0751e942b809f8bf0841",
+            "id": "f3394837d3d9539c9a72a7c4",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -53166,7 +53190,7 @@
             "differentSource": false
           },
           {
-            "id": "b90cd8833cf547f8628d3a7f",
+            "id": "c50f0751e942b809f8bf0841",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -53174,7 +53198,7 @@
             "differentSource": false
           },
           {
-            "id": "c50f0751e942b809f8bf0841",
+            "id": "f3394837d3d9539c9a72a7c4",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -53190,89 +53214,6 @@
       "sourceUrl": "https://blog.ethereum.org/en/2025/04/28/ef-vision",
       "publishedAt": "2025-04-28T00:00:00.000Z",
       "summary": "_Ethereum’s strength lies in its decentralization — not just technically, but socially and structurally. This blog articulates the EF's vision, its role, and priorities as one of the ecosystem's stewards. We use this moment as an opportunity to restate our vision, principles and values which we continue to uphold as...",
-      "tags": [
-        "稳定币与可信基础设施",
-        "官方来源"
-      ]
-    },
-    {
-      "importance": 51,
-      "longTermImportance": 54,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：协议变更可能影响兼容性、安全和迁移成本；公告本身不能证明已广泛采用。",
-      "longTermImpact": "规则情景（3–10 年）：可信、可互操作的协议可能塑造长期基础设施。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "直接公开的一手来源",
-            "points": 8
-          }
-        ],
-        "themes": [
-          {
-            "id": "protocol-trust",
-            "label": "可信与互操作协议",
-            "evidence": "headline"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "official",
-          "publisher": "Ethereum",
-          "score": 90,
-          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "175320c7cab9d4aae57a242d",
-            "relationship": "shared-topic",
-            "themes": [
-              "protocol-trust"
-            ],
-            "differentSource": false
-          },
-          {
-            "id": "3f9de0d72d790c8428a6488e",
-            "relationship": "shared-topic",
-            "themes": [
-              "protocol-trust"
-            ],
-            "differentSource": false
-          },
-          {
-            "id": "9bd86c6e6395e6431ae7918b",
-            "relationship": "shared-topic",
-            "themes": [
-              "protocol-trust"
-            ],
-            "differentSource": false
-          },
-          {
-            "id": "c50f0751e942b809f8bf0841",
-            "relationship": "shared-topic",
-            "themes": [
-              "protocol-trust"
-            ],
-            "differentSource": false
-          }
-        ]
-      },
-      "category": "crypto",
-      "id": "b90cd8833cf547f8628d3a7f",
-      "title": "The Ethereum Foundation's Next Chapter",
-      "source": "Ethereum",
-      "sourceUrl": "https://blog.ethereum.org/en/2025/04/28/next-chapter",
-      "publishedAt": "2025-04-28T00:00:00.000Z",
-      "summary": "Hi! This is Hsiao-Wei and Tomasz co-writing this blog post. We've now been in our new Co-Executive Director roles for almost a month. The honeymoon is over, it's time to get moving....",
       "tags": [
         "稳定币与可信基础设施",
         "官方来源"
