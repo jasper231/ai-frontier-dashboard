@@ -1,9 +1,361 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-23T18:34:52.570Z",
+  "asOf": "2026-12-24T01:04:48.245Z",
   "timeZone": "UTC",
   "isDemo": false,
   "items": [
+    {
+      "importance": 57,
+      "longTermImportance": 54,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
+      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "agent-execution",
+            "label": "可验证的智能体执行",
+            "evidence": "headline"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "official",
+          "publisher": "Amazon",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "07658956d3a447949aaa42a8",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0e55653e7836fc42049585c2",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "agents",
+      "id": "88968487788986926ec32f86",
+      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+      "source": "AWS Machine Learning",
+      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+      "publishedAt": "2026-12-23T21:52:19.000Z",
+      "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
+      "tags": [
+        "智能体",
+        "官方来源"
+      ]
+    },
+    {
+      "importance": 53,
+      "longTermImportance": 54,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
+      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "独立新闻报道（仍需核对原文）",
+            "points": 4
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "agent-execution",
+            "label": "可验证的智能体执行",
+            "evidence": "excerpt"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "news",
+          "publisher": "Vox Media",
+          "score": 83,
+          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "05d43112a359f656bda6ca9d",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "07658956d3a447949aaa42a8",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "agents",
+      "id": "b1ced047a1e26a5c7919ebd3",
+      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "publishedAt": "2026-12-23T21:09:22.000Z",
+      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomous",
+      "tags": [
+        "智能体",
+        "新闻来源"
+      ]
+    },
+    {
+      "importance": 65,
+      "longTermImportance": 77,
+      "horizonYears": 7,
+      "whyItMatters": "规则分析：协议变更可能影响兼容性、安全和迁移成本；公告本身不能证明已广泛采用。",
+      "longTermImpact": "规则情景（3–10 年）：可信、可互操作的协议可能塑造长期基础设施。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "架构、开放生态或协议影响",
+            "points": 12
+          },
+          {
+            "reason": "独立新闻报道（仍需核对原文）",
+            "points": 4
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "protocol-trust",
+            "label": "可信与互操作协议",
+            "evidence": "excerpt"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "news",
+          "publisher": "TechCrunch",
+          "score": 83,
+          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "1073d912d3fd370f53eb1099",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "10a9b59ee8e4527e936a4ed8",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "10d3d4cdee21a99c36ac20c8",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "16c26b6c934511304aa3c6e7",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "ai",
+      "id": "2f7091477177826779025c57",
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "publishedAt": "2026-12-23T19:27:01.000Z",
+      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+      "tags": [
+        "AI 模型",
+        "新闻来源"
+      ]
+    },
+    {
+      "importance": 53,
+      "longTermImportance": 54,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
+      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "独立新闻报道（仍需核对原文）",
+            "points": 4
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "agent-execution",
+            "label": "可验证的智能体执行",
+            "evidence": "headline"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "news",
+          "publisher": "TechCrunch",
+          "score": 83,
+          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "05d43112a359f656bda6ca9d",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "07658956d3a447949aaa42a8",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0aabdbf4db95feb97b1585de",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0b837fe08f11d266acdc89be",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "agents",
+      "id": "e6b031edacd42ec55fc4dd37",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "publishedAt": "2026-12-23T18:51:10.000Z",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "tags": [
+        "智能体",
+        "新闻来源"
+      ]
+    },
     {
       "importance": 57,
       "longTermImportance": 54,
@@ -406,7 +758,7 @@
             "differentSource": true
           },
           {
-            "id": "2f727a34adaaa7923f3e6ba9",
+            "id": "2f7091477177826779025c57",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -729,7 +1081,7 @@
             "differentSource": true
           },
           {
-            "id": "4bec82c29a7bd808b9d772c5",
+            "id": "695ac4b79f5277eca554c958",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution",
@@ -1231,7 +1583,7 @@
             "differentSource": true
           },
           {
-            "id": "4bec82c29a7bd808b9d772c5",
+            "id": "695ac4b79f5277eca554c958",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution",
@@ -1558,7 +1910,7 @@
             "differentSource": true
           },
           {
-            "id": "2f727a34adaaa7923f3e6ba9",
+            "id": "2f7091477177826779025c57",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -1859,7 +2211,7 @@
             "differentSource": true
           },
           {
-            "id": "2f727a34adaaa7923f3e6ba9",
+            "id": "2f7091477177826779025c57",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -2157,7 +2509,7 @@
             "differentSource": true
           },
           {
-            "id": "4bec82c29a7bd808b9d772c5",
+            "id": "695ac4b79f5277eca554c958",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution",
@@ -2166,7 +2518,7 @@
             "differentSource": true
           },
           {
-            "id": "695ac4b79f5277eca554c958",
+            "id": "7915a4300fcdaf87a4f83e3c",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution",
@@ -2372,7 +2724,7 @@
             "differentSource": true
           },
           {
-            "id": "4bec82c29a7bd808b9d772c5",
+            "id": "695ac4b79f5277eca554c958",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution",
@@ -2476,7 +2828,7 @@
             "differentSource": true
           },
           {
-            "id": "4bec82c29a7bd808b9d772c5",
+            "id": "695ac4b79f5277eca554c958",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution",
@@ -2580,7 +2932,7 @@
             "differentSource": true
           },
           {
-            "id": "4bec82c29a7bd808b9d772c5",
+            "id": "695ac4b79f5277eca554c958",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution",
@@ -3002,7 +3354,7 @@
             "differentSource": true
           },
           {
-            "id": "4bec82c29a7bd808b9d772c5",
+            "id": "695ac4b79f5277eca554c958",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution",
@@ -3294,7 +3646,7 @@
             "differentSource": true
           },
           {
-            "id": "2f727a34adaaa7923f3e6ba9",
+            "id": "2f7091477177826779025c57",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -3715,7 +4067,7 @@
             "differentSource": true
           },
           {
-            "id": "2f727a34adaaa7923f3e6ba9",
+            "id": "2f7091477177826779025c57",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -3922,7 +4274,7 @@
             "differentSource": true
           },
           {
-            "id": "4bec82c29a7bd808b9d772c5",
+            "id": "695ac4b79f5277eca554c958",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution",
@@ -4018,7 +4370,7 @@
             "differentSource": true
           },
           {
-            "id": "2f727a34adaaa7923f3e6ba9",
+            "id": "2f7091477177826779025c57",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -5625,7 +5977,7 @@
             "differentSource": true
           },
           {
-            "id": "2f727a34adaaa7923f3e6ba9",
+            "id": "2f7091477177826779025c57",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -5724,7 +6076,7 @@
             "differentSource": true
           },
           {
-            "id": "4bec82c29a7bd808b9d772c5",
+            "id": "695ac4b79f5277eca554c958",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution",
@@ -5913,7 +6265,7 @@
             "differentSource": true
           },
           {
-            "id": "2f727a34adaaa7923f3e6ba9",
+            "id": "2f7091477177826779025c57",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -6095,7 +6447,7 @@
             "differentSource": true
           },
           {
-            "id": "2f727a34adaaa7923f3e6ba9",
+            "id": "2f7091477177826779025c57",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -6782,7 +7134,7 @@
             "differentSource": true
           },
           {
-            "id": "4bec82c29a7bd808b9d772c5",
+            "id": "695ac4b79f5277eca554c958",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution",
@@ -8437,7 +8789,7 @@
             "differentSource": true
           },
           {
-            "id": "2f727a34adaaa7923f3e6ba9",
+            "id": "2f7091477177826779025c57",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -23852,7 +24204,7 @@
       ]
     },
     {
-      "importance": 69,
+      "importance": 66,
       "longTermImportance": 85,
       "horizonYears": 7,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -23877,8 +24229,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -23952,7 +24304,7 @@
       ]
     },
     {
-      "importance": 68,
+      "importance": 65,
       "longTermImportance": 62,
       "horizonYears": 5,
       "whyItMatters": "规则分析：物理任务的泛化、安全和可靠性需要在真实环境评估，演示不能直接代表部署能力。",
@@ -23977,8 +24329,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -24043,7 +24395,7 @@
       ]
     },
     {
-      "importance": 57,
+      "importance": 54,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：物理任务的泛化、安全和可靠性需要在真实环境评估，演示不能直接代表部署能力。",
@@ -24064,8 +24416,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -24130,7 +24482,7 @@
       ]
     },
     {
-      "importance": 49,
+      "importance": 46,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -24147,8 +24499,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [],
@@ -24174,7 +24526,7 @@
       ]
     },
     {
-      "importance": 61,
+      "importance": 58,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -24199,8 +24551,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -24265,7 +24617,7 @@
       ]
     },
     {
-      "importance": 57,
+      "importance": 54,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -24286,8 +24638,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -24352,7 +24704,7 @@
       ]
     },
     {
-      "importance": 57,
+      "importance": 54,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -24373,8 +24725,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -24439,7 +24791,7 @@
       ]
     },
     {
-      "importance": 53,
+      "importance": 50,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：物理任务的泛化、安全和可靠性需要在真实环境评估，演示不能直接代表部署能力。",
@@ -24460,8 +24812,8 @@
             "points": 4
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -24526,7 +24878,7 @@
       ]
     },
     {
-      "importance": 53,
+      "importance": 50,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -24547,8 +24899,8 @@
             "points": 4
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -24613,7 +24965,7 @@
       ]
     },
     {
-      "importance": 57,
+      "importance": 54,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -24634,8 +24986,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -24700,7 +25052,7 @@
       ]
     },
     {
-      "importance": 49,
+      "importance": 46,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -24717,8 +25069,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [],
@@ -28037,106 +28389,6 @@
       ]
     },
     {
-      "importance": 66,
-      "longTermImportance": 85,
-      "horizonYears": 7,
-      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
-      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "架构、开放生态或协议影响",
-            "points": 12
-          },
-          {
-            "reason": "直接公开的一手来源",
-            "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
-          }
-        ],
-        "themes": [
-          {
-            "id": "agent-execution",
-            "label": "可验证的智能体执行",
-            "evidence": "headline"
-          },
-          {
-            "id": "protocol-trust",
-            "label": "可信与互操作协议",
-            "evidence": "excerpt"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "official",
-          "publisher": "Amazon",
-          "score": 90,
-          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "1073d912d3fd370f53eb1099",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution",
-              "protocol-trust"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "10d3d4cdee21a99c36ac20c8",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution",
-              "protocol-trust"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "16c26b6c934511304aa3c6e7",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution",
-              "protocol-trust"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "2bc4f3e2f1a1136ed4ad4a32",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution",
-              "protocol-trust"
-            ],
-            "differentSource": true
-          }
-        ]
-      },
-      "category": "agents",
-      "id": "4bec82c29a7bd808b9d772c5",
-      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
-      "source": "AWS Machine Learning",
-      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
-      "publishedAt": "2026-12-17T18:31:34.000Z",
-      "summary": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
-      "tags": [
-        "智能体",
-        "官方来源"
-      ]
-    },
-    {
       "importance": 46,
       "longTermImportance": 40,
       "horizonYears": 1,
@@ -28448,7 +28700,7 @@
       ]
     },
     {
-      "importance": 54,
+      "importance": 51,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：物理任务的泛化、安全和可靠性需要在真实环境评估，演示不能直接代表部署能力。",
@@ -28467,10 +28719,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [
@@ -28535,7 +28783,7 @@
       ]
     },
     {
-      "importance": 46,
+      "importance": 43,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -28550,10 +28798,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -28579,7 +28823,7 @@
       ]
     },
     {
-      "importance": 46,
+      "importance": 43,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -28594,10 +28838,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -28623,7 +28863,7 @@
       ]
     },
     {
-      "importance": 46,
+      "importance": 43,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -28638,10 +28878,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -28667,7 +28903,7 @@
       ]
     },
     {
-      "importance": 46,
+      "importance": 43,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -28682,10 +28918,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -31795,7 +32027,7 @@
             "differentSource": true
           },
           {
-            "id": "4bec82c29a7bd808b9d772c5",
+            "id": "4f74d0be62886077cb1d8596",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -31803,7 +32035,7 @@
             "differentSource": true
           },
           {
-            "id": "4f74d0be62886077cb1d8596",
+            "id": "5bd1befd09e03063d77ca0e1",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -32420,14 +32652,6 @@
             "differentSource": true
           },
           {
-            "id": "4bec82c29a7bd808b9d772c5",
-            "relationship": "shared-topic",
-            "themes": [
-              "protocol-trust"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "4f74d0be62886077cb1d8596",
             "relationship": "shared-topic",
             "themes": [
@@ -32437,6 +32661,14 @@
           },
           {
             "id": "5bd1befd09e03063d77ca0e1",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "695ac4b79f5277eca554c958",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -32791,14 +33023,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "4bec82c29a7bd808b9d772c5",
-            "relationship": "shared-topic",
-            "themes": [
-              "protocol-trust"
-            ],
-            "differentSource": true
-          },
-          {
             "id": "4f74d0be62886077cb1d8596",
             "relationship": "shared-topic",
             "themes": [
@@ -32816,6 +33040,14 @@
           },
           {
             "id": "d32bb701a09401ca70fe7a92",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "ed36a6f663ddfbb00cf66c5e",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -32894,7 +33126,7 @@
             "differentSource": true
           },
           {
-            "id": "4bec82c29a7bd808b9d772c5",
+            "id": "84a60a67913e75e62ed09c69",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
@@ -32902,7 +33134,7 @@
             "differentSource": true
           },
           {
-            "id": "84a60a67913e75e62ed09c69",
+            "id": "985459ada77de81eb5b8d388",
             "relationship": "shared-topic",
             "themes": [
               "protocol-trust"
