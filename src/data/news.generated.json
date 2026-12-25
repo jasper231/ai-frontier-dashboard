@@ -1,9 +1,96 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-24T18:12:45.936Z",
+  "asOf": "2026-12-25T01:01:18.800Z",
   "timeZone": "UTC",
   "isDemo": false,
   "items": [
+    {
+      "importance": 53,
+      "longTermImportance": 54,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
+      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "独立新闻报道（仍需核对原文）",
+            "points": 4
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "agent-execution",
+            "label": "可验证的智能体执行",
+            "evidence": "headline"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "news",
+          "publisher": "TechCrunch",
+          "score": 83,
+          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "00131e8ef942a935239bc610",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "024ae98c7a511da4ed3ead2d",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0296e98b8c55f63fc01ffc77",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "05d43112a359f656bda6ca9d",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "agents",
+      "id": "125c1291bcb99fb7c0fe3b07",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "publishedAt": "2026-12-24T22:32:42.000Z",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "tags": [
+        "智能体",
+        "新闻来源"
+      ]
+    },
     {
       "importance": 53,
       "longTermImportance": 54,
@@ -3546,7 +3633,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -4023,7 +4110,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -5456,7 +5543,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -6325,7 +6412,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -6416,7 +6503,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -6889,7 +6976,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -6980,7 +7067,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -7071,7 +7158,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -7656,7 +7743,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -9638,7 +9725,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -10210,7 +10297,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -10756,7 +10843,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -10938,7 +11025,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -11120,7 +11207,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -11211,7 +11298,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -12405,7 +12492,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -12496,7 +12583,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -12678,7 +12765,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -13524,7 +13611,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -13888,7 +13975,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -14027,7 +14114,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -14493,7 +14580,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -14841,7 +14928,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -14928,7 +15015,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -15824,7 +15911,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -15911,7 +15998,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -16451,7 +16538,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -16625,7 +16712,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -16712,7 +16799,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -16973,7 +17060,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -17147,7 +17234,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -17234,7 +17321,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -17321,7 +17408,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -17582,7 +17669,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -18480,7 +18567,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -18654,7 +18741,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -18741,7 +18828,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -18828,7 +18915,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -18915,7 +19002,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "125c1291bcb99fb7c0fe3b07",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -23359,7 +23446,7 @@
       ]
     },
     {
-      "importance": 57,
+      "importance": 54,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -23380,8 +23467,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -23446,7 +23533,7 @@
       ]
     },
     {
-      "importance": 53,
+      "importance": 50,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -23467,8 +23554,8 @@
             "points": 4
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -23533,7 +23620,7 @@
       ]
     },
     {
-      "importance": 65,
+      "importance": 62,
       "longTermImportance": 77,
       "horizonYears": 7,
       "whyItMatters": "规则分析：协议变更可能影响兼容性、安全和迁移成本；公告本身不能证明已广泛采用。",
@@ -23558,8 +23645,8 @@
             "points": 4
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -23617,14 +23704,14 @@
       "source": "TechCrunch",
       "sourceUrl": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
       "publishedAt": "2026-12-23T19:27:01.000Z",
-      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
       "tags": [
         "AI 模型",
         "新闻来源"
       ]
     },
     {
-      "importance": 53,
+      "importance": 50,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -23645,8 +23732,8 @@
             "points": 4
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -27319,7 +27406,7 @@
       ]
     },
     {
-      "importance": 65,
+      "importance": 62,
       "longTermImportance": 62,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -27342,10 +27429,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [
@@ -27410,7 +27493,7 @@
       ]
     },
     {
-      "importance": 58,
+      "importance": 55,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：推理成本、延迟与质量之间的取舍可能决定应用能否规模化，需用真实负载验证。",
@@ -27433,10 +27516,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [
@@ -27501,7 +27580,7 @@
       ]
     },
     {
-      "importance": 50,
+      "importance": 47,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -27520,10 +27599,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -27549,7 +27624,7 @@
       ]
     },
     {
-      "importance": 46,
+      "importance": 43,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -27564,10 +27639,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -27593,7 +27664,7 @@
       ]
     },
     {
-      "importance": 46,
+      "importance": 43,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -27608,10 +27679,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -27637,7 +27704,7 @@
       ]
     },
     {
-      "importance": 46,
+      "importance": 43,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -27652,10 +27719,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -27681,7 +27744,7 @@
       ]
     },
     {
-      "importance": 63,
+      "importance": 60,
       "longTermImportance": 40,
       "horizonYears": 5,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -27700,10 +27763,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -27730,7 +27789,7 @@
       ]
     },
     {
-      "importance": 63,
+      "importance": 60,
       "longTermImportance": 40,
       "horizonYears": 5,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -27749,10 +27808,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -27779,7 +27834,7 @@
       ]
     },
     {
-      "importance": 63,
+      "importance": 60,
       "longTermImportance": 40,
       "horizonYears": 5,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -27798,10 +27853,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -27828,7 +27879,7 @@
       ]
     },
     {
-      "importance": 45,
+      "importance": 42,
       "longTermImportance": 25,
       "horizonYears": 5,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -27847,10 +27898,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           },
           {
             "reason": "普通补丁版本",
@@ -27881,7 +27928,7 @@
       ]
     },
     {
-      "importance": 63,
+      "importance": 60,
       "longTermImportance": 40,
       "horizonYears": 5,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -27900,10 +27947,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -27930,7 +27973,7 @@
       ]
     },
     {
-      "importance": 53,
+      "importance": 50,
       "longTermImportance": 39,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -27953,10 +27996,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           },
           {
             "reason": "普通补丁版本",
@@ -28026,7 +28065,7 @@
       ]
     },
     {
-      "importance": 63,
+      "importance": 60,
       "longTermImportance": 40,
       "horizonYears": 5,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -28045,10 +28084,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -28075,7 +28110,7 @@
       ]
     },
     {
-      "importance": 63,
+      "importance": 60,
       "longTermImportance": 40,
       "horizonYears": 5,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -28094,10 +28129,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -28124,7 +28155,7 @@
       ]
     },
     {
-      "importance": 65,
+      "importance": 62,
       "longTermImportance": 62,
       "horizonYears": 7,
       "whyItMatters": "规则分析：协议变更可能影响兼容性、安全和迁移成本；公告本身不能证明已广泛采用。",
@@ -28151,10 +28182,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           },
           {
             "reason": "普通补丁版本",
