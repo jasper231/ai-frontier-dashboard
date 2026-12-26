@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-25T18:13:56.507Z",
+  "asOf": "2026-12-26T00:49:51.515Z",
   "timeZone": "UTC",
   "isDemo": false,
   "items": [
@@ -22192,7 +22192,7 @@
       ]
     },
     {
-      "importance": 53,
+      "importance": 50,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -22213,8 +22213,8 @@
             "points": 4
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -24149,93 +24149,6 @@
       ]
     },
     {
-      "importance": 50,
-      "longTermImportance": 54,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
-      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "独立新闻报道（仍需核对原文）",
-            "points": 4
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
-          }
-        ],
-        "themes": [
-          {
-            "id": "agent-execution",
-            "label": "可验证的智能体执行",
-            "evidence": "excerpt"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "news",
-          "publisher": "TechCrunch",
-          "score": 83,
-          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "03026dedb6535e90a20f87ad",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "05d43112a359f656bda6ca9d",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "07658956d3a447949aaa42a8",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "0a4014963d4e66f8762afef9",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          }
-        ]
-      },
-      "category": "agents",
-      "id": "1847ea4fb5a34b43f86e4949",
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "publishedAt": "2026-12-22T15:45:15.000Z",
-      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "tags": [
-        "智能体",
-        "新闻来源"
-      ]
-    },
-    {
       "importance": 54,
       "longTermImportance": 54,
       "horizonYears": 5,
@@ -25590,7 +25503,7 @@
       ]
     },
     {
-      "importance": 54,
+      "importance": 51,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：推理成本、延迟与质量之间的取舍可能决定应用能否规模化，需用真实负载验证。",
@@ -25609,10 +25522,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [
@@ -29994,7 +29903,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "230f065a009f2d0666bcac3f",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -30193,7 +30102,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "230f065a009f2d0666bcac3f",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -30201,7 +30110,7 @@
             "differentSource": true
           },
           {
-            "id": "230f065a009f2d0666bcac3f",
+            "id": "23f1e0454cb741ece0d99c1e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -30424,7 +30333,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "23f1e0454cb741ece0d99c1e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -30627,7 +30536,7 @@
             "differentSource": true
           },
           {
-            "id": "1847ea4fb5a34b43f86e4949",
+            "id": "23f1e0454cb741ece0d99c1e",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
@@ -30635,7 +30544,7 @@
             "differentSource": true
           },
           {
-            "id": "23f1e0454cb741ece0d99c1e",
+            "id": "297804c941d40c1c012f72d7",
             "relationship": "shared-topic",
             "themes": [
               "agent-execution"
