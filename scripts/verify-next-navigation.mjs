@@ -11,7 +11,7 @@ try{
  const pages=await (await until('http://127.0.0.1:9222/json/list')).json();socket=new WebSocket(pages.find(p=>p.type==='page').webSocketDebuggerUrl);await new Promise((resolve,reject)=>{socket.onopen=resolve;socket.onerror=reject;});
  let id=0;const pending=new Map();socket.onmessage=event=>{const result=JSON.parse(event.data),entry=pending.get(result.id);if(entry){pending.delete(result.id);if(result.error)entry.reject(Error(JSON.stringify(result.error)));else entry.resolve(result.result);}};
  const command=(method,params={})=>new Promise((resolve,reject)=>{pending.set(++id,{resolve,reject});socket.send(JSON.stringify({id,method,params}));});
- await command('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});await command('Page.enable');
+ await command('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true,screenWidth:390,screenHeight:844});await command('Page.enable');
  // The approved publication remains deterministic in regression, regardless of test day.
  const archive=JSON.parse(fs.readFileSync('src/data/briefing.generated.json')),edition=archive.editions.slice().sort((a,b)=>b.date.localeCompare(a.date))[0],reference=Date.parse(edition.generatedAt)+60000;
  await command('Page.addScriptToEvaluateOnNewDocument',{source:`globalThis.Date=class extends Date{constructor(...args){super(...(args.length?args:[${reference}]));}static now(){return ${reference};}};`});
@@ -23,7 +23,15 @@ try{
  for(const language of ['zh','en'])for(const theme of ['light','dark']){
  document.querySelector('[data-language="'+language+'"]').click();await pause();document.querySelector('[data-theme="'+theme+'"]').click();await pause();assert(document.documentElement.lang===(language==='zh'?'zh-CN':'en')&&document.documentElement.dataset.theme===theme,'Next.js language/theme change');
  assert(document.querySelector('[data-briefing-edition]').textContent.endsWith('${edition.date}')&&!document.querySelector('[data-radar-updated],[data-briefing-pending]'),'Next.js current edition date separate from Radar update');
- scrollTo(0,document.querySelectorAll('.brief-story')[2].offsetTop);await pause();assert(document.querySelector('.brief-toolbar').dataset.readerHidden==='true','Next.js downward reading hides toolbar');scrollBy(0,-24);await pause();assert(document.querySelector('.brief-toolbar').dataset.readerHidden==='false','Next.js upward scroll reveals toolbar');
+ // Each language/theme pair starts at the top; the previous Radar view may leave the page scrolled.
+ scrollTo(0,0);await pause();assert(scrollY<=1,'Next.js start each reading check at the top');
+ assert(document.querySelector('.brief-toolbar').dataset.readerHidden==='false','Next.js toolbar visible at top');
+ const story=document.querySelectorAll('.brief-story')[2];assert(!!story,'Next.js third story exists');
+ const target=story.getBoundingClientRect().top+scrollY;assert(target>120,'Next.js downward target is below reader threshold');
+ scrollTo(0,target);await pause();assert(scrollY>120,'Next.js browser actually scrolled downward');
+ assert(document.querySelector('.brief-toolbar').dataset.readerHidden==='true','Next.js downward reading hides toolbar ('+language+'/'+theme+', y='+scrollY+', target='+target+', mobile='+matchMedia('(max-width: 767px)').matches+', menu='+!!document.querySelector('.preference-menu[open],.brief-archive[open]')+')');
+ const lower=scrollY;scrollBy(0,-24);await pause();assert(scrollY<lower,'Next.js browser actually scrolled upward');
+ assert(document.querySelector('.brief-toolbar').dataset.readerHidden==='false','Next.js upward scroll reveals toolbar');
  const menu=document.querySelector('[data-preference="language"]');menu.querySelector('summary').click();await pause();scrollBy(0,40);await pause();assert(document.querySelector('.brief-toolbar').dataset.readerHidden==='false','Next.js open menu locks toolbar');menu.querySelector('summary').click();
  document.querySelector('.view-filters [data-view="Long-term"]').click();await pause();assert(document.querySelector('.view-filters [aria-pressed=true]').dataset.view==='Long-term','Next.js switches to long-term');
  assert(!!document.querySelector('[data-radar-updated]')&&!document.querySelector('[data-briefing-edition],[data-briefing-pending]'),'Next.js Radar has its own refresh metadata');
