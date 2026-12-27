@@ -1,9 +1,132 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-27T12:58:49.229Z",
+  "asOf": "2026-12-27T19:22:43.128Z",
   "timeZone": "UTC",
   "isDemo": false,
   "items": [
+    {
+      "importance": 53,
+      "longTermImportance": 54,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：结算效率和覆盖范围可能变化，但合规、储备、兑付和对手方风险仍需评估。",
+      "longTermImpact": "规则情景（3–10 年）：可互操作的数字结算可能改变跨境资金与商业流程。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "独立新闻报道（仍需核对原文）",
+            "points": 4
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "digital-settlement",
+            "label": "数字结算基础设施",
+            "evidence": "excerpt"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "news",
+          "publisher": "TechCrunch",
+          "score": 83,
+          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "49448ac21646a914cb8c9d4a",
+            "relationship": "shared-topic",
+            "themes": [
+              "digital-settlement"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "b4fefe48f3ef42620e23716e",
+            "relationship": "shared-topic",
+            "themes": [
+              "digital-settlement"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "62bc3d8a33c84b0dd29e01ad",
+            "relationship": "shared-topic",
+            "themes": [
+              "digital-settlement"
+            ],
+            "differentSource": false
+          }
+        ]
+      },
+      "category": "ai",
+      "id": "c35754e170ee60530a801b09",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "tags": [
+        "AI 模型",
+        "新闻来源"
+      ]
+    },
+    {
+      "importance": 49,
+      "longTermImportance": 40,
+      "horizonYears": 1,
+      "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
+      "longTermImpact": "规则情景（3–10 年）：是否形成长期影响取决于可复现效果与持续采用。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [],
+        "sourceQuality": {
+          "kind": "official",
+          "publisher": "Google",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": []
+      },
+      "category": "ai",
+      "id": "626a9cf1fa76876d35b8ec4f",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "source": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "publishedAt": "2026-12-27T14:50:31.000Z",
+      "summary": "Dedicated cryptanalysis safeguards for Gemini",
+      "tags": [
+        "AI 模型",
+        "官方来源"
+      ]
+    },
     {
       "importance": 64,
       "longTermImportance": 70,
@@ -7309,6 +7432,14 @@
           },
           {
             "id": "b4fefe48f3ef42620e23716e",
+            "relationship": "shared-topic",
+            "themes": [
+              "digital-settlement"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "c35754e170ee60530a801b09",
             "relationship": "shared-topic",
             "themes": [
               "digital-settlement"
@@ -22421,6 +22552,14 @@
               "digital-settlement"
             ],
             "differentSource": true
+          },
+          {
+            "id": "c35754e170ee60530a801b09",
+            "relationship": "shared-topic",
+            "themes": [
+              "digital-settlement"
+            ],
+            "differentSource": false
           }
         ]
       },
@@ -51587,7 +51726,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-27T12:58:49.229Z"
+      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
     },
     {
       "id": "google-ai",
@@ -51597,7 +51736,7 @@
       "freshCount": 20,
       "retainedCount": 0,
       "publishedCount": 20,
-      "lastValidFetchAt": "2026-12-27T12:58:49.229Z"
+      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
     },
     {
       "id": "deepmind",
@@ -51605,9 +51744,9 @@
       "status": "fresh",
       "validFetchedCount": 100,
       "freshCount": 98,
-      "retainedCount": 0,
-      "publishedCount": 98,
-      "lastValidFetchAt": "2026-12-27T12:58:49.229Z"
+      "retainedCount": 1,
+      "publishedCount": 99,
+      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
     },
     {
       "id": "nvidia",
@@ -51617,7 +51756,7 @@
       "freshCount": 18,
       "retainedCount": 0,
       "publishedCount": 18,
-      "lastValidFetchAt": "2026-12-27T12:58:49.229Z"
+      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
     },
     {
       "id": "huggingface",
@@ -51627,7 +51766,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-27T12:58:49.229Z"
+      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
     },
     {
       "id": "arxiv-ai",
@@ -51657,7 +51796,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-27T12:58:49.229Z"
+      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
     },
     {
       "id": "coinbase",
@@ -51687,7 +51826,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-27T12:58:49.229Z"
+      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
     },
     {
       "id": "mit-robotics",
@@ -51697,7 +51836,7 @@
       "freshCount": 3,
       "retainedCount": 0,
       "publishedCount": 3,
-      "lastValidFetchAt": "2026-12-27T12:58:49.229Z"
+      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
     },
     {
       "id": "arxiv-ml",
@@ -51717,7 +51856,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-27T12:58:49.229Z"
+      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
     },
     {
       "id": "rocm",
@@ -51727,7 +51866,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-27T12:58:49.229Z"
+      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
     },
     {
       "id": "geth",
@@ -51737,7 +51876,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-27T12:58:49.229Z"
+      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
     },
     {
       "id": "aws-ml",
@@ -51747,7 +51886,7 @@
       "freshCount": 14,
       "retainedCount": 0,
       "publishedCount": 14,
-      "lastValidFetchAt": "2026-12-27T12:58:49.229Z"
+      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
     },
     {
       "id": "microsoft-blog",
@@ -51757,7 +51896,7 @@
       "freshCount": 3,
       "retainedCount": 0,
       "publishedCount": 3,
-      "lastValidFetchAt": "2026-12-27T12:58:49.229Z"
+      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
     },
     {
       "id": "the-verge",
@@ -51767,17 +51906,17 @@
       "freshCount": 1,
       "retainedCount": 0,
       "publishedCount": 1,
-      "lastValidFetchAt": "2026-12-27T12:58:49.229Z"
+      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
     },
     {
       "id": "techcrunch",
       "name": "TechCrunch",
       "status": "fresh",
-      "validFetchedCount": 4,
-      "freshCount": 4,
+      "validFetchedCount": 5,
+      "freshCount": 5,
       "retainedCount": 2,
-      "publishedCount": 6,
-      "lastValidFetchAt": "2026-12-27T12:58:49.229Z"
+      "publishedCount": 7,
+      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
     },
     {
       "id": "ars-technica",
@@ -51797,7 +51936,7 @@
       "freshCount": 2,
       "retainedCount": 1,
       "publishedCount": 3,
-      "lastValidFetchAt": "2026-12-27T12:58:49.229Z"
+      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
     },
     {
       "id": "nature",
