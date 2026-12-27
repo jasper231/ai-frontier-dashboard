@@ -92,3 +92,10 @@ test('shared reading toolbar keeps only views and preferences sticky, with safe-
  assert.match(css,/main \[id\] \{ scroll-margin-top: 8px/);
  assert.match(css,/\.brief-toolbar \{\s*position: sticky;\s*top: 0;/);
 });
+
+test('degraded source notice is shown on radar without changing daily briefing content',()=>{
+ const real={...local,isDemo:false,sourceHealth:[{id:'deepmind',name:'Google DeepMind',status:'failed',validFetchedCount:0,freshCount:0,retainedCount:1,publishedCount:1,lastValidFetchAt:local.asOf}]};
+ const radar=renderDashboard(createView(real,definitions,'Long-term',real.asOf));
+ assert.match(radar,/data-radar-source-health/);assert.match(radar,/Google DeepMind/);
+ assert.doesNotMatch(renderDashboard(createView(real,definitions,'Daily Briefing',real.asOf),{}),/data-radar-source-health/);
+});

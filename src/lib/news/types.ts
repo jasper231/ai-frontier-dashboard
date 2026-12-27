@@ -15,10 +15,11 @@ export interface NewsItem {
     sourceQuality: {kind:string;score:number;note:string;publisher?:string}; publishedAtBasis:'published'|'updated';
     relatedNews: {id:string;relationship:'shared-topic';themes:string[];differentSource:boolean}[] };
 }
-export interface NewsBatch { schemaVersion: 1; asOf: string; timeZone: 'UTC'; isDemo: boolean; items: NewsItem[] }
+export interface SourceHealth { id:string; name:string; status:string; validFetchedCount:number; freshCount:number; retainedCount:number; publishedCount:number; lastValidFetchAt:string|null }
+export interface NewsBatch { schemaVersion: 1; asOf: string; timeZone: 'UTC'; isDemo: boolean; items: NewsItem[]; sourceHealth?: SourceHealth[] }
 export interface CategoryDefinition { id: CategoryId; title: string; subtitle: string }
 export interface CategoryView extends CategoryDefinition { entries: NewsItem[] }
-export interface DashboardView { view: View; asOf: string; snapshotAt: string; isDemo: boolean; items: NewsItem[]; signals: NewsItem[]; categories: CategoryView[]; relatedItems: NewsItem[]; featuredCount: number }
+export interface DashboardView { view: View; asOf: string; snapshotAt: string; sourceHealth?: SourceHealth[]; isDemo: boolean; items: NewsItem[]; signals: NewsItem[]; categories: CategoryView[]; relatedItems: NewsItem[]; featuredCount: number }
 export interface NewsProvider { load(): Promise<NewsBatch> }
 /** Future RSS/API/scraping adapters parse external results into normalized records. */
 export interface RawStory { source: string; sourceUrl: string; title: string; publishedAt: string; content: string }

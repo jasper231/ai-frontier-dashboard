@@ -8,7 +8,8 @@ import {bootstrapScript} from '../src/lib/news/bootstrap.cjs';
 const local=JSON.parse(fs.readFileSync('src/data/news.local.json','utf8'));
 let generated;
 try { generated=JSON.parse(fs.readFileSync('src/data/news.generated.json','utf8')); } catch {}
-const selection=snapshots.chooseSnapshot(generated,local);
+let status;try{status=JSON.parse(fs.readFileSync('src/data/news-status.json','utf8'));}catch{}
+const selection=snapshots.chooseSnapshot(generated,local,status);
 const batch=quality.enhanceBatch(selection.batch,JSON.parse(fs.readFileSync('src/data/feed-sources.json','utf8')));
 console.log('Snapshot: '+selection.mode+(selection.reason?' ('+selection.reason+')':''));
 const definitions=JSON.parse(fs.readFileSync('src/data/categories.json','utf8'));

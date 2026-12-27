@@ -13,6 +13,8 @@ export const newsProvider: NewsProvider = { async load() {
   let generated: unknown;
   try { generated=JSON.parse(await fs.readFile(path.join(process.cwd(),'src/data/news.generated.json'),'utf8')); }
   catch { generated=undefined; }
-  return enhanceBatch(chooseSnapshot(generated,localSnapshot).batch,sources);
+  let status: unknown;
+  try { status=JSON.parse(await fs.readFile(path.join(process.cwd(),'src/data/news-status.json'),'utf8')); } catch {}
+  return enhanceBatch(chooseSnapshot(generated,localSnapshot,status).batch,sources);
 } };
 export const localNewsProvider = newsProvider;

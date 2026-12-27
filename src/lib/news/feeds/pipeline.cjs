@@ -33,7 +33,7 @@ async function prepareSnapshot(result,options){
 function publishResult(result,file){
  if(result.batch.isDemo)throw new Error('Refuse to publish synthetic fixture data as real news');
  if(result.batch.items.some(item=>item.intelligence?.origin==='mock'))throw new Error('Refuse to publish mock analysis as real news');
- if(!result.batch.items.length)return {written:false,reason:'No valid articles; existing generated snapshot preserved'};
+ if(!result.batch.items.length||result.report.freshArticleCount===0)return {written:false,reason:'No valid articles; existing generated snapshot preserved'};
  validateBatch(result.batch);atomicWrite(file,result.batch);return {written:true};
 }
 module.exports={collect,prepareSnapshot,atomicWrite,publishResult};

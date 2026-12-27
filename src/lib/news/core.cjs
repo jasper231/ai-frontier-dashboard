@@ -18,6 +18,17 @@
   }
   function validateBatch(batch){
     if(!batch||batch.schemaVersion!==1||!Array.isArray(batch.items)||!Number.isFinite(Date.parse(batch.asOf))||batch.timeZone!=='UTC'||typeof batch.isDemo!=='boolean')throw new Error('Invalid news batch');
+    if(batch.sourceHealth!==undefined){
+      if(!Array.isArray(batch.sourceHealth))throw new Error('Invalid source health');
+      const sourceIds=new Set();
+      for(const h of batch.sourceHealth){
+        if(!h||typeof h.id!=='string'||!h.id||sourceIds.has(h.id)||typeof h.name!=='string'||!h.name||
+          !['fresh','partial','empty','failed','recovered','observed','not-attempted','disabled'].includes(h.status)||
+          !['validFetchedCount','freshCount','retainedCount','publishedCount'].every(k=>Number.isSafeInteger(h[k])&&h[k]>=0)||
+          (h.lastValidFetchAt!==null&&(!Number.isFinite(Date.parse(h.lastValidFetchAt))||Date.parse(h.lastValidFetchAt)>Date.parse(batch.asOf))))throw new Error('Invalid source health entry');
+        sourceIds.add(h.id);
+      }
+    }
     const ids=new Set();
     for(const item of batch.items){
       for(const field of ['id','title','source','sourceUrl','publishedAt','summary','whyItMatters','longTermImpact'])if(typeof item[field]!=='string'||!item[field].trim())throw new Error('Missing '+field);
@@ -69,7 +80,7 @@
     validateBatch(batch);
     const items=selectItems(batch.items,view,referenceTime);
     const categories=definitions.map(c=>({...c,entries:items.filter(item=>item.category===c.id)}));
-    return {view,asOf:referenceTime,snapshotAt:batch.asOf,isDemo:batch.isDemo,items,relatedItems:batch.items,signals:topSignals(items,view),categories,featuredCount:categories.reduce((n,c)=>n+Math.min(2,c.entries.length),0)};
+    return {view,asOf:referenceTime,snapshotAt:batch.asOf,sourceHealth:batch.sourceHealth,isDemo:batch.isDemo,items,relatedItems:batch.items,signals:topSignals(items,view),categories,featuredCount:categories.reduce((n,c)=>n+Math.min(2,c.entries.length),0)};
   }
   function signalText(item){return {title:item.signalBrief?.title||item.title,happened:item.signalBrief?.happened||item.summary,matters:item.signalBrief?.matters||item.whyItMatters,impact:item.signalBrief?.impact||item.longTermImpact,domain:item.category==='chips'?'Chips':item.category==='ai'?'AI':item.category[0].toUpperCase()+item.category.slice(1)};}
   function formatDate(value){return new Date(value).toISOString().slice(0,10).replace(/-/g,'.');}

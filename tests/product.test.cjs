@@ -28,7 +28,7 @@ test('reviewed bilingual trend overlays explain facts without mutating raw news 
  assert.equal(JSON.stringify(batch),raw);assert.equal(JSON.stringify(archive),approved);
  const fallback=product.createModel({...batch,isDemo:true},definitions,'Long-term',now,archive);assert.equal(fallback.isDemo,true);assert.match(renderer.renderDashboard(fallback,{briefing:archive}),/尚无真实更新/);assert.match(renderer.renderDashboard(fallback,{briefing:archive}),/class="article-title-link"/);
  const englishOnly={...batch,items:[{...batch.items[0],titleZh:undefined}]};assert.deepEqual(product.trends(englishOnly,brief.empty(),now),[]);
- const localized={...batch.items[0],titleZh:'芯片的新变化',summaryZh:'已确认的中文事实',whyItMattersZh:'具体变化机制',longTermImpactZh:'如果成本下降，则可能出现新的部署方式',tagsZh:['本地计算'],horizonYears:5,longTermImportance:85};
+ const localized={...batch.items[0],publishedAt:'2026-10-10T00:00:00Z',titleZh:'芯片的新变化',summaryZh:'已确认的中文事实',whyItMattersZh:'具体变化机制',longTermImpactZh:'如果成本下降，则可能出现新的部署方式',tagsZh:['本地计算'],horizonYears:5,longTermImportance:85};
  assert.equal(product.trends({...batch,items:[localized]},brief.empty(),now).length,1);assert.equal(product.trends({...batch,items:[{...localized,summaryZh:'English only'}]},brief.empty(),now).length,0);
 });
 test('view/date deep links round-trip without requiring server routing',()=>{
@@ -48,7 +48,7 @@ test('mobile scroll threshold, reverse reveal, menu lock, focus, top reset and c
 });
 
 test('Radar refresh and published Briefing dates remain independent across Shanghai midnight',()=>{
- const fresh={...batch,isDemo:false,asOf:'2026-10-09T22:08:58Z'},asOf='2026-10-10T15:00:00Z';
+ const fresh={...batch,sourceHealth:undefined,isDemo:false,asOf:'2026-10-09T22:08:58Z'},asOf='2026-10-10T15:00:00Z';
  const render=(view,at=asOf,a=archive,date)=>renderer.renderDashboard(product.createModel(fresh,definitions,view,at,a),{briefing:a,editionDate:date});
  const briefingHtml=render('Daily Briefing'),radarHtml=render('Long-term');
  assert.match(briefingHtml,/本期简报：2026-10-09/);assert.match(briefingHtml,/今日简报尚未发布，当前显示上一期：2026-10-09/);

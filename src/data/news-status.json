@@ -1,6 +1,243 @@
 {
   "lastUpdated": "2026-12-27T12:32:53.654Z",
   "lastAttempt": "2026-12-27T12:32:53.654Z",
-  "lastRefreshStatus": "success",
-  "activeSnapshot": "generated"
+  "lastRefreshStatus": "partial-using-last-good",
+  "activeSnapshot": "generated",
+  "sourceHealth": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "status": "observed",
+      "validFetchedCount": 0,
+      "freshCount": 100,
+      "retainedCount": 0,
+      "publishedCount": 100,
+      "lastValidFetchAt": "2026-12-27T12:32:53.654Z"
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "status": "observed",
+      "validFetchedCount": 0,
+      "freshCount": 20,
+      "retainedCount": 0,
+      "publishedCount": 20,
+      "lastValidFetchAt": "2026-12-27T12:32:53.654Z"
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "status": "recovered",
+      "validFetchedCount": 0,
+      "freshCount": 0,
+      "retainedCount": 98,
+      "publishedCount": 98,
+      "lastValidFetchAt": "2026-12-27T03:56:51.770Z"
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA",
+      "status": "observed",
+      "validFetchedCount": 0,
+      "freshCount": 18,
+      "retainedCount": 0,
+      "publishedCount": 18,
+      "lastValidFetchAt": "2026-12-27T12:32:53.654Z"
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face",
+      "status": "observed",
+      "validFetchedCount": 0,
+      "freshCount": 100,
+      "retainedCount": 0,
+      "publishedCount": 100,
+      "lastValidFetchAt": "2026-12-27T12:32:53.654Z"
+    },
+    {
+      "id": "arxiv-ai",
+      "name": "arXiv cs.AI",
+      "status": "recovered",
+      "validFetchedCount": 0,
+      "freshCount": 0,
+      "retainedCount": 100,
+      "publishedCount": 100,
+      "lastValidFetchAt": "2026-12-26T00:49:51.515Z"
+    },
+    {
+      "id": "arxiv-robotics",
+      "name": "arXiv cs.RO",
+      "status": "recovered",
+      "validFetchedCount": 0,
+      "freshCount": 0,
+      "retainedCount": 95,
+      "publishedCount": 95,
+      "lastValidFetchAt": "2026-12-26T00:49:51.515Z"
+    },
+    {
+      "id": "ethereum",
+      "name": "Ethereum",
+      "status": "observed",
+      "validFetchedCount": 0,
+      "freshCount": 100,
+      "retainedCount": 0,
+      "publishedCount": 100,
+      "lastValidFetchAt": "2026-12-27T12:32:53.654Z"
+    },
+    {
+      "id": "coinbase",
+      "name": "Coinbase",
+      "status": "empty",
+      "validFetchedCount": 0,
+      "freshCount": 0,
+      "retainedCount": 0,
+      "publishedCount": 0,
+      "lastValidFetchAt": null
+    },
+    {
+      "id": "circle",
+      "name": "Circle",
+      "status": "empty",
+      "validFetchedCount": 0,
+      "freshCount": 0,
+      "retainedCount": 0,
+      "publishedCount": 0,
+      "lastValidFetchAt": null
+    },
+    {
+      "id": "microsoft-research",
+      "name": "Microsoft Research",
+      "status": "observed",
+      "validFetchedCount": 0,
+      "freshCount": 10,
+      "retainedCount": 0,
+      "publishedCount": 10,
+      "lastValidFetchAt": "2026-12-27T12:32:53.654Z"
+    },
+    {
+      "id": "mit-robotics",
+      "name": "MIT Robotics",
+      "status": "observed",
+      "validFetchedCount": 0,
+      "freshCount": 3,
+      "retainedCount": 0,
+      "publishedCount": 3,
+      "lastValidFetchAt": "2026-12-27T12:32:53.654Z"
+    },
+    {
+      "id": "arxiv-ml",
+      "name": "arXiv cs.LG",
+      "status": "recovered",
+      "validFetchedCount": 0,
+      "freshCount": 0,
+      "retainedCount": 99,
+      "publishedCount": 99,
+      "lastValidFetchAt": "2026-12-26T00:49:51.515Z"
+    },
+    {
+      "id": "mcp-sdk",
+      "name": "MCP TypeScript SDK",
+      "status": "observed",
+      "validFetchedCount": 0,
+      "freshCount": 10,
+      "retainedCount": 0,
+      "publishedCount": 10,
+      "lastValidFetchAt": "2026-12-27T12:32:53.654Z"
+    },
+    {
+      "id": "rocm",
+      "name": "AMD ROCm Systems",
+      "status": "observed",
+      "validFetchedCount": 0,
+      "freshCount": 10,
+      "retainedCount": 0,
+      "publishedCount": 10,
+      "lastValidFetchAt": "2026-12-27T12:32:53.654Z"
+    },
+    {
+      "id": "geth",
+      "name": "Ethereum Geth",
+      "status": "observed",
+      "validFetchedCount": 0,
+      "freshCount": 10,
+      "retainedCount": 0,
+      "publishedCount": 10,
+      "lastValidFetchAt": "2026-12-27T12:32:53.654Z"
+    },
+    {
+      "id": "aws-ml",
+      "name": "AWS Machine Learning",
+      "status": "observed",
+      "validFetchedCount": 0,
+      "freshCount": 14,
+      "retainedCount": 0,
+      "publishedCount": 14,
+      "lastValidFetchAt": "2026-12-27T12:32:53.654Z"
+    },
+    {
+      "id": "microsoft-blog",
+      "name": "Microsoft",
+      "status": "observed",
+      "validFetchedCount": 0,
+      "freshCount": 3,
+      "retainedCount": 0,
+      "publishedCount": 3,
+      "lastValidFetchAt": "2026-12-27T12:32:53.654Z"
+    },
+    {
+      "id": "the-verge",
+      "name": "The Verge",
+      "status": "observed",
+      "validFetchedCount": 0,
+      "freshCount": 1,
+      "retainedCount": 0,
+      "publishedCount": 1,
+      "lastValidFetchAt": "2026-12-27T12:32:53.654Z"
+    },
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch",
+      "status": "recovered",
+      "validFetchedCount": 0,
+      "freshCount": 4,
+      "retainedCount": 2,
+      "publishedCount": 6,
+      "lastValidFetchAt": "2026-12-27T12:32:53.654Z"
+    },
+    {
+      "id": "ars-technica",
+      "name": "Ars Technica",
+      "status": "empty",
+      "validFetchedCount": 0,
+      "freshCount": 0,
+      "retainedCount": 0,
+      "publishedCount": 0,
+      "lastValidFetchAt": null
+    },
+    {
+      "id": "wired",
+      "name": "Wired",
+      "status": "recovered",
+      "validFetchedCount": 0,
+      "freshCount": 2,
+      "retainedCount": 1,
+      "publishedCount": 3,
+      "lastValidFetchAt": "2026-12-27T12:32:53.654Z"
+    },
+    {
+      "id": "nature",
+      "name": "Nature",
+      "status": "empty",
+      "validFetchedCount": 0,
+      "freshCount": 0,
+      "retainedCount": 0,
+      "publishedCount": 0,
+      "lastValidFetchAt": null
+    }
+  ],
+  "historyRecovery": {
+    "restoredCount": 395,
+    "priorObservedSnapshotAt": "2026-12-26T00:49:51.515Z",
+    "at": "2026-12-27T12:50:59.337Z"
+  }
 }
