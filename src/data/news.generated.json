@@ -1,9 +1,431 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-28T10:45:27.415Z",
+  "asOf": "2026-12-28T21:54:42.319Z",
   "timeZone": "UTC",
   "isDemo": false,
   "items": [
+    {
+      "importance": 69,
+      "longTermImportance": 85,
+      "horizonYears": 7,
+      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
+      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "架构、开放生态或协议影响",
+            "points": 12
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "agent-execution",
+            "label": "可验证的智能体执行",
+            "evidence": "headline"
+          },
+          {
+            "id": "protocol-trust",
+            "label": "可信与互操作协议",
+            "evidence": "excerpt"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "official",
+          "publisher": "Amazon",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "1531f20042f3933ae132068b",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution",
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "745ac8c9668c9545ecf196bd",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution",
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "8fb07cb6e3d927989bfc0388",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution",
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "afbffdce77dc53f0c5618d90",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution",
+              "protocol-trust"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "agents",
+      "id": "9d21573280f4457b3c9aa10f",
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "source": "AWS Machine Learning",
+      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-28T18:05:17.000Z",
+      "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to",
+      "tags": [
+        "智能体",
+        "官方来源"
+      ]
+    },
+    {
+      "importance": 74,
+      "longTermImportance": 62,
+      "horizonYears": 7,
+      "whyItMatters": "规则分析：推理成本、延迟与质量之间的取舍可能决定应用能否规模化，需用真实负载验证。",
+      "longTermImpact": "规则情景（3–10 年）：低成本、可用的推理服务可能成为 AI 应用基础设施。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "具体发布或部署事件",
+            "points": 17
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "inference-economics",
+            "label": "推理成本与效率",
+            "evidence": "excerpt"
+          },
+          {
+            "id": "agent-execution",
+            "label": "可验证的智能体执行",
+            "evidence": "headline"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "official",
+          "publisher": "Amazon",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "1531f20042f3933ae132068b",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics",
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "2a2a7739e5b8bc18e23cc3b5",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics",
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "40deab56a2ccf20198fbb87f",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics",
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "bb98aa88a54ff807defd2ad0",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics",
+              "agent-execution"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "agents",
+      "id": "5a65675dce8cfc5e80bd32b3",
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "source": "AWS Machine Learning",
+      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "publishedAt": "2026-12-28T17:08:11.000Z",
+      "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your fi",
+      "tags": [
+        "智能体",
+        "官方来源"
+      ]
+    },
+    {
+      "importance": 49,
+      "longTermImportance": 40,
+      "horizonYears": 1,
+      "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
+      "longTermImpact": "规则情景（3–10 年）：是否形成长期影响取决于可复现效果与持续采用。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [],
+        "sourceQuality": {
+          "kind": "official",
+          "publisher": "Google",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": []
+      },
+      "category": "ai",
+      "id": "2962f1a0774c099d51eb5fc6",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+      "tags": [
+        "AI 模型",
+        "官方来源"
+      ]
+    },
+    {
+      "importance": 53,
+      "longTermImportance": 54,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：推理成本、延迟与质量之间的取舍可能决定应用能否规模化，需用真实负载验证。",
+      "longTermImpact": "规则情景（3–10 年）：低成本、可用的推理服务可能成为 AI 应用基础设施。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "独立新闻报道（仍需核对原文）",
+            "points": 4
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "inference-economics",
+            "label": "推理成本与效率",
+            "evidence": "excerpt"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "news",
+          "publisher": "Vox Media",
+          "score": 83,
+          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "0058352346aaa50a10a11b4c",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "04a5848ffc7ab4c09fe21a44",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "04ec725d2c2911a41608a6d9",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0c8abe980879a36f5ee94ea2",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "ai",
+      "id": "a87483e22b0e0a9fe9d9e591",
+      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "publishedAt": "2026-12-28T14:00:00.000Z",
+      "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with Alexa Plus. But […]",
+      "tags": [
+        "AI 模型",
+        "新闻来源"
+      ]
+    },
+    {
+      "importance": 65,
+      "longTermImportance": 77,
+      "horizonYears": 7,
+      "whyItMatters": "规则分析：协议变更可能影响兼容性、安全和迁移成本；公告本身不能证明已广泛采用。",
+      "longTermImpact": "规则情景（3–10 年）：可信、可互操作的协议可能塑造长期基础设施。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "架构、开放生态或协议影响",
+            "points": 12
+          },
+          {
+            "reason": "独立新闻报道（仍需核对原文）",
+            "points": 4
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "protocol-trust",
+            "label": "可信与互操作协议",
+            "evidence": "excerpt"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "news",
+          "publisher": "Vox Media",
+          "score": 83,
+          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "0058352346aaa50a10a11b4c",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0135d3d78eee08b32a27c837",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "10024cd7286500e2f37c817a",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "1280814d3d62a62a95f69f51",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "ai",
+      "id": "7998aa4757501d6d13b41d59",
+      "title": "The AI race to where?",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the d",
+      "tags": [
+        "AI 模型",
+        "新闻来源"
+      ]
+    },
     {
       "importance": 66,
       "longTermImportance": 40,
@@ -54,7 +476,7 @@
       ]
     },
     {
-      "importance": 53,
+      "importance": 50,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：结算效率和覆盖范围可能变化，但合规、储备、兑付和对手方风险仍需评估。",
@@ -75,8 +497,8 @@
             "points": 4
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -133,7 +555,7 @@
       ]
     },
     {
-      "importance": 49,
+      "importance": 46,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -150,8 +572,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [],
@@ -445,6 +867,15 @@
             "differentSource": true
           },
           {
+            "id": "9d21573280f4457b3c9aa10f",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution",
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "d9b555ac244e26634fd13d68",
             "relationship": "shared-topic",
             "themes": [
@@ -461,15 +892,6 @@
               "protocol-trust"
             ],
             "differentSource": true
-          },
-          {
-            "id": "1531f20042f3933ae132068b",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution",
-              "protocol-trust"
-            ],
-            "differentSource": false
           }
         ]
       },
@@ -1206,19 +1628,19 @@
             "differentSource": true
           },
           {
-            "id": "695ac4b79f5277eca554c958",
+            "id": "5a65675dce8cfc5e80bd32b3",
             "relationship": "shared-topic",
             "themes": [
-              "agent-execution",
-              "protocol-trust"
+              "inference-economics",
+              "agent-execution"
             ],
             "differentSource": true
           },
           {
-            "id": "8ae2ab7860864afe121c7957",
+            "id": "695ac4b79f5277eca554c958",
             "relationship": "shared-topic",
             "themes": [
-              "inference-economics",
+              "agent-execution",
               "protocol-trust"
             ],
             "differentSource": true
@@ -2038,6 +2460,15 @@
             "differentSource": true
           },
           {
+            "id": "9d21573280f4457b3c9aa10f",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution",
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "d9b555ac244e26634fd13d68",
             "relationship": "shared-topic",
             "themes": [
@@ -2054,15 +2485,6 @@
               "protocol-trust"
             ],
             "differentSource": true
-          },
-          {
-            "id": "1531f20042f3933ae132068b",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution",
-              "protocol-trust"
-            ],
-            "differentSource": false
           }
         ]
       },
@@ -2237,6 +2659,15 @@
             "differentSource": true
           },
           {
+            "id": "9d21573280f4457b3c9aa10f",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution",
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "d9b555ac244e26634fd13d68",
             "relationship": "shared-topic",
             "themes": [
@@ -2253,15 +2684,6 @@
               "protocol-trust"
             ],
             "differentSource": true
-          },
-          {
-            "id": "1531f20042f3933ae132068b",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution",
-              "protocol-trust"
-            ],
-            "differentSource": false
           }
         ]
       },
@@ -4973,6 +5395,15 @@
             "differentSource": true
           },
           {
+            "id": "9d21573280f4457b3c9aa10f",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution",
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "d9b555ac244e26634fd13d68",
             "relationship": "shared-topic",
             "themes": [
@@ -4989,15 +5420,6 @@
               "protocol-trust"
             ],
             "differentSource": true
-          },
-          {
-            "id": "1531f20042f3933ae132068b",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution",
-              "protocol-trust"
-            ],
-            "differentSource": false
           }
         ]
       },
@@ -10035,6 +10457,15 @@
             "differentSource": true
           },
           {
+            "id": "5a65675dce8cfc5e80bd32b3",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics",
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "fb83d38742d739825f1ecd2e",
             "relationship": "shared-topic",
             "themes": [
@@ -10045,15 +10476,6 @@
           },
           {
             "id": "1531f20042f3933ae132068b",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics",
-              "agent-execution"
-            ],
-            "differentSource": false
-          },
-          {
-            "id": "40deab56a2ccf20198fbb87f",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics",
@@ -12988,7 +13410,7 @@
             "differentSource": true
           },
           {
-            "id": "bb98aa88a54ff807defd2ad0",
+            "id": "5a65675dce8cfc5e80bd32b3",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics",
@@ -12997,7 +13419,7 @@
             "differentSource": true
           },
           {
-            "id": "eb32cfe74ca6c3709b8161d3",
+            "id": "bb98aa88a54ff807defd2ad0",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics",
@@ -17412,6 +17834,15 @@
             "differentSource": true
           },
           {
+            "id": "5a65675dce8cfc5e80bd32b3",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics",
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
             "id": "fb83d38742d739825f1ecd2e",
             "relationship": "shared-topic",
             "themes": [
@@ -17422,15 +17853,6 @@
           },
           {
             "id": "1531f20042f3933ae132068b",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics",
-              "agent-execution"
-            ],
-            "differentSource": false
-          },
-          {
-            "id": "40deab56a2ccf20198fbb87f",
             "relationship": "shared-topic",
             "themes": [
               "inference-economics",
@@ -24698,7 +25120,7 @@
       ]
     },
     {
-      "importance": 66,
+      "importance": 63,
       "longTermImportance": 85,
       "horizonYears": 7,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -24721,10 +25143,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [
@@ -24798,7 +25216,7 @@
       ]
     },
     {
-      "importance": 70,
+      "importance": 67,
       "longTermImportance": 77,
       "horizonYears": 7,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -24825,10 +25243,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [
@@ -24893,7 +25307,7 @@
       ]
     },
     {
-      "importance": 75,
+      "importance": 72,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：推理成本、延迟与质量之间的取舍可能决定应用能否规模化，需用真实负载验证。",
@@ -24920,10 +25334,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [
@@ -24988,7 +25398,7 @@
       ]
     },
     {
-      "importance": 77,
+      "importance": 74,
       "longTermImportance": 62,
       "horizonYears": 5,
       "whyItMatters": "规则分析：推理成本、延迟与质量之间的取舍可能决定应用能否规模化，需用真实负载验证。",
@@ -25011,10 +25421,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           },
           {
             "reason": "安全或关键漏洞变化",
@@ -25180,7 +25586,7 @@
       ]
     },
     {
-      "importance": 50,
+      "importance": 47,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -25199,10 +25605,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -25228,7 +25630,7 @@
       ]
     },
     {
-      "importance": 54,
+      "importance": 51,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -25247,10 +25649,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [
@@ -25315,7 +25713,7 @@
       ]
     },
     {
-      "importance": 46,
+      "importance": 43,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -25330,10 +25728,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -25359,7 +25753,7 @@
       ]
     },
     {
-      "importance": 63,
+      "importance": 60,
       "longTermImportance": 40,
       "horizonYears": 5,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -25378,10 +25772,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -25408,7 +25798,7 @@
       ]
     },
     {
-      "importance": 63,
+      "importance": 60,
       "longTermImportance": 40,
       "horizonYears": 5,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -25427,10 +25817,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -51759,7 +52145,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
+      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
     },
     {
       "id": "google-ai",
@@ -51767,19 +52153,19 @@
       "status": "fresh",
       "validFetchedCount": 20,
       "freshCount": 20,
-      "retainedCount": 0,
-      "publishedCount": 20,
-      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
+      "retainedCount": 1,
+      "publishedCount": 21,
+      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
     },
     {
       "id": "deepmind",
       "name": "Google DeepMind",
-      "status": "failed",
-      "validFetchedCount": 0,
-      "freshCount": 0,
-      "retainedCount": 99,
+      "status": "fresh",
+      "validFetchedCount": 100,
+      "freshCount": 98,
+      "retainedCount": 1,
       "publishedCount": 99,
-      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
+      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
     },
     {
       "id": "nvidia",
@@ -51789,7 +52175,7 @@
       "freshCount": 18,
       "retainedCount": 0,
       "publishedCount": 18,
-      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
+      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
     },
     {
       "id": "huggingface",
@@ -51799,7 +52185,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
+      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
     },
     {
       "id": "arxiv-ai",
@@ -51829,7 +52215,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
+      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
     },
     {
       "id": "coinbase",
@@ -51859,7 +52245,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
+      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
     },
     {
       "id": "mit-robotics",
@@ -51869,7 +52255,7 @@
       "freshCount": 3,
       "retainedCount": 0,
       "publishedCount": 3,
-      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
+      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
     },
     {
       "id": "arxiv-ml",
@@ -51889,7 +52275,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
+      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
     },
     {
       "id": "rocm",
@@ -51899,7 +52285,7 @@
       "freshCount": 10,
       "retainedCount": 1,
       "publishedCount": 11,
-      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
+      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
     },
     {
       "id": "geth",
@@ -51909,7 +52295,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
+      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
     },
     {
       "id": "aws-ml",
@@ -51917,9 +52303,9 @@
       "status": "fresh",
       "validFetchedCount": 14,
       "freshCount": 14,
-      "retainedCount": 0,
-      "publishedCount": 14,
-      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
+      "retainedCount": 2,
+      "publishedCount": 16,
+      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
     },
     {
       "id": "microsoft-blog",
@@ -51929,27 +52315,27 @@
       "freshCount": 3,
       "retainedCount": 0,
       "publishedCount": 3,
-      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
+      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
     },
     {
       "id": "the-verge",
       "name": "The Verge",
       "status": "fresh",
-      "validFetchedCount": 1,
-      "freshCount": 1,
-      "retainedCount": 0,
-      "publishedCount": 1,
-      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
+      "validFetchedCount": 2,
+      "freshCount": 2,
+      "retainedCount": 1,
+      "publishedCount": 3,
+      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
     },
     {
       "id": "techcrunch",
       "name": "TechCrunch",
       "status": "fresh",
-      "validFetchedCount": 3,
-      "freshCount": 3,
-      "retainedCount": 4,
+      "validFetchedCount": 1,
+      "freshCount": 1,
+      "retainedCount": 6,
       "publishedCount": 7,
-      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
+      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
     },
     {
       "id": "ars-technica",
@@ -51965,11 +52351,11 @@
       "id": "wired",
       "name": "Wired",
       "status": "fresh",
-      "validFetchedCount": 2,
-      "freshCount": 2,
-      "retainedCount": 1,
+      "validFetchedCount": 1,
+      "freshCount": 1,
+      "retainedCount": 2,
       "publishedCount": 3,
-      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
+      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
     },
     {
       "id": "nature",
