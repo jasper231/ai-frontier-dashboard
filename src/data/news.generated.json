@@ -1,9 +1,58 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-28T00:30:54.354Z",
+  "asOf": "2026-12-28T10:45:27.415Z",
   "timeZone": "UTC",
   "isDemo": false,
   "items": [
+    {
+      "importance": 66,
+      "longTermImportance": 40,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
+      "longTermImpact": "规则情景（3–10 年）：是否形成长期影响取决于可复现效果与持续采用。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "具体发布或部署事件",
+            "points": 17
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [],
+        "sourceQuality": {
+          "kind": "release",
+          "publisher": "AMD",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "updated",
+        "relatedNews": []
+      },
+      "category": "chips",
+      "id": "9c61f5ee86e5978cde30f476",
+      "title": "hip-version_10.4.63620",
+      "source": "AMD ROCm Systems",
+      "sourceUrl": "https://github.com/ROCm/rocm-systems/releases/tag/hip-version_10.4.63620",
+      "publishedAt": "2026-12-28T06:58:36.000Z",
+      "summary": "Tag for build hip-version_10.4.63620",
+      "tags": [
+        "算力基础设施",
+        "官方来源",
+        "来源更新时间"
+      ]
+    },
     {
       "importance": 53,
       "longTermImportance": 54,
@@ -25407,7 +25456,7 @@
       ]
     },
     {
-      "importance": 66,
+      "importance": 63,
       "longTermImportance": 77,
       "horizonYears": 7,
       "whyItMatters": "规则分析：协议变更可能影响兼容性、安全和迁移成本；公告本身不能证明已广泛采用。",
@@ -25430,10 +25479,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [
@@ -25498,7 +25543,7 @@
       ]
     },
     {
-      "importance": 46,
+      "importance": 43,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -25513,10 +25558,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -51718,7 +51759,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
+      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
     },
     {
       "id": "google-ai",
@@ -51728,15 +51769,15 @@
       "freshCount": 20,
       "retainedCount": 0,
       "publishedCount": 20,
-      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
+      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
     },
     {
       "id": "deepmind",
       "name": "Google DeepMind",
-      "status": "fresh",
-      "validFetchedCount": 100,
-      "freshCount": 98,
-      "retainedCount": 1,
+      "status": "failed",
+      "validFetchedCount": 0,
+      "freshCount": 0,
+      "retainedCount": 99,
       "publishedCount": 99,
       "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
     },
@@ -51748,7 +51789,7 @@
       "freshCount": 18,
       "retainedCount": 0,
       "publishedCount": 18,
-      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
+      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
     },
     {
       "id": "huggingface",
@@ -51758,7 +51799,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
+      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
     },
     {
       "id": "arxiv-ai",
@@ -51788,7 +51829,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
+      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
     },
     {
       "id": "coinbase",
@@ -51818,7 +51859,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
+      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
     },
     {
       "id": "mit-robotics",
@@ -51828,7 +51869,7 @@
       "freshCount": 3,
       "retainedCount": 0,
       "publishedCount": 3,
-      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
+      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
     },
     {
       "id": "arxiv-ml",
@@ -51848,7 +51889,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
+      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
     },
     {
       "id": "rocm",
@@ -51856,9 +51897,9 @@
       "status": "fresh",
       "validFetchedCount": 10,
       "freshCount": 10,
-      "retainedCount": 0,
-      "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
+      "retainedCount": 1,
+      "publishedCount": 11,
+      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
     },
     {
       "id": "geth",
@@ -51868,7 +51909,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
+      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
     },
     {
       "id": "aws-ml",
@@ -51878,7 +51919,7 @@
       "freshCount": 14,
       "retainedCount": 0,
       "publishedCount": 14,
-      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
+      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
     },
     {
       "id": "microsoft-blog",
@@ -51888,7 +51929,7 @@
       "freshCount": 3,
       "retainedCount": 0,
       "publishedCount": 3,
-      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
+      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
     },
     {
       "id": "the-verge",
@@ -51898,7 +51939,7 @@
       "freshCount": 1,
       "retainedCount": 0,
       "publishedCount": 1,
-      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
+      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
     },
     {
       "id": "techcrunch",
@@ -51908,7 +51949,7 @@
       "freshCount": 3,
       "retainedCount": 4,
       "publishedCount": 7,
-      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
+      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
     },
     {
       "id": "ars-technica",
@@ -51928,7 +51969,7 @@
       "freshCount": 2,
       "retainedCount": 1,
       "publishedCount": 3,
-      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
+      "lastValidFetchAt": "2026-12-28T10:45:27.415Z"
     },
     {
       "id": "nature",
