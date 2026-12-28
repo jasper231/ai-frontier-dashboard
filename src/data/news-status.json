@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-27T19:22:43.128Z",
-  "lastAttempt": "2026-12-27T19:22:43.128Z",
+  "lastUpdated": "2026-12-28T00:30:54.354Z",
+  "lastAttempt": "2026-12-28T00:30:54.354Z",
   "lastRefreshStatus": "partial-using-last-good",
   "activeSnapshot": "generated",
   "sourceHealth": [
@@ -12,7 +12,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
+      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
     },
     {
       "id": "google-ai",
@@ -22,7 +22,7 @@
       "freshCount": 20,
       "retainedCount": 0,
       "publishedCount": 20,
-      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
+      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
     },
     {
       "id": "deepmind",
@@ -32,7 +32,7 @@
       "freshCount": 98,
       "retainedCount": 1,
       "publishedCount": 99,
-      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
+      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
     },
     {
       "id": "nvidia",
@@ -42,7 +42,7 @@
       "freshCount": 18,
       "retainedCount": 0,
       "publishedCount": 18,
-      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
+      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
     },
     {
       "id": "huggingface",
@@ -52,7 +52,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
+      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
     },
     {
       "id": "arxiv-ai",
@@ -82,7 +82,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
+      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
     },
     {
       "id": "coinbase",
@@ -112,7 +112,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
+      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
     },
     {
       "id": "mit-robotics",
@@ -122,7 +122,7 @@
       "freshCount": 3,
       "retainedCount": 0,
       "publishedCount": 3,
-      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
+      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
     },
     {
       "id": "arxiv-ml",
@@ -142,7 +142,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
+      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
     },
     {
       "id": "rocm",
@@ -152,7 +152,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
+      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
     },
     {
       "id": "geth",
@@ -162,7 +162,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
+      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
     },
     {
       "id": "aws-ml",
@@ -172,7 +172,7 @@
       "freshCount": 14,
       "retainedCount": 0,
       "publishedCount": 14,
-      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
+      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
     },
     {
       "id": "microsoft-blog",
@@ -182,7 +182,7 @@
       "freshCount": 3,
       "retainedCount": 0,
       "publishedCount": 3,
-      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
+      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
     },
     {
       "id": "the-verge",
@@ -192,17 +192,17 @@
       "freshCount": 1,
       "retainedCount": 0,
       "publishedCount": 1,
-      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
+      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
     },
     {
       "id": "techcrunch",
       "name": "TechCrunch",
       "status": "fresh",
-      "validFetchedCount": 5,
-      "freshCount": 5,
-      "retainedCount": 2,
+      "validFetchedCount": 3,
+      "freshCount": 3,
+      "retainedCount": 4,
       "publishedCount": 7,
-      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
+      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
     },
     {
       "id": "ars-technica",
@@ -222,7 +222,7 @@
       "freshCount": 2,
       "retainedCount": 1,
       "publishedCount": 3,
-      "lastValidFetchAt": "2026-12-27T19:22:43.128Z"
+      "lastValidFetchAt": "2026-12-28T00:30:54.354Z"
     },
     {
       "id": "nature",
