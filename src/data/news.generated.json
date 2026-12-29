@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-28T21:54:42.319Z",
+  "asOf": "2026-12-29T05:40:35.977Z",
   "timeZone": "UTC",
   "isDemo": false,
   "items": [
@@ -25076,7 +25076,7 @@
       ]
     },
     {
-      "importance": 46,
+      "importance": 43,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -25091,10 +25091,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -52145,7 +52141,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
+      "lastValidFetchAt": "2026-12-29T05:40:35.977Z"
     },
     {
       "id": "google-ai",
@@ -52155,15 +52151,15 @@
       "freshCount": 20,
       "retainedCount": 1,
       "publishedCount": 21,
-      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
+      "lastValidFetchAt": "2026-12-29T05:40:35.977Z"
     },
     {
       "id": "deepmind",
       "name": "Google DeepMind",
-      "status": "fresh",
-      "validFetchedCount": 100,
-      "freshCount": 98,
-      "retainedCount": 1,
+      "status": "failed",
+      "validFetchedCount": 0,
+      "freshCount": 0,
+      "retainedCount": 99,
       "publishedCount": 99,
       "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
     },
@@ -52175,7 +52171,7 @@
       "freshCount": 18,
       "retainedCount": 0,
       "publishedCount": 18,
-      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
+      "lastValidFetchAt": "2026-12-29T05:40:35.977Z"
     },
     {
       "id": "huggingface",
@@ -52185,7 +52181,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
+      "lastValidFetchAt": "2026-12-29T05:40:35.977Z"
     },
     {
       "id": "arxiv-ai",
@@ -52215,7 +52211,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
+      "lastValidFetchAt": "2026-12-29T05:40:35.977Z"
     },
     {
       "id": "coinbase",
@@ -52245,7 +52241,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
+      "lastValidFetchAt": "2026-12-29T05:40:35.977Z"
     },
     {
       "id": "mit-robotics",
@@ -52255,7 +52251,7 @@
       "freshCount": 3,
       "retainedCount": 0,
       "publishedCount": 3,
-      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
+      "lastValidFetchAt": "2026-12-29T05:40:35.977Z"
     },
     {
       "id": "arxiv-ml",
@@ -52275,7 +52271,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
+      "lastValidFetchAt": "2026-12-29T05:40:35.977Z"
     },
     {
       "id": "rocm",
@@ -52285,7 +52281,7 @@
       "freshCount": 10,
       "retainedCount": 1,
       "publishedCount": 11,
-      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
+      "lastValidFetchAt": "2026-12-29T05:40:35.977Z"
     },
     {
       "id": "geth",
@@ -52295,7 +52291,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
+      "lastValidFetchAt": "2026-12-29T05:40:35.977Z"
     },
     {
       "id": "aws-ml",
@@ -52305,7 +52301,7 @@
       "freshCount": 14,
       "retainedCount": 2,
       "publishedCount": 16,
-      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
+      "lastValidFetchAt": "2026-12-29T05:40:35.977Z"
     },
     {
       "id": "microsoft-blog",
@@ -52315,7 +52311,7 @@
       "freshCount": 3,
       "retainedCount": 0,
       "publishedCount": 3,
-      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
+      "lastValidFetchAt": "2026-12-29T05:40:35.977Z"
     },
     {
       "id": "the-verge",
@@ -52325,7 +52321,7 @@
       "freshCount": 2,
       "retainedCount": 1,
       "publishedCount": 3,
-      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
+      "lastValidFetchAt": "2026-12-29T05:40:35.977Z"
     },
     {
       "id": "techcrunch",
@@ -52335,7 +52331,7 @@
       "freshCount": 1,
       "retainedCount": 6,
       "publishedCount": 7,
-      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
+      "lastValidFetchAt": "2026-12-29T05:40:35.977Z"
     },
     {
       "id": "ars-technica",
@@ -52355,7 +52351,7 @@
       "freshCount": 1,
       "retainedCount": 2,
       "publishedCount": 3,
-      "lastValidFetchAt": "2026-12-28T21:54:42.319Z"
+      "lastValidFetchAt": "2026-12-29T05:40:35.977Z"
     },
     {
       "id": "nature",
