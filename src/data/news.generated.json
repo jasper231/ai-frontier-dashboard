@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-29T21:41:22.411Z",
+  "asOf": "2026-12-30T04:40:54.378Z",
   "timeZone": "UTC",
   "isDemo": false,
   "items": [
@@ -85,7 +85,7 @@
       "source": "TechCrunch",
       "sourceUrl": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "publishedAt": "2026-12-29T20:15:00.000Z",
-      "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
       "tags": [
         "具身智能",
         "新闻来源"
@@ -23985,7 +23985,7 @@
       ]
     },
     {
-      "importance": 74,
+      "importance": 71,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：协议变更可能影响兼容性、安全和迁移成本；公告本身不能证明已广泛采用。",
@@ -24010,8 +24010,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -25636,7 +25636,7 @@
       ]
     },
     {
-      "importance": 66,
+      "importance": 63,
       "longTermImportance": 85,
       "horizonYears": 7,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -25659,10 +25659,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [
@@ -25736,7 +25732,7 @@
       ]
     },
     {
-      "importance": 65,
+      "importance": 62,
       "longTermImportance": 62,
       "horizonYears": 5,
       "whyItMatters": "规则分析：物理任务的泛化、安全和可靠性需要在真实环境评估，演示不能直接代表部署能力。",
@@ -25759,10 +25755,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [
@@ -25827,7 +25819,7 @@
       ]
     },
     {
-      "importance": 54,
+      "importance": 51,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -25846,10 +25838,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [
@@ -25914,7 +25902,7 @@
       ]
     },
     {
-      "importance": 54,
+      "importance": 51,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：物理任务的泛化、安全和可靠性需要在真实环境评估，演示不能直接代表部署能力。",
@@ -25933,10 +25921,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [
@@ -26001,7 +25985,7 @@
       ]
     },
     {
-      "importance": 46,
+      "importance": 43,
       "longTermImportance": 40,
       "horizonYears": 1,
       "whyItMatters": "规则分析：评估具体变化及其可验证证据，避免把宣传或单次结果等同于可部署能力。",
@@ -26016,10 +26000,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [],
@@ -26045,7 +26025,7 @@
       ]
     },
     {
-      "importance": 58,
+      "importance": 55,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -26068,10 +26048,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [
@@ -26136,7 +26112,7 @@
       ]
     },
     {
-      "importance": 54,
+      "importance": 51,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -26155,10 +26131,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [
@@ -54220,7 +54192,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-29T21:41:22.411Z"
+      "lastValidFetchAt": "2026-12-30T04:40:54.378Z"
     },
     {
       "id": "google-ai",
@@ -54230,15 +54202,15 @@
       "freshCount": 20,
       "retainedCount": 3,
       "publishedCount": 23,
-      "lastValidFetchAt": "2026-12-29T21:41:22.411Z"
+      "lastValidFetchAt": "2026-12-30T04:40:54.378Z"
     },
     {
       "id": "deepmind",
       "name": "Google DeepMind",
-      "status": "fresh",
-      "validFetchedCount": 100,
-      "freshCount": 98,
-      "retainedCount": 1,
+      "status": "failed",
+      "validFetchedCount": 0,
+      "freshCount": 0,
+      "retainedCount": 99,
       "publishedCount": 99,
       "lastValidFetchAt": "2026-12-29T21:41:22.411Z"
     },
@@ -54250,7 +54222,7 @@
       "freshCount": 18,
       "retainedCount": 0,
       "publishedCount": 18,
-      "lastValidFetchAt": "2026-12-29T21:41:22.411Z"
+      "lastValidFetchAt": "2026-12-30T04:40:54.378Z"
     },
     {
       "id": "huggingface",
@@ -54260,7 +54232,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-29T21:41:22.411Z"
+      "lastValidFetchAt": "2026-12-30T04:40:54.378Z"
     },
     {
       "id": "arxiv-ai",
@@ -54270,7 +54242,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-29T21:41:22.411Z"
+      "lastValidFetchAt": "2026-12-30T04:40:54.378Z"
     },
     {
       "id": "arxiv-robotics",
@@ -54280,7 +54252,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-29T21:41:22.411Z"
+      "lastValidFetchAt": "2026-12-30T04:40:54.378Z"
     },
     {
       "id": "ethereum",
@@ -54290,7 +54262,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-29T21:41:22.411Z"
+      "lastValidFetchAt": "2026-12-30T04:40:54.378Z"
     },
     {
       "id": "coinbase",
@@ -54320,7 +54292,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-29T21:41:22.411Z"
+      "lastValidFetchAt": "2026-12-30T04:40:54.378Z"
     },
     {
       "id": "mit-robotics",
@@ -54330,7 +54302,7 @@
       "freshCount": 3,
       "retainedCount": 0,
       "publishedCount": 3,
-      "lastValidFetchAt": "2026-12-29T21:41:22.411Z"
+      "lastValidFetchAt": "2026-12-30T04:40:54.378Z"
     },
     {
       "id": "arxiv-ml",
@@ -54340,7 +54312,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-29T21:41:22.411Z"
+      "lastValidFetchAt": "2026-12-30T04:40:54.378Z"
     },
     {
       "id": "mcp-sdk",
@@ -54350,7 +54322,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-29T21:41:22.411Z"
+      "lastValidFetchAt": "2026-12-30T04:40:54.378Z"
     },
     {
       "id": "rocm",
@@ -54360,7 +54332,7 @@
       "freshCount": 10,
       "retainedCount": 2,
       "publishedCount": 12,
-      "lastValidFetchAt": "2026-12-29T21:41:22.411Z"
+      "lastValidFetchAt": "2026-12-30T04:40:54.378Z"
     },
     {
       "id": "geth",
@@ -54370,7 +54342,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-29T21:41:22.411Z"
+      "lastValidFetchAt": "2026-12-30T04:40:54.378Z"
     },
     {
       "id": "aws-ml",
@@ -54380,7 +54352,7 @@
       "freshCount": 15,
       "retainedCount": 3,
       "publishedCount": 18,
-      "lastValidFetchAt": "2026-12-29T21:41:22.411Z"
+      "lastValidFetchAt": "2026-12-30T04:40:54.378Z"
     },
     {
       "id": "microsoft-blog",
@@ -54390,7 +54362,7 @@
       "freshCount": 3,
       "retainedCount": 0,
       "publishedCount": 3,
-      "lastValidFetchAt": "2026-12-29T21:41:22.411Z"
+      "lastValidFetchAt": "2026-12-30T04:40:54.378Z"
     },
     {
       "id": "the-verge",
@@ -54410,7 +54382,7 @@
       "freshCount": 2,
       "retainedCount": 7,
       "publishedCount": 9,
-      "lastValidFetchAt": "2026-12-29T21:41:22.411Z"
+      "lastValidFetchAt": "2026-12-30T04:40:54.378Z"
     },
     {
       "id": "ars-technica",
@@ -54430,7 +54402,7 @@
       "freshCount": 1,
       "retainedCount": 3,
       "publishedCount": 4,
-      "lastValidFetchAt": "2026-12-29T21:41:22.411Z"
+      "lastValidFetchAt": "2026-12-30T04:40:54.378Z"
     },
     {
       "id": "nature",
@@ -54440,7 +54412,7 @@
       "freshCount": 4,
       "retainedCount": 0,
       "publishedCount": 4,
-      "lastValidFetchAt": "2026-12-29T21:41:22.411Z"
+      "lastValidFetchAt": "2026-12-30T04:40:54.378Z"
     }
   ]
 }
