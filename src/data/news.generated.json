@@ -1,9 +1,100 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-30T21:00:14.930Z",
+  "asOf": "2026-12-31T04:46:15.715Z",
   "timeZone": "UTC",
   "isDemo": false,
   "items": [
+    {
+      "importance": 74,
+      "longTermImportance": 54,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：推理成本、延迟与质量之间的取舍可能决定应用能否规模化，需用真实负载验证。",
+      "longTermImpact": "规则情景（3–10 年）：低成本、可用的推理服务可能成为 AI 应用基础设施。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "具体发布或部署事件",
+            "points": 17
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "inference-economics",
+            "label": "推理成本与效率",
+            "evidence": "headline"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "official",
+          "publisher": "Amazon",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "02b8d183d4597a029d7135e5",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0ae883c3110569fea81812e9",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0d33f42890218319ed2e61be",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "109042e049606dae7ffdf3f8",
+            "relationship": "shared-topic",
+            "themes": [
+              "inference-economics"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "ai",
+      "id": "7383b16ce4cbe0b32e7ad2a5",
+      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "source": "AWS Machine Learning",
+      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "publishedAt": "2026-12-30T23:30:18.000Z",
+      "summary": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.",
+      "tags": [
+        "AI 模型",
+        "官方来源"
+      ]
+    },
     {
       "importance": 69,
       "longTermImportance": 77,
@@ -25535,7 +25626,7 @@
       ]
     },
     {
-      "importance": 54,
+      "importance": 51,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -25554,10 +25645,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [
@@ -25622,7 +25709,7 @@
       ]
     },
     {
-      "importance": 54,
+      "importance": 51,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -25641,10 +25728,6 @@
           {
             "reason": "直接公开的一手来源",
             "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
           }
         ],
         "themes": [
@@ -54757,7 +54840,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-30T21:00:14.930Z"
+      "lastValidFetchAt": "2026-12-31T04:46:15.715Z"
     },
     {
       "id": "google-ai",
@@ -54767,7 +54850,7 @@
       "freshCount": 20,
       "retainedCount": 3,
       "publishedCount": 23,
-      "lastValidFetchAt": "2026-12-30T21:00:14.930Z"
+      "lastValidFetchAt": "2026-12-31T04:46:15.715Z"
     },
     {
       "id": "deepmind",
@@ -54787,7 +54870,7 @@
       "freshCount": 18,
       "retainedCount": 0,
       "publishedCount": 18,
-      "lastValidFetchAt": "2026-12-30T21:00:14.930Z"
+      "lastValidFetchAt": "2026-12-31T04:46:15.715Z"
     },
     {
       "id": "huggingface",
@@ -54797,7 +54880,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-30T21:00:14.930Z"
+      "lastValidFetchAt": "2026-12-31T04:46:15.715Z"
     },
     {
       "id": "arxiv-ai",
@@ -54807,7 +54890,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-30T21:00:14.930Z"
+      "lastValidFetchAt": "2026-12-31T04:46:15.715Z"
     },
     {
       "id": "arxiv-robotics",
@@ -54817,7 +54900,7 @@
       "freshCount": 98,
       "retainedCount": 2,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-30T21:00:14.930Z"
+      "lastValidFetchAt": "2026-12-31T04:46:15.715Z"
     },
     {
       "id": "ethereum",
@@ -54827,7 +54910,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-30T21:00:14.930Z"
+      "lastValidFetchAt": "2026-12-31T04:46:15.715Z"
     },
     {
       "id": "coinbase",
@@ -54857,7 +54940,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-30T21:00:14.930Z"
+      "lastValidFetchAt": "2026-12-31T04:46:15.715Z"
     },
     {
       "id": "mit-robotics",
@@ -54867,7 +54950,7 @@
       "freshCount": 3,
       "retainedCount": 0,
       "publishedCount": 3,
-      "lastValidFetchAt": "2026-12-30T21:00:14.930Z"
+      "lastValidFetchAt": "2026-12-31T04:46:15.715Z"
     },
     {
       "id": "arxiv-ml",
@@ -54877,7 +54960,7 @@
       "freshCount": 95,
       "retainedCount": 5,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-30T21:00:14.930Z"
+      "lastValidFetchAt": "2026-12-31T04:46:15.715Z"
     },
     {
       "id": "mcp-sdk",
@@ -54887,7 +54970,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-30T21:00:14.930Z"
+      "lastValidFetchAt": "2026-12-31T04:46:15.715Z"
     },
     {
       "id": "rocm",
@@ -54897,7 +54980,7 @@
       "freshCount": 10,
       "retainedCount": 2,
       "publishedCount": 12,
-      "lastValidFetchAt": "2026-12-30T21:00:14.930Z"
+      "lastValidFetchAt": "2026-12-31T04:46:15.715Z"
     },
     {
       "id": "geth",
@@ -54907,7 +54990,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-30T21:00:14.930Z"
+      "lastValidFetchAt": "2026-12-31T04:46:15.715Z"
     },
     {
       "id": "aws-ml",
@@ -54915,9 +54998,9 @@
       "status": "fresh",
       "validFetchedCount": 15,
       "freshCount": 15,
-      "retainedCount": 5,
-      "publishedCount": 20,
-      "lastValidFetchAt": "2026-12-30T21:00:14.930Z"
+      "retainedCount": 6,
+      "publishedCount": 21,
+      "lastValidFetchAt": "2026-12-31T04:46:15.715Z"
     },
     {
       "id": "microsoft-blog",
@@ -54927,7 +55010,7 @@
       "freshCount": 3,
       "retainedCount": 0,
       "publishedCount": 3,
-      "lastValidFetchAt": "2026-12-30T21:00:14.930Z"
+      "lastValidFetchAt": "2026-12-31T04:46:15.715Z"
     },
     {
       "id": "the-verge",
@@ -54937,7 +55020,7 @@
       "freshCount": 1,
       "retainedCount": 3,
       "publishedCount": 4,
-      "lastValidFetchAt": "2026-12-30T21:00:14.930Z"
+      "lastValidFetchAt": "2026-12-31T04:46:15.715Z"
     },
     {
       "id": "techcrunch",
@@ -54947,7 +55030,7 @@
       "freshCount": 2,
       "retainedCount": 7,
       "publishedCount": 9,
-      "lastValidFetchAt": "2026-12-30T21:00:14.930Z"
+      "lastValidFetchAt": "2026-12-31T04:46:15.715Z"
     },
     {
       "id": "ars-technica",
@@ -54967,7 +55050,7 @@
       "freshCount": 3,
       "retainedCount": 3,
       "publishedCount": 6,
-      "lastValidFetchAt": "2026-12-30T21:00:14.930Z"
+      "lastValidFetchAt": "2026-12-31T04:46:15.715Z"
     },
     {
       "id": "nature",
@@ -54977,7 +55060,7 @@
       "freshCount": 4,
       "retainedCount": 0,
       "publishedCount": 4,
-      "lastValidFetchAt": "2026-12-30T21:00:14.930Z"
+      "lastValidFetchAt": "2026-12-31T04:46:15.715Z"
     }
   ]
 }
