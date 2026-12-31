@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-31T13:48:21.043Z",
+  "asOf": "2026-12-31T21:09:56.456Z",
   "timeZone": "UTC",
   "isDemo": false,
   "items": [
@@ -22926,6 +22926,93 @@
       ]
     },
     {
+      "importance": 57,
+      "longTermImportance": 54,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：协议变更可能影响兼容性、安全和迁移成本；公告本身不能证明已广泛采用。",
+      "longTermImpact": "规则情景（3–10 年）：可信、可互操作的协议可能塑造长期基础设施。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "protocol-trust",
+            "label": "可信与互操作协议",
+            "evidence": "excerpt"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "official",
+          "publisher": "Ethereum",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "013fad2a49160991862d5f3e",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "017379c83b548011f21302c8",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "01d9e8b3f835256ed60b68db",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "070c846f737e454c5f3a5504",
+            "relationship": "shared-topic",
+            "themes": [
+              "protocol-trust"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "crypto",
+      "id": "d29db14d2ce67e9976fea003",
+      "title": "0x00 Validators Are Going Away, Starting with Heze",
+      "source": "Ethereum",
+      "sourceUrl": "https://blog.ethereum.org/en/2026/12/31/disallow-new-0x00-validators",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "summary": "Ethereum is retiring 0x00 (BLS) withdrawal credentials. Starting with the Heze network upgrade on the consensus layer, expected in 2027, Ethereum will no longer create validators with 0x00 credentials. A deposit that tries to create one will be skipped, and the deposited ETH will not be recoverable. Existing 0x00 valid",
+      "tags": [
+        "稳定币与可信基础设施",
+        "官方来源"
+      ]
+    },
+    {
       "importance": 74,
       "longTermImportance": 54,
       "horizonYears": 5,
@@ -23017,7 +23104,7 @@
       ]
     },
     {
-      "importance": 69,
+      "importance": 66,
       "longTermImportance": 77,
       "horizonYears": 7,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -23042,8 +23129,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -23108,7 +23195,7 @@
       ]
     },
     {
-      "importance": 57,
+      "importance": 54,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
@@ -23129,8 +23216,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -23195,7 +23282,7 @@
       ]
     },
     {
-      "importance": 57,
+      "importance": 54,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：结算效率和覆盖范围可能变化，但合规、储备、兑付和对手方风险仍需评估。",
@@ -23220,8 +23307,8 @@
             "points": 4
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -23851,6 +23938,93 @@
       "tags": [
         "AI 模型",
         "预印本"
+      ]
+    },
+    {
+      "importance": 54,
+      "longTermImportance": 54,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
+      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一周的来源时间",
+            "points": 3
+          }
+        ],
+        "themes": [
+          {
+            "id": "agent-execution",
+            "label": "可验证的智能体执行",
+            "evidence": "headline"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "official",
+          "publisher": "Hugging Face",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "018d3f5fab621322baf3bde9",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "05d43112a359f656bda6ca9d",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0639784975738a671c1c8175",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "06bab005e5a0363518107c9f",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "agents",
+      "id": "bd9980bea6647d2dc4f8e89d",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/agentic-resource-discovery",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "summary": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "tags": [
+        "智能体",
+        "官方来源"
       ]
     },
     {
@@ -45897,16 +46071,7 @@
           "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
         },
         "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "966123ef613d7e9a038f2daf",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": false
-          }
-        ]
+        "relatedNews": []
       },
       "category": "ai",
       "id": "f1c76f23a788b6884a2877cd",
@@ -46039,65 +46204,6 @@
       "sourceUrl": "https://deepmind.google/blog/from-atari-to-eve-online-building-on-15-years-of-ai-research-in-games/",
       "publishedAt": "2026-08-21T11:59:48.000Z",
       "summary": "Google DeepMind partners with game studios to prototype breakthrough AI gameplay.",
-      "tags": [
-        "AI 模型",
-        "官方来源"
-      ]
-    },
-    {
-      "importance": 51,
-      "longTermImportance": 54,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：推理成本、延迟与质量之间的取舍可能决定应用能否规模化，需用真实负载验证。",
-      "longTermImpact": "规则情景（3–10 年）：低成本、可用的推理服务可能成为 AI 应用基础设施。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "直接公开的一手来源",
-            "points": 8
-          }
-        ],
-        "themes": [
-          {
-            "id": "inference-economics",
-            "label": "推理成本与效率",
-            "evidence": "headline"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "official",
-          "publisher": "Hugging Face",
-          "score": 90,
-          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "f1c76f23a788b6884a2877cd",
-            "relationship": "shared-topic",
-            "themes": [
-              "inference-economics"
-            ],
-            "differentSource": false
-          }
-        ]
-      },
-      "category": "ai",
-      "id": "966123ef613d7e9a038f2daf",
-      "title": "How Hugging Face Inference Endpoints, Jobs, and Buckets Power Search on Papers with Code",
-      "source": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog/pwc-search",
-      "publishedAt": "2026-08-21T00:00:00.000Z",
-      "summary": "How Hugging Face Inference Endpoints, Jobs, and Buckets Power Search on Papers with Code",
       "tags": [
         "AI 模型",
         "官方来源"
@@ -54358,14 +54464,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "175320c7cab9d4aae57a242d",
-            "relationship": "shared-topic",
-            "themes": [
-              "protocol-trust"
-            ],
-            "differentSource": false
-          },
-          {
             "id": "a75f5cf3f337861e5bc16fb7",
             "relationship": "shared-topic",
             "themes": [
@@ -54440,14 +54538,6 @@
         },
         "publishedAtBasis": "published",
         "relatedNews": [
-          {
-            "id": "175320c7cab9d4aae57a242d",
-            "relationship": "shared-topic",
-            "themes": [
-              "protocol-trust"
-            ],
-            "differentSource": false
-          },
           {
             "id": "3f9de0d72d790c8428a6488e",
             "relationship": "shared-topic",
@@ -54524,14 +54614,6 @@
         "publishedAtBasis": "published",
         "relatedNews": [
           {
-            "id": "175320c7cab9d4aae57a242d",
-            "relationship": "shared-topic",
-            "themes": [
-              "protocol-trust"
-            ],
-            "differentSource": false
-          },
-          {
             "id": "3f9de0d72d790c8428a6488e",
             "relationship": "shared-topic",
             "themes": [
@@ -54560,81 +54642,6 @@
         "稳定币与可信基础设施",
         "官方来源"
       ]
-    },
-    {
-      "importance": 51,
-      "longTermImportance": 54,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：协议变更可能影响兼容性、安全和迁移成本；公告本身不能证明已广泛采用。",
-      "longTermImpact": "规则情景（3–10 年）：可信、可互操作的协议可能塑造长期基础设施。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "直接公开的一手来源",
-            "points": 8
-          }
-        ],
-        "themes": [
-          {
-            "id": "protocol-trust",
-            "label": "可信与互操作协议",
-            "evidence": "headline"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "official",
-          "publisher": "Ethereum",
-          "score": 90,
-          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "3f9de0d72d790c8428a6488e",
-            "relationship": "shared-topic",
-            "themes": [
-              "protocol-trust"
-            ],
-            "differentSource": false
-          },
-          {
-            "id": "c50f0751e942b809f8bf0841",
-            "relationship": "shared-topic",
-            "themes": [
-              "protocol-trust"
-            ],
-            "differentSource": false
-          },
-          {
-            "id": "f3394837d3d9539c9a72a7c4",
-            "relationship": "shared-topic",
-            "themes": [
-              "protocol-trust"
-            ],
-            "differentSource": false
-          }
-        ]
-      },
-      "category": "crypto",
-      "id": "175320c7cab9d4aae57a242d",
-      "title": "Ethereum Foundation's Management and Board Structure",
-      "source": "Ethereum",
-      "sourceUrl": "https://blog.ethereum.org/en/2025/04/28/ef-mgmt-board",
-      "publishedAt": "2025-04-28T00:00:00.000Z",
-      "summary": "The recent appointments of the two Co-Executive Directors and President are part of a broader effort to strengthen the Ethereum Foundation, and this structure is designed to ensure our vision, strategic and balanced execution, technical direction, and ecosystem development. This blog is intended to clarify the structur",
-      "tags": [
-        "稳定币与可信基础设施",
-        "官方来源"
-      ]
     }
   ],
   "sourceHealth": [
@@ -54646,7 +54653,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-31T13:48:21.043Z"
+      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
     },
     {
       "id": "google-ai",
@@ -54656,17 +54663,17 @@
       "freshCount": 20,
       "retainedCount": 3,
       "publishedCount": 23,
-      "lastValidFetchAt": "2026-12-31T13:48:21.043Z"
+      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
     },
     {
       "id": "deepmind",
       "name": "Google DeepMind",
-      "status": "failed",
-      "validFetchedCount": 0,
-      "freshCount": 0,
-      "retainedCount": 99,
+      "status": "fresh",
+      "validFetchedCount": 100,
+      "freshCount": 98,
+      "retainedCount": 1,
       "publishedCount": 99,
-      "lastValidFetchAt": "2026-12-30T13:33:24.786Z"
+      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
     },
     {
       "id": "nvidia",
@@ -54676,7 +54683,7 @@
       "freshCount": 18,
       "retainedCount": 0,
       "publishedCount": 18,
-      "lastValidFetchAt": "2026-12-31T13:48:21.043Z"
+      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
     },
     {
       "id": "huggingface",
@@ -54686,7 +54693,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-31T13:48:21.043Z"
+      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
     },
     {
       "id": "arxiv-ai",
@@ -54696,7 +54703,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-31T13:48:21.043Z"
+      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
     },
     {
       "id": "arxiv-robotics",
@@ -54706,7 +54713,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-31T13:48:21.043Z"
+      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
     },
     {
       "id": "ethereum",
@@ -54716,7 +54723,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-31T13:48:21.043Z"
+      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
     },
     {
       "id": "coinbase",
@@ -54746,7 +54753,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-31T13:48:21.043Z"
+      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
     },
     {
       "id": "mit-robotics",
@@ -54756,7 +54763,7 @@
       "freshCount": 3,
       "retainedCount": 0,
       "publishedCount": 3,
-      "lastValidFetchAt": "2026-12-31T13:48:21.043Z"
+      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
     },
     {
       "id": "arxiv-ml",
@@ -54766,7 +54773,7 @@
       "freshCount": 96,
       "retainedCount": 4,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-31T13:48:21.043Z"
+      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
     },
     {
       "id": "mcp-sdk",
@@ -54776,7 +54783,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-31T13:48:21.043Z"
+      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
     },
     {
       "id": "rocm",
@@ -54786,7 +54793,7 @@
       "freshCount": 10,
       "retainedCount": 2,
       "publishedCount": 12,
-      "lastValidFetchAt": "2026-12-31T13:48:21.043Z"
+      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
     },
     {
       "id": "geth",
@@ -54796,17 +54803,17 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-31T13:48:21.043Z"
+      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
     },
     {
       "id": "aws-ml",
       "name": "AWS Machine Learning",
       "status": "fresh",
-      "validFetchedCount": 15,
-      "freshCount": 15,
-      "retainedCount": 6,
+      "validFetchedCount": 14,
+      "freshCount": 14,
+      "retainedCount": 7,
       "publishedCount": 21,
-      "lastValidFetchAt": "2026-12-31T13:48:21.043Z"
+      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
     },
     {
       "id": "microsoft-blog",
@@ -54816,7 +54823,7 @@
       "freshCount": 3,
       "retainedCount": 0,
       "publishedCount": 3,
-      "lastValidFetchAt": "2026-12-31T13:48:21.043Z"
+      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
     },
     {
       "id": "the-verge",
@@ -54826,7 +54833,7 @@
       "freshCount": 1,
       "retainedCount": 3,
       "publishedCount": 4,
-      "lastValidFetchAt": "2026-12-31T13:48:21.043Z"
+      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
     },
     {
       "id": "techcrunch",
@@ -54836,7 +54843,7 @@
       "freshCount": 2,
       "retainedCount": 7,
       "publishedCount": 9,
-      "lastValidFetchAt": "2026-12-31T13:48:21.043Z"
+      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
     },
     {
       "id": "ars-technica",
@@ -54856,7 +54863,7 @@
       "freshCount": 4,
       "retainedCount": 3,
       "publishedCount": 7,
-      "lastValidFetchAt": "2026-12-31T13:48:21.043Z"
+      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
     },
     {
       "id": "nature",
@@ -54866,7 +54873,7 @@
       "freshCount": 4,
       "retainedCount": 0,
       "publishedCount": 4,
-      "lastValidFetchAt": "2026-12-31T13:48:21.043Z"
+      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
     }
   ]
 }
