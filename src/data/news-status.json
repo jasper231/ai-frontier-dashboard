@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2027-01-01T05:01:16.918Z",
-  "lastAttempt": "2027-01-01T05:01:16.918Z",
+  "lastUpdated": "2027-01-01T14:23:55.885Z",
+  "lastAttempt": "2027-01-01T14:23:55.885Z",
   "lastRefreshStatus": "partial-using-last-good",
   "activeSnapshot": "generated",
   "sourceHealth": [
@@ -12,7 +12,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
+      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
     },
     {
       "id": "google-ai",
@@ -22,7 +22,7 @@
       "freshCount": 20,
       "retainedCount": 3,
       "publishedCount": 23,
-      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
+      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
     },
     {
       "id": "deepmind",
@@ -42,7 +42,7 @@
       "freshCount": 18,
       "retainedCount": 0,
       "publishedCount": 18,
-      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
+      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
     },
     {
       "id": "huggingface",
@@ -52,27 +52,27 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
+      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
     },
     {
       "id": "arxiv-ai",
       "name": "arXiv cs.AI",
-      "status": "empty",
-      "validFetchedCount": 0,
-      "freshCount": 0,
-      "retainedCount": 100,
+      "status": "fresh",
+      "validFetchedCount": 100,
+      "freshCount": 100,
+      "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
+      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
     },
     {
       "id": "arxiv-robotics",
       "name": "arXiv cs.RO",
-      "status": "empty",
-      "validFetchedCount": 0,
-      "freshCount": 0,
-      "retainedCount": 100,
+      "status": "fresh",
+      "validFetchedCount": 100,
+      "freshCount": 93,
+      "retainedCount": 7,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
+      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
     },
     {
       "id": "ethereum",
@@ -82,7 +82,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
+      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
     },
     {
       "id": "coinbase",
@@ -112,7 +112,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
+      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
     },
     {
       "id": "mit-robotics",
@@ -122,17 +122,17 @@
       "freshCount": 3,
       "retainedCount": 0,
       "publishedCount": 3,
-      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
+      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
     },
     {
       "id": "arxiv-ml",
       "name": "arXiv cs.LG",
-      "status": "empty",
-      "validFetchedCount": 0,
-      "freshCount": 0,
-      "retainedCount": 100,
+      "status": "fresh",
+      "validFetchedCount": 100,
+      "freshCount": 92,
+      "retainedCount": 8,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
+      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
     },
     {
       "id": "mcp-sdk",
@@ -142,7 +142,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
+      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
     },
     {
       "id": "rocm",
@@ -150,9 +150,9 @@
       "status": "fresh",
       "validFetchedCount": 10,
       "freshCount": 10,
-      "retainedCount": 2,
-      "publishedCount": 12,
-      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
+      "retainedCount": 3,
+      "publishedCount": 13,
+      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
     },
     {
       "id": "geth",
@@ -162,7 +162,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
+      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
     },
     {
       "id": "aws-ml",
@@ -172,7 +172,7 @@
       "freshCount": 14,
       "retainedCount": 7,
       "publishedCount": 21,
-      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
+      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
     },
     {
       "id": "microsoft-blog",
@@ -182,7 +182,7 @@
       "freshCount": 3,
       "retainedCount": 0,
       "publishedCount": 3,
-      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
+      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
     },
     {
       "id": "the-verge",
@@ -192,7 +192,7 @@
       "freshCount": 1,
       "retainedCount": 3,
       "publishedCount": 4,
-      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
+      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
     },
     {
       "id": "techcrunch",
@@ -202,27 +202,27 @@
       "freshCount": 2,
       "retainedCount": 7,
       "publishedCount": 9,
-      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
+      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
     },
     {
       "id": "ars-technica",
       "name": "Ars Technica",
-      "status": "empty",
-      "validFetchedCount": 0,
-      "freshCount": 0,
+      "status": "fresh",
+      "validFetchedCount": 1,
+      "freshCount": 1,
       "retainedCount": 0,
-      "publishedCount": 0,
-      "lastValidFetchAt": null
+      "publishedCount": 1,
+      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
     },
     {
       "id": "wired",
       "name": "Wired",
       "status": "fresh",
-      "validFetchedCount": 4,
-      "freshCount": 4,
+      "validFetchedCount": 5,
+      "freshCount": 5,
       "retainedCount": 3,
-      "publishedCount": 7,
-      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
+      "publishedCount": 8,
+      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
     },
     {
       "id": "nature",
@@ -232,7 +232,7 @@
       "freshCount": 4,
       "retainedCount": 0,
       "publishedCount": 4,
-      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
+      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
     }
   ]
 }
