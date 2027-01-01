@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-31T21:09:56.456Z",
+  "asOf": "2027-01-01T05:01:16.918Z",
   "timeZone": "UTC",
   "isDemo": false,
   "items": [
@@ -22926,7 +22926,7 @@
       ]
     },
     {
-      "importance": 57,
+      "importance": 54,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：协议变更可能影响兼容性、安全和迁移成本；公告本身不能证明已广泛采用。",
@@ -22947,8 +22947,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -23013,7 +23013,7 @@
       ]
     },
     {
-      "importance": 74,
+      "importance": 71,
       "longTermImportance": 54,
       "horizonYears": 5,
       "whyItMatters": "规则分析：推理成本、延迟与质量之间的取舍可能决定应用能否规模化，需用真实负载验证。",
@@ -23038,8 +23038,8 @@
             "points": 8
           },
           {
-            "reason": "近一天的来源时间",
-            "points": 6
+            "reason": "近一周的来源时间",
+            "points": 3
           }
         ],
         "themes": [
@@ -54653,7 +54653,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
+      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
     },
     {
       "id": "google-ai",
@@ -54663,15 +54663,15 @@
       "freshCount": 20,
       "retainedCount": 3,
       "publishedCount": 23,
-      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
+      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
     },
     {
       "id": "deepmind",
       "name": "Google DeepMind",
-      "status": "fresh",
-      "validFetchedCount": 100,
-      "freshCount": 98,
-      "retainedCount": 1,
+      "status": "failed",
+      "validFetchedCount": 0,
+      "freshCount": 0,
+      "retainedCount": 99,
       "publishedCount": 99,
       "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
     },
@@ -54683,7 +54683,7 @@
       "freshCount": 18,
       "retainedCount": 0,
       "publishedCount": 18,
-      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
+      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
     },
     {
       "id": "huggingface",
@@ -54693,25 +54693,25 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
+      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
     },
     {
       "id": "arxiv-ai",
       "name": "arXiv cs.AI",
-      "status": "fresh",
-      "validFetchedCount": 100,
-      "freshCount": 100,
-      "retainedCount": 0,
+      "status": "empty",
+      "validFetchedCount": 0,
+      "freshCount": 0,
+      "retainedCount": 100,
       "publishedCount": 100,
       "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
     },
     {
       "id": "arxiv-robotics",
       "name": "arXiv cs.RO",
-      "status": "fresh",
-      "validFetchedCount": 100,
-      "freshCount": 100,
-      "retainedCount": 0,
+      "status": "empty",
+      "validFetchedCount": 0,
+      "freshCount": 0,
+      "retainedCount": 100,
       "publishedCount": 100,
       "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
     },
@@ -54723,7 +54723,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
+      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
     },
     {
       "id": "coinbase",
@@ -54753,7 +54753,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
+      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
     },
     {
       "id": "mit-robotics",
@@ -54763,15 +54763,15 @@
       "freshCount": 3,
       "retainedCount": 0,
       "publishedCount": 3,
-      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
+      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
     },
     {
       "id": "arxiv-ml",
       "name": "arXiv cs.LG",
-      "status": "fresh",
-      "validFetchedCount": 100,
-      "freshCount": 96,
-      "retainedCount": 4,
+      "status": "empty",
+      "validFetchedCount": 0,
+      "freshCount": 0,
+      "retainedCount": 100,
       "publishedCount": 100,
       "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
     },
@@ -54783,7 +54783,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
+      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
     },
     {
       "id": "rocm",
@@ -54793,7 +54793,7 @@
       "freshCount": 10,
       "retainedCount": 2,
       "publishedCount": 12,
-      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
+      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
     },
     {
       "id": "geth",
@@ -54803,7 +54803,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
+      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
     },
     {
       "id": "aws-ml",
@@ -54813,7 +54813,7 @@
       "freshCount": 14,
       "retainedCount": 7,
       "publishedCount": 21,
-      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
+      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
     },
     {
       "id": "microsoft-blog",
@@ -54823,7 +54823,7 @@
       "freshCount": 3,
       "retainedCount": 0,
       "publishedCount": 3,
-      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
+      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
     },
     {
       "id": "the-verge",
@@ -54833,7 +54833,7 @@
       "freshCount": 1,
       "retainedCount": 3,
       "publishedCount": 4,
-      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
+      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
     },
     {
       "id": "techcrunch",
@@ -54843,7 +54843,7 @@
       "freshCount": 2,
       "retainedCount": 7,
       "publishedCount": 9,
-      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
+      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
     },
     {
       "id": "ars-technica",
@@ -54863,7 +54863,7 @@
       "freshCount": 4,
       "retainedCount": 3,
       "publishedCount": 7,
-      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
+      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
     },
     {
       "id": "nature",
@@ -54873,7 +54873,7 @@
       "freshCount": 4,
       "retainedCount": 0,
       "publishedCount": 4,
-      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
+      "lastValidFetchAt": "2027-01-01T05:01:16.918Z"
     }
   ]
 }
