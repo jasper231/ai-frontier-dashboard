@@ -1,9 +1,96 @@
 {
   "schemaVersion": 1,
-  "asOf": "2027-01-01T14:23:55.885Z",
+  "asOf": "2027-01-01T21:32:37.113Z",
   "timeZone": "UTC",
   "isDemo": false,
   "items": [
+    {
+      "importance": 53,
+      "longTermImportance": 54,
+      "horizonYears": 5,
+      "whyItMatters": "规则分析：物理任务的泛化、安全和可靠性需要在真实环境评估，演示不能直接代表部署能力。",
+      "longTermImpact": "规则情景（3–10 年）：安全可靠的物理任务自动化可能改变生产与服务流程。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "独立新闻报道（仍需核对原文）",
+            "points": 4
+          },
+          {
+            "reason": "近一天的来源时间",
+            "points": 6
+          }
+        ],
+        "themes": [
+          {
+            "id": "physical-automation",
+            "label": "具身智能与物理自动化",
+            "evidence": "headline"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "news",
+          "publisher": "TechCrunch",
+          "score": 83,
+          "note": "新闻报道；与一手材料交叉核对，不能把转载或引用同一公告当作独立确认。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "00210de85d501197fd560b6d",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "01d9e8b3f835256ed60b68db",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "03f8a2e271dc9a803b1b057a",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "07ed14f40e883e08b1a1b8a0",
+            "relationship": "shared-topic",
+            "themes": [
+              "physical-automation"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "robotics",
+      "id": "da8f3a969db548b954863910",
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "publishedAt": "2027-01-01T17:00:00.000Z",
+      "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+      "tags": [
+        "具身智能",
+        "新闻来源"
+      ]
+    },
     {
       "importance": 53,
       "longTermImportance": 54,
@@ -23890,6 +23977,93 @@
       "importance": 54,
       "longTermImportance": 54,
       "horizonYears": 5,
+      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
+      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
+      "ruleAnalysis": {
+        "version": "public-quality-v1",
+        "scoring": [
+          {
+            "reason": "基础相关性",
+            "points": 35
+          },
+          {
+            "reason": "可识别的前沿主题",
+            "points": 8
+          },
+          {
+            "reason": "直接公开的一手来源",
+            "points": 8
+          },
+          {
+            "reason": "近一周的来源时间",
+            "points": 3
+          }
+        ],
+        "themes": [
+          {
+            "id": "agent-execution",
+            "label": "可验证的智能体执行",
+            "evidence": "headline"
+          }
+        ],
+        "sourceQuality": {
+          "kind": "official",
+          "publisher": "Hugging Face",
+          "score": 90,
+          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
+        },
+        "publishedAtBasis": "published",
+        "relatedNews": [
+          {
+            "id": "05d43112a359f656bda6ca9d",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "07ed14f40e883e08b1a1b8a0",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0a9741f3921d4b27d66b0ef9",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          },
+          {
+            "id": "0c7651882c9784e2349182a5",
+            "relationship": "shared-topic",
+            "themes": [
+              "agent-execution"
+            ],
+            "differentSource": true
+          }
+        ]
+      },
+      "category": "agents",
+      "id": "bd9980bea6647d2dc4f8e89d",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/agentic-resource-discovery",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "summary": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "tags": [
+        "智能体",
+        "官方来源"
+      ]
+    },
+    {
+      "importance": 54,
+      "longTermImportance": 54,
+      "horizonYears": 5,
       "whyItMatters": "规则分析：协议变更可能影响兼容性、安全和迁移成本；公告本身不能证明已广泛采用。",
       "longTermImpact": "规则情景（3–10 年）：可信、可互操作的协议可能塑造长期基础设施。",
       "ruleAnalysis": {
@@ -24505,93 +24679,6 @@
       "tags": [
         "智能体",
         "新闻来源"
-      ]
-    },
-    {
-      "importance": 54,
-      "longTermImportance": 54,
-      "horizonYears": 5,
-      "whyItMatters": "规则分析：工具执行的可靠性、权限边界和可审计性决定智能体能承担哪些任务。",
-      "longTermImpact": "规则情景（3–10 年）：可验证的任务执行可能改变软件和工作的组织方式。",
-      "ruleAnalysis": {
-        "version": "public-quality-v1",
-        "scoring": [
-          {
-            "reason": "基础相关性",
-            "points": 35
-          },
-          {
-            "reason": "可识别的前沿主题",
-            "points": 8
-          },
-          {
-            "reason": "直接公开的一手来源",
-            "points": 8
-          },
-          {
-            "reason": "近一周的来源时间",
-            "points": 3
-          }
-        ],
-        "themes": [
-          {
-            "id": "agent-execution",
-            "label": "可验证的智能体执行",
-            "evidence": "headline"
-          }
-        ],
-        "sourceQuality": {
-          "kind": "official",
-          "publisher": "Hugging Face",
-          "score": 90,
-          "note": "来源可确认公告或代码发布；产品效果、采用规模与因果结论仍需独立验证。"
-        },
-        "publishedAtBasis": "published",
-        "relatedNews": [
-          {
-            "id": "05d43112a359f656bda6ca9d",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "07ed14f40e883e08b1a1b8a0",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "0a9741f3921d4b27d66b0ef9",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          },
-          {
-            "id": "0c7651882c9784e2349182a5",
-            "relationship": "shared-topic",
-            "themes": [
-              "agent-execution"
-            ],
-            "differentSource": true
-          }
-        ]
-      },
-      "category": "agents",
-      "id": "bd9980bea6647d2dc4f8e89d",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "source": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog/agentic-resource-discovery",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "summary": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "tags": [
-        "智能体",
-        "官方来源"
       ]
     },
     {
@@ -55237,7 +55324,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
+      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
     },
     {
       "id": "google-ai",
@@ -55247,17 +55334,17 @@
       "freshCount": 20,
       "retainedCount": 3,
       "publishedCount": 23,
-      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
+      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
     },
     {
       "id": "deepmind",
       "name": "Google DeepMind",
-      "status": "failed",
-      "validFetchedCount": 0,
-      "freshCount": 0,
-      "retainedCount": 99,
+      "status": "fresh",
+      "validFetchedCount": 100,
+      "freshCount": 98,
+      "retainedCount": 1,
       "publishedCount": 99,
-      "lastValidFetchAt": "2026-12-31T21:09:56.456Z"
+      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
     },
     {
       "id": "nvidia",
@@ -55267,7 +55354,7 @@
       "freshCount": 18,
       "retainedCount": 0,
       "publishedCount": 18,
-      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
+      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
     },
     {
       "id": "huggingface",
@@ -55277,7 +55364,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
+      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
     },
     {
       "id": "arxiv-ai",
@@ -55287,7 +55374,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
+      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
     },
     {
       "id": "arxiv-robotics",
@@ -55297,7 +55384,7 @@
       "freshCount": 93,
       "retainedCount": 7,
       "publishedCount": 100,
-      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
+      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
     },
     {
       "id": "ethereum",
@@ -55307,7 +55394,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
+      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
     },
     {
       "id": "coinbase",
@@ -55337,7 +55424,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
+      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
     },
     {
       "id": "mit-robotics",
@@ -55347,7 +55434,7 @@
       "freshCount": 3,
       "retainedCount": 0,
       "publishedCount": 3,
-      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
+      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
     },
     {
       "id": "arxiv-ml",
@@ -55357,7 +55444,7 @@
       "freshCount": 92,
       "retainedCount": 8,
       "publishedCount": 100,
-      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
+      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
     },
     {
       "id": "mcp-sdk",
@@ -55367,7 +55454,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
+      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
     },
     {
       "id": "rocm",
@@ -55377,7 +55464,7 @@
       "freshCount": 10,
       "retainedCount": 3,
       "publishedCount": 13,
-      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
+      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
     },
     {
       "id": "geth",
@@ -55387,7 +55474,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
+      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
     },
     {
       "id": "aws-ml",
@@ -55397,7 +55484,7 @@
       "freshCount": 14,
       "retainedCount": 7,
       "publishedCount": 21,
-      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
+      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
     },
     {
       "id": "microsoft-blog",
@@ -55407,15 +55494,15 @@
       "freshCount": 3,
       "retainedCount": 0,
       "publishedCount": 3,
-      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
+      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
     },
     {
       "id": "the-verge",
       "name": "The Verge",
-      "status": "fresh",
-      "validFetchedCount": 1,
-      "freshCount": 1,
-      "retainedCount": 3,
+      "status": "empty",
+      "validFetchedCount": 0,
+      "freshCount": 0,
+      "retainedCount": 4,
       "publishedCount": 4,
       "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
     },
@@ -55423,11 +55510,11 @@
       "id": "techcrunch",
       "name": "TechCrunch",
       "status": "fresh",
-      "validFetchedCount": 2,
-      "freshCount": 2,
+      "validFetchedCount": 3,
+      "freshCount": 3,
       "retainedCount": 7,
-      "publishedCount": 9,
-      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
+      "publishedCount": 10,
+      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
     },
     {
       "id": "ars-technica",
@@ -55437,7 +55524,7 @@
       "freshCount": 1,
       "retainedCount": 0,
       "publishedCount": 1,
-      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
+      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
     },
     {
       "id": "wired",
@@ -55447,7 +55534,7 @@
       "freshCount": 5,
       "retainedCount": 3,
       "publishedCount": 8,
-      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
+      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
     },
     {
       "id": "nature",
@@ -55457,7 +55544,7 @@
       "freshCount": 4,
       "retainedCount": 0,
       "publishedCount": 4,
-      "lastValidFetchAt": "2027-01-01T14:23:55.885Z"
+      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
     }
   ]
 }
