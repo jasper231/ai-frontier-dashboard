@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2027-01-01T21:32:37.113Z",
-  "lastAttempt": "2027-01-01T21:32:37.113Z",
+  "lastUpdated": "2027-01-02T04:35:45.473Z",
+  "lastAttempt": "2027-01-02T04:35:45.473Z",
   "lastRefreshStatus": "partial-using-last-good",
   "activeSnapshot": "generated",
   "sourceHealth": [
@@ -12,7 +12,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
+      "lastValidFetchAt": "2027-01-02T04:35:45.473Z"
     },
     {
       "id": "google-ai",
@@ -22,7 +22,7 @@
       "freshCount": 20,
       "retainedCount": 3,
       "publishedCount": 23,
-      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
+      "lastValidFetchAt": "2027-01-02T04:35:45.473Z"
     },
     {
       "id": "deepmind",
@@ -32,7 +32,7 @@
       "freshCount": 98,
       "retainedCount": 1,
       "publishedCount": 99,
-      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
+      "lastValidFetchAt": "2027-01-02T04:35:45.473Z"
     },
     {
       "id": "nvidia",
@@ -42,7 +42,7 @@
       "freshCount": 18,
       "retainedCount": 0,
       "publishedCount": 18,
-      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
+      "lastValidFetchAt": "2027-01-02T04:35:45.473Z"
     },
     {
       "id": "huggingface",
@@ -52,7 +52,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
+      "lastValidFetchAt": "2027-01-02T04:35:45.473Z"
     },
     {
       "id": "arxiv-ai",
@@ -62,7 +62,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
+      "lastValidFetchAt": "2027-01-02T04:35:45.473Z"
     },
     {
       "id": "arxiv-robotics",
@@ -72,7 +72,7 @@
       "freshCount": 93,
       "retainedCount": 7,
       "publishedCount": 100,
-      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
+      "lastValidFetchAt": "2027-01-02T04:35:45.473Z"
     },
     {
       "id": "ethereum",
@@ -82,7 +82,7 @@
       "freshCount": 100,
       "retainedCount": 0,
       "publishedCount": 100,
-      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
+      "lastValidFetchAt": "2027-01-02T04:35:45.473Z"
     },
     {
       "id": "coinbase",
@@ -112,7 +112,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
+      "lastValidFetchAt": "2027-01-02T04:35:45.473Z"
     },
     {
       "id": "mit-robotics",
@@ -122,7 +122,7 @@
       "freshCount": 3,
       "retainedCount": 0,
       "publishedCount": 3,
-      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
+      "lastValidFetchAt": "2027-01-02T04:35:45.473Z"
     },
     {
       "id": "arxiv-ml",
@@ -132,7 +132,7 @@
       "freshCount": 92,
       "retainedCount": 8,
       "publishedCount": 100,
-      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
+      "lastValidFetchAt": "2027-01-02T04:35:45.473Z"
     },
     {
       "id": "mcp-sdk",
@@ -142,7 +142,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
+      "lastValidFetchAt": "2027-01-02T04:35:45.473Z"
     },
     {
       "id": "rocm",
@@ -152,7 +152,7 @@
       "freshCount": 10,
       "retainedCount": 3,
       "publishedCount": 13,
-      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
+      "lastValidFetchAt": "2027-01-02T04:35:45.473Z"
     },
     {
       "id": "geth",
@@ -162,7 +162,7 @@
       "freshCount": 10,
       "retainedCount": 0,
       "publishedCount": 10,
-      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
+      "lastValidFetchAt": "2027-01-02T04:35:45.473Z"
     },
     {
       "id": "aws-ml",
@@ -172,7 +172,7 @@
       "freshCount": 14,
       "retainedCount": 7,
       "publishedCount": 21,
-      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
+      "lastValidFetchAt": "2027-01-02T04:35:45.473Z"
     },
     {
       "id": "microsoft-blog",
@@ -182,7 +182,7 @@
       "freshCount": 3,
       "retainedCount": 0,
       "publishedCount": 3,
-      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
+      "lastValidFetchAt": "2027-01-02T04:35:45.473Z"
     },
     {
       "id": "the-verge",
@@ -202,7 +202,7 @@
       "freshCount": 3,
       "retainedCount": 7,
       "publishedCount": 10,
-      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
+      "lastValidFetchAt": "2027-01-02T04:35:45.473Z"
     },
     {
       "id": "ars-technica",
@@ -212,7 +212,7 @@
       "freshCount": 1,
       "retainedCount": 0,
       "publishedCount": 1,
-      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
+      "lastValidFetchAt": "2027-01-02T04:35:45.473Z"
     },
     {
       "id": "wired",
@@ -222,7 +222,7 @@
       "freshCount": 5,
       "retainedCount": 3,
       "publishedCount": 8,
-      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
+      "lastValidFetchAt": "2027-01-02T04:35:45.473Z"
     },
     {
       "id": "nature",
@@ -232,7 +232,7 @@
       "freshCount": 4,
       "retainedCount": 0,
       "publishedCount": 4,
-      "lastValidFetchAt": "2027-01-01T21:32:37.113Z"
+      "lastValidFetchAt": "2027-01-02T04:35:45.473Z"
     }
   ]
 }
